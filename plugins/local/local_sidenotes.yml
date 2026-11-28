@@ -152,6 +152,20 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-27T22:35:42Z'
   released: '2026-11-27T21:27:41Z'
+- version: 1.39.0
+  tag: v1.39.0
+  commit: 92c99726cc9a470eb6acd28c59870a449993e21f
+  moodle-version: 2026112800
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 5dce269e543cddc7ac9fa1940db1d2e884d8e131ddea71718a0c25fb7e9d132b
+  listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
+  published: '2026-11-28T22:59:01Z'
+  released: '2026-11-28T22:22:21Z'
 license: GPL-3.0
 summary: >-
   SideNotes: private Moodle notes, student mode, optional administrator mode and
