@@ -93,5 +93,18 @@ releases:
   listing-sha256: a337d7ff40143e1a85dbcf1a38ac3ae5235a761b6e6cbfcfb1f85bf40756a624
   published: '2026-11-27T22:29:46Z'
   released: '2026-11-27T21:30:43Z'
+- version: 1.6.0
+  tag: v1.6.0
+  commit: db5dc99078fba0801d8ba1c37911cc27548844a9
+  moodle-version: 2026112800
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  dependencies:
+    tool_courserating: any
+  zip-sha256: 5bbf8d10b9ce16bfbdb80a192de0631c797486e95cfbd681995a0c11cb690101
+  listing-sha256: a337d7ff40143e1a85dbcf1a38ac3ae5235a761b6e6cbfcfb1f85bf40756a624
+  published: '2026-11-28T22:58:37Z'
+  released: '2026-11-28T22:06:20Z'
 license: GPL-3.0
 summary: GPL-licensed Moodle availability condition based on course ratings.
