@@ -110,6 +110,20 @@ releases:
   listing-sha256: d8a98666750752ee12da18449946b218a84067ecdc1b74faf7b7fd5d55c83dfa
   published: '2026-11-27T22:33:39Z'
   released: '2026-11-27T21:27:08Z'
+- version: 4.8.0
+  tag: v4.8.0
+  commit: b8806a301dcf08d86e84e50bd789586e112168ec
+  moodle-version: 2026112800
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 72fb0d8f65938d81d8cff2ebbf5d14233fc2c2633f863d911756427a740251bf
+  listing-sha256: d8a98666750752ee12da18449946b218a84067ecdc1b74faf7b7fd5d55c83dfa
+  published: '2026-11-28T22:58:56Z'
+  released: '2026-11-28T22:14:08Z'
 license: GPL-3.0
 summary: >-
   Course Downloads for Moodle: filter permitted course materials and download
