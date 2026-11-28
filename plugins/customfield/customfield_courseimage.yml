@@ -82,6 +82,20 @@ releases:
   listing-sha256: a98d097e8c32c9a4fb4fa6b6b54e3df8b438e46b9e62c0fc7a052c74524c5c87
   published: '2026-11-27T22:31:33Z'
   released: '2026-11-27T21:26:05Z'
+- version: 1.6.0
+  tag: v1.6.0
+  commit: e93c3a55cbb375d4541921b4591eddc0f5f012e9
+  moodle-version: 2026112800
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 161cb8f6548cb24100fc3cdfe5d355f854ba42d9aafca3d342c42b0638365d76
+  listing-sha256: a98d097e8c32c9a4fb4fa6b6b54e3df8b438e46b9e62c0fc7a052c74524c5c87
+  published: '2026-11-28T22:58:57Z'
+  released: '2026-11-28T22:09:55Z'
 license: GPL-3.0
 summary: >-
   Single-image course custom field for Moodle, with defaults, permissions and
