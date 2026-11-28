@@ -180,6 +180,20 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-27T22:36:14Z'
   released: '2026-11-27T21:29:34Z'
+- version: 1.28.0
+  tag: v1.28.0
+  commit: 372781e8c413bbd347e270d054cf81cd4e8cf27a
+  moodle-version: 2026112800
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 1f78a1cb58277c918ef78c41860bbfe335ac65250e5195f7880da324f516965d
+  listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
+  published: '2026-11-28T22:59:07Z'
+  released: '2026-11-28T22:26:59Z'
 license: GPL-3.0
 summary: >-
   Independent GPL PDF Workspace, derived from PDF Annotator; maintained by
