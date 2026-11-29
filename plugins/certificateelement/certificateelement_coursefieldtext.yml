@@ -131,6 +131,23 @@ releases:
   listing-sha256: db4476f9c578e684f70686dd3e782fe36908ce34a10df6338967dcb9f377e0a4
   published: '2026-11-28T22:58:52Z'
   released: '2026-11-28T22:09:05Z'
+- version: 1.8.0
+  tag: v1.8.0
+  commit: f94042f6920646f58924c7e1d90d5511158ebeca
+  moodle-version: 2026112900
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  dependencies:
+    tool_certificate: 2025031804
+    customfield_multiline: 2026102700
+  zip-sha256: b616d1da723ad6a2d8112aade3dd9d15700f571055a8e64f71f7b62ca67790af
+  listing-sha256: db4476f9c578e684f70686dd3e782fe36908ce34a10df6338967dcb9f377e0a4
+  published: '2026-11-29T16:55:57Z'
+  released: '2026-11-29T16:27:40Z'
 license: GPL-3.0
 summary: >-
   Certificate Multitool: paired course custom fields and certificate elements
