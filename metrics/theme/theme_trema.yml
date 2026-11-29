@@ -1,7 +1,7 @@
 updated: '2026-10-13T03:57:15Z'
 stars: 40
-forks: 22
-open-issues: 3
+forks: 23
+open-issues: 4
 archived: false
 latest-release:
   tag: 5.3.0.0
@@ -9,4 +9,4 @@ latest-release:
 latest-tag:
   tag: 5.3.0.0
   date: '2026-10-12T18:55:46Z'
-checked: '2026-11-14'
+checked: '2026-11-29'
