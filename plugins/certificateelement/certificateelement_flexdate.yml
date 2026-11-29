@@ -124,6 +124,22 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-29T00:44:05Z'
   released: '2026-11-29T00:36:53Z'
+- version: 1.9.0
+  tag: v1.9.0
+  commit: 59843ce3436c61a8d28eb5b88439834c26cc1ea3
+  moodle-version: 2026112901
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  dependencies:
+    tool_certificate: any
+  zip-sha256: 9db501123e513e2d27abb6c7d17e09b4c02110fb44f7525075c6eb5bc93ae289
+  listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
+  published: '2026-11-29T16:47:46Z'
+  released: '2026-11-29T16:34:01Z'
 license: GPL-3.0
 summary: >-
   GPL-licensed Moodle Certificate manager element for flexible localized date
