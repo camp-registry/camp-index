@@ -138,6 +138,20 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-28T22:59:11Z'
   released: '2026-11-28T22:24:40Z'
+- version: 1.15.0
+  tag: v1.15.0
+  commit: 64997854b5740f8165fbfee9a1a53497dc94c560
+  moodle-version: 2026112900
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: d195053cffba45ea55ac4566a6a406d355bc115790e6402715069941592f4fb8
+  listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
+  published: '2026-11-29T16:56:18Z'
+  released: '2026-11-29T16:31:01Z'
 license: GPL-3.0
 summary: >-
   Support tickets for Moodle by 108design, with teams, attachments and
