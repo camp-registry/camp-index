@@ -1,5 +1,6 @@
 component: tiny_htmlblock
 source: https://github.com/srobotta/moodle-tiny_htmlblock
+source-repo-id: 679772596
 maintainers:
 - github: srobotta
   name: Stephan Robotta

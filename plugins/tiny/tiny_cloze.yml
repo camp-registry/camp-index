@@ -1,5 +1,6 @@
 component: tiny_cloze
 source: https://github.com/srobotta/moodle-tiny_cloze
+source-repo-id: 653045088
 maintainers:
 - github: srobotta
   name: Stephan Robotta
@@ -10,5 +11,5 @@ discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: Moodle Tiny Cloze question editor
-labels: 
+labels:
 - fully-free

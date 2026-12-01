@@ -1,5 +1,6 @@
 component: datafield_regex
 source: https://github.com/srobotta/moodle-datafield_regex
+source-repo-id: 750794068
 maintainers:
 - github: srobotta
   name: Stephan Robotta
@@ -11,4 +12,4 @@ license: GPL-3.0
 summary: Moodle plugin for a new datatype regex in the database activity.
 security-contact: https://github.com/srobotta/moodle-datafield_regex/security/advisories/new
 labels:
-  - fully-free
+- fully-free

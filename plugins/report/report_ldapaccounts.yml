@@ -1,5 +1,6 @@
 component: report_ldapaccounts
 source: https://github.com/srobotta/moodle-report_ldapaccounts
+source-repo-id: 634828684
 maintainers:
 - github: srobotta
   name: Stephan Robotta

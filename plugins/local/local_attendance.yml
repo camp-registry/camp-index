@@ -1,5 +1,6 @@
 component: local_attendance
 source: https://github.com/srobotta/moodle-local_attendance
+source-repo-id: 1132286790
 maintainers:
 - github: srobotta
   name: Stephan Robotta

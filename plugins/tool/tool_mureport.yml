@@ -1,5 +1,6 @@
 component: tool_mureport
 source: https://github.com/mutms/moodle-tool_mureport
+source-repo-id: 1473275872
 security-contact: https://github.com/mutms/moodle-tool_mureport/security
 maintainers:
 - github: mutms

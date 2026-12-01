@@ -1,5 +1,6 @@
 component: datafield_email
 source: https://github.com/srobotta/moodle-datafield_email
+source-repo-id: 746042795
 maintainers:
 - github: srobotta
   name: Stephan Robotta
