@@ -1,10 +1,12 @@
 component: tool_groupautoenrol
 source: https://github.com/LdesignMedia/moodle-tool_groupautoenrol
 maintainers:
-- github: pascal-my
+- github: LdesignMedia
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This plugin is closed, see https://github.com/Lesterhuis-Training-en-Consultancy/moodle-tool_groupautoenrol
+summary: Automatically enrol students into course groups when they join a course.
+  Works with all enrolment methods (manual, self-enrolment, cohort sync) and randomly
+  assigns users to ensure balanced group distribution.

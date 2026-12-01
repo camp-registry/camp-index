@@ -1,7 +1,7 @@
 component: local_unit
 source: https://github.com/Operator-Training-Academy/moodle-local_unit
 maintainers:
-- github: prevail90
+- github: Operator-Training-Academy
 tier: 0
 status: active
 discovered: '2026-07-11'

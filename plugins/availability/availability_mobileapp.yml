@@ -1,10 +1,10 @@
 component: availability_mobileapp
 source: https://github.com/moodlehq/moodle-availability_mobileapp
 maintainers:
-- github: udir-moodle
+- github: moodlehq
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This repository is a Composer/Packagist mirror of the Moodle plugin
+summary: Control module and section access for Moodle Mobile app

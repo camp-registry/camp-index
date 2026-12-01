@@ -1,7 +1,7 @@
 component: block_my_grades
 source: https://github.com/learningtechnologyservices/moodle-block_my_grades
 maintainers:
-- github: k-holland
+- github: learningtechnologyservices
 tier: 0
 status: active
 discovered: '2026-07-11'

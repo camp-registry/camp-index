@@ -1,7 +1,7 @@
 component: local_pg
 source: https://github.com/fmido88/moodle-local_pg
 maintainers:
-- github: harble
+- github: fmido88
 tier: 0
 status: active
 discovered: '2026-07-11'

@@ -1,12 +1,12 @@
 component: theme_fordson
 source: https://github.com/dbnschools/moodle-theme_fordson
 maintainers:
-- gitlab: viet-do
+- github: dbnschools
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: THEMEFordson
+summary: Theme for Moodle 3.3+
 dependencies:
   theme_boost: 2021051700

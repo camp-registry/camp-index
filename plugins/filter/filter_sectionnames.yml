@@ -1,12 +1,10 @@
 component: filter_sectionnames
 source: https://github.com/Syxton/moodle-filter_sectionnames
 maintainers:
-- github: ewallah
+- github: Syxton
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Faculty had been creating hard links to jump from section to section if need
-  be.  From year to year this has caused issues with links to past courses that the
-  current student did not have access to.
+summary: Moodle section names filter

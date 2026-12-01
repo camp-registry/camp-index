@@ -1,13 +1,13 @@
 component: local_coursegen
 source: https://github.com/datacurso/moodle-local_coursegen
 maintainers:
-- github: jport500
+- github: datacurso
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: LMS Light AI course builder — generates native Moodle courses from materials
-  or a topic, composing format_pathway + quizgenpro via Moodle AI Providers.
+summary: The Datacurso Course Creator AI plugin empowers Moodle teachers to generate
+  complete courses automatically using artificial intelligence.
 dependencies:
   aiprovider_datacurso: 2026110400

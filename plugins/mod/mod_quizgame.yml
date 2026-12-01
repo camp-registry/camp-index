@@ -1,10 +1,10 @@
 component: mod_quizgame
 source: https://github.com/xow/moodle-mod_quizgame
 maintainers:
-- github: tonussi
+- github: xow
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: A QuizGame Alternative for Moodle
+summary: Moodle activity module to create dynamic games based on the question bank

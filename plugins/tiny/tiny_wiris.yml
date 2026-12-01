@@ -1,12 +1,14 @@
 component: tiny_wiris
 source: https://github.com/wiris/moodle-tiny_wiris
 maintainers:
-- github: udir-moodle
+- github: wiris
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This repository is a Composer/Packagist mirror of the Moodle plugin
+summary: This repository contains the MathType TinyMCE plugin for Moodle versions
+  later than 4.2, which integrates WIRIS tools to enable users to type and handwrite
+  mathematical notation in Moodle with MathType for TinyMCE editor.
 dependencies:
   filter_wiris: 2026110900

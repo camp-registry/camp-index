@@ -1,7 +1,7 @@
 component: tool_modedit
 source: https://github.com/sharpprojects/moodle-tool_modedit
 maintainers:
-- github: sharpchi
+- github: sharpprojects
 tier: 0
 status: active
 discovered: '2026-07-11'

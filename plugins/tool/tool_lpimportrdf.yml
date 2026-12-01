@@ -1,12 +1,12 @@
 component: tool_lpimportrdf
 source: https://github.com/moodlehq/moodle-tool_lpimportrdf
 maintainers:
-- github: damyon
+- github: moodlehq
 tier: 0
 status: active
 discovered: '2026-07-23'
 releases: []
 license: GPL-3.0
-summary: This is an importer for XML/RDF formatted curriculum files from the
+summary: Import a competency framework from RDF/XML.
 dependencies:
   tool_lp: 2015052416

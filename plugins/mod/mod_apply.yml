@@ -1,10 +1,10 @@
 component: mod_apply
 source: https://github.com/moodle-fumihax/mod_apply
 maintainers:
-- github: andrewhancox
+- github: moodle-fumihax
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: ///////////////////////////////////////////////////////////////////////////////
+summary: Moodle module for submission of the application form

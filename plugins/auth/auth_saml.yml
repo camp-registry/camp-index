@@ -1,10 +1,10 @@
 component: auth_saml
 source: https://github.com/moodle-saml/auth
 maintainers:
-- github: udir-moodle
+- github: moodle-saml
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This repository is a Composer/Packagist mirror of the Moodle plugin
+summary: Moodle SAML Auth plugin

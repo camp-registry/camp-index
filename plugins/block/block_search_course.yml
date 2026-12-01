@@ -1,7 +1,7 @@
 component: block_search_course
 source: https://github.com/3ilogiclms/moodle-block_course_finder
 maintainers:
-- github: Moodle-ISC
+- github: 3ilogiclms
 tier: 0
 status: active
 discovered: '2026-07-11'

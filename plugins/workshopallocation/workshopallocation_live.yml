@@ -1,11 +1,11 @@
 component: workshopallocation_live
 source: https://gitlab.com/albertgasset/moodle-workshopallocation_live
 maintainers:
-- github: ninelanterns
+- gitlab: albertgasset
 tier: 0
 status: active
 discovered: '2026-08-03'
 releases: []
 license: GPL-3.0
 summary: Allocation method for Moodle Workshop that automatically allocates for review
-  submissions made during the assessment phase.
+  submissions made during the assessment phase. https://moodle.org/plugins/workshopallocation_live

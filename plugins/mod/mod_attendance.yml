@@ -1,11 +1,10 @@
 component: mod_attendance
 source: https://github.com/danmarsden/moodle-mod_attendance
 maintainers:
-- gitlab: rrusso33
+- github: danmarsden
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: New version of the Attendance module for Moodle 2.4 and higher. (replaces
-  mod_attforblock)
+summary: Allows an attendance log to be kept in Moodle

@@ -1,12 +1,12 @@
 component: assignfeedback_mahara
 source: https://github.com/MaharaProject/moodle-assignfeedback_mahara
 maintainers:
-- github: UniversityofPortland
+- github: MaharaProject
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: The grading portion of Moodle Mahara plugin
+summary: '[Deprecated] The grading portion of Moodle Mahara plugin'
 dependencies:
   assignsubmission_mahara: 2014082001

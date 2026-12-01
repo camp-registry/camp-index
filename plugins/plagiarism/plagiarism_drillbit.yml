@@ -1,7 +1,7 @@
 component: plagiarism_drillbit
 source: https://github.com/drillbit-dev/moodle-plagiarism_drillbit
 maintainers:
-- github: Rutujakarnuk
+- github: drillbit-dev
 tier: 0
 status: active
 discovered: '2026-07-11'

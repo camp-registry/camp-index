@@ -1,7 +1,7 @@
 component: block_recommendation
 source: https://github.com/moodle-by-kelsoncm/block_recommendation
 maintainers:
-- github: suap-moodletheme-suite
+- github: moodle-by-kelsoncm
 tier: 0
 status: active
 discovered: '2026-07-11'

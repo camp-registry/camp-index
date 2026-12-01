@@ -1,7 +1,7 @@
 component: theme_rocket
 source: https://github.com/dualcube/moodle-theme_rocket
 maintainers:
-- github: eduridden
+- github: dualcube
 tier: 0
 status: active
 discovered: '2026-07-11'

@@ -1,10 +1,10 @@
 component: mod_livepoll
 source: https://github.com/open-lms-open-source/moodle-mod_livepoll
 maintainers:
-- github: dvdcastro
+- github: open-lms-open-source
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: AGPL-3.0
-summary: Moodle Live Poll plugin
+summary: Moodle live updating poll activity

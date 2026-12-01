@@ -1,7 +1,7 @@
 component: mod_scheduler
 source: https://github.com/learnweb/moodle-mod_scheduler
 maintainers:
-- github: bostelm
+- github: learnweb
 tier: 0
 status: active
 discovered: '2026-07-11'

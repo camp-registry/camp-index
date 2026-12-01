@@ -1,7 +1,7 @@
 component: atto_templates4u
 source: https://github.com/sharpprojects/moodle-atto_templates4u
 maintainers:
-- github: udir-moodle
+- github: sharpprojects
 tier: 0
 status: active
 discovered: '2026-07-11'

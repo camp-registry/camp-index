@@ -1,10 +1,11 @@
 component: tool_certificate
 source: https://github.com/moodleworkplace/moodle-tool_certificate
 maintainers:
-- gitlab: stronk7
+- github: moodleworkplace
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Certificate manager
+summary: This plugin allows users to create certificate templates on the system and
+  course category levels.

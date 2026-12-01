@@ -1,7 +1,7 @@
 component: local_libreria
 source: https://github.com/ismos-xyz/moodle-local_libreria
 maintainers:
-- github: LibreriadeSatoshi
+- github: ismos-xyz
 tier: 0
 status: active
 discovered: '2026-09-04'

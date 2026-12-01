@@ -1,10 +1,10 @@
 component: block_lord
 source: https://github.com/VIP-Research-Group/moodle-block_lord
 maintainers:
-- github: Behaviour-Analytics
+- github: VIP-Research-Group
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Learning Object Relation Discovery (LORD) plugin for Moodle LMS
+summary: Repo for the Learning Object Relation Discovery Moodle plugin

@@ -1,13 +1,12 @@
 component: block_rocketchat
 source: https://github.com/adpe/moodle-block_rocketchat
 maintainers:
-- github: drjansen
+- github: adpe
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This repository contains the block/UI side of a two-part Moodle + Rocket.Chat
-  integration.
+summary: Quickaccess and functions for integration of Rocket.Chat in Moodle
 dependencies:
   local_rocketchat: 2026011802

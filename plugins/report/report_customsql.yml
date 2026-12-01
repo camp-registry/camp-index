@@ -1,7 +1,7 @@
 component: report_customsql
 source: https://github.com/moodleou/moodle-report_customsql
 maintainers:
-- gitlab: rrusso33
+- github: moodleou
 tier: 0
 status: active
 discovered: '2026-07-11'

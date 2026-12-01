@@ -1,7 +1,7 @@
 component: format_letstudy
 source: https://gitlab.com/letstudygroup/moodle-format_letstudy
 maintainers:
-- gitlab: cborn1
+- gitlab: letstudygroup
 tier: 0
 status: active
 discovered: '2026-07-11'

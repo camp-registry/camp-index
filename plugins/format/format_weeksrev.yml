@@ -1,10 +1,10 @@
 component: format_weeksrev
 source: https://github.com/ak4t0sh/moodle-format_weeksrev
 maintainers:
-- github: dherna
+- github: ak4t0sh
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This is the Moodle 2.4+ version
+summary: Moodle course listing weeks in reverse order

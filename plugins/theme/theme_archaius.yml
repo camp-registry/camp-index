@@ -1,10 +1,10 @@
 component: theme_archaius
 source: https://github.com/dmuneras/moodle-theme_archaius
 maintainers:
-- github: arborrow
+- github: dmuneras
 tier: 0
 status: active
 discovered: '2026-07-23'
 releases: []
 license: GPL-3.0
-summary: Anole theme - beta version
+summary: Moodle theme

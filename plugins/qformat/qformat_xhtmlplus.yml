@@ -1,7 +1,7 @@
 component: qformat_xhtmlplus
 source: https://github.com/TeknetUniBg/moodle-qformat_xhtmlplus
 maintainers:
-- github: giovannilicari
+- github: TeknetUniBg
 tier: 0
 status: active
 discovered: '2026-09-04'

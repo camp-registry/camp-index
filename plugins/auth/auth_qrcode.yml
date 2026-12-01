@@ -1,7 +1,7 @@
 component: auth_qrcode
 source: https://github.com/innocampus/moodle-auth_qrcode
 maintainers:
-- github: eberhardt
+- github: innocampus
 tier: 0
 status: active
 discovered: '2026-07-11'

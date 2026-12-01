@@ -1,13 +1,13 @@
 component: format_psg
 source: https://github.com/VIP-Research-Group/moodle-format_psg
 maintainers:
-- github: Behaviour-Analytics
+- github: VIP-Research-Group
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Personalised Study Guide, an adaptive Moodle course format plugin to replace
-  the Topics format
+summary: The Personalised Study Guide is an adaptive course format for Moodle LMS
+  that replaces the Topics format.
 dependencies:
   block_behaviour: 2022022400

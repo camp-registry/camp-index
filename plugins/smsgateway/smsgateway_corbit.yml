@@ -1,7 +1,7 @@
 component: smsgateway_corbit
 source: https://github.com/corbit-sms/moodle-smsgateway_corbit
 maintainers:
-- github: agamalsa
+- github: corbit-sms
 tier: 0
 status: active
 discovered: '2026-11-03'

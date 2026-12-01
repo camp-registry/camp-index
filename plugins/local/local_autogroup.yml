@@ -1,10 +1,11 @@
 component: local_autogroup
 source: https://github.com/emmarichardson/local_autogroup
 maintainers:
-- gitlab: artem-zaloga
+- github: emmarichardson
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Automatically assigns enrolled users on a course into groups
+summary: A local plugin for Moodle 2.7 onwards which handles the dynamic creation,
+  population and cleanup of groups on courses.

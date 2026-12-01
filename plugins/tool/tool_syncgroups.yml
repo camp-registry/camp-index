@@ -1,7 +1,7 @@
 component: tool_syncgroups
 source: https://github.com/danielneis/moodle-tool_syncgroups
 maintainers:
-- github: UFSC
+- github: danielneis
 tier: 0
 status: active
 discovered: '2026-08-03'

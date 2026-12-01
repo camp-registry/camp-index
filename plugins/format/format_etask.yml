@@ -1,12 +1,13 @@
 component: format_etask
 source: https://gitlab.com/drlikm/format_etask
 maintainers:
-- github: junpataleta
+- gitlab: drlikm
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: eTask topics format is based on the topics format and includes grading table
-  (above or below the course sections) with aditional functionality such as a highlighting
-  of grading values, grade to pass settings, motivational progress bars and much more.
+summary: eTask topics format extends Topics format and provides the shortest way to
+  manage activities and their comfortable grading. In addition to its clarity, it
+  creates a motivating and competitive environment supporting a positive educational
+  experience.

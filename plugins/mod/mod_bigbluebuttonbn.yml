@@ -1,7 +1,7 @@
 component: mod_bigbluebuttonbn
 source: https://github.com/blindsidenetworks-moodle/moodle-mod_bigbluebuttonbn
 maintainers:
-- github: blindsidenetworks-ps
+- github: blindsidenetworks-moodle
 tier: 0
 status: active
 discovered: '2026-07-10'

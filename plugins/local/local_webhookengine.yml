@@ -1,7 +1,7 @@
 component: local_webhookengine
 source: https://github.com/The-Definite-Lab/moodle-local_webhookengine
 maintainers:
-- github: thepankajzx
+- github: The-Definite-Lab
 tier: 0
 status: active
 discovered: '2026-10-03'

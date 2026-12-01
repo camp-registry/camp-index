@@ -1,13 +1,10 @@
 component: block_panopto
 source: https://github.com/Panopto/Moodle-2.0-plugin-for-Panopto
 maintainers:
-- github: sleitao
+- github: Panopto
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This is a block for Moodle 2, that allows courses in Moodle to link directly
-  to Panopto folders, and to display recordings in the sidebar. It also allows for
-  SSO between Moodle and Panopto, and automatically syncs user permissions between
-  both systems.
+summary: Panopto's integration with the Moodle LMS.

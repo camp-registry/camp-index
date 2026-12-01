@@ -1,7 +1,7 @@
 component: quiz_livequizmonitor
 source: https://github.com/ssystems-de/moodle-quiz_livequizmonitor
 maintainers:
-- github: dpfahl-ms
+- github: ssystems-de
 tier: 0
 status: active
 discovered: '2026-07-11'

@@ -1,7 +1,7 @@
 component: qtype_sassessment
 source: https://github.com/rapulse/moodle-qtype_sassessment4
 maintainers:
-- github: e-rasvet
+- github: rapulse
 tier: 0
 status: active
 discovered: '2026-07-11'

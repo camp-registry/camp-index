@@ -1,7 +1,7 @@
 component: report_engagement
 source: https://github.com/netspotau/moodle-report_engagement
 maintainers:
-- github: dannyliu-mq
+- github: netspotau
 tier: 0
 status: active
 discovered: '2026-07-23'

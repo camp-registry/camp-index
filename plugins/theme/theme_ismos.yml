@@ -1,7 +1,7 @@
 component: theme_ismos
 source: https://github.com/ismos-xyz/moodle-theme-ismos
 maintainers:
-- github: LibreriadeSatoshi
+- github: ismos-xyz
 tier: 0
 status: active
 discovered: '2026-11-03'

@@ -1,10 +1,10 @@
 component: portfolio_evernote
 source: https://github.com/thatsvishalhere/moodle-portfolio_evernote
 maintainers:
-- github: Kavedin
+- github: thatsvishalhere
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Portfolio Plugin for Evernote
+summary: Moodle Portfolio Plugin for Evernote

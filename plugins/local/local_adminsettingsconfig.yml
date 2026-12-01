@@ -1,7 +1,7 @@
 component: local_adminsettingsconfig
 source: https://github.com/sharpprojects/moodle-adminsettingsconfig
 maintainers:
-- github: sharpchi
+- github: sharpprojects
 tier: 0
 status: active
 discovered: '2026-09-04'

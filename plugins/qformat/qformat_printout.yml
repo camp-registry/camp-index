@@ -1,10 +1,10 @@
 component: qformat_printout
 source: https://github.com/stemiwe/moodle-qformat_printout
 maintainers:
-- github: maysarax
+- github: stemiwe
 tier: 0
 status: active
 discovered: '2026-08-03'
 releases: []
 license: GPL-3.0
-summary: Moodle printout
+summary: Moodle question format plugin to print out questions for review

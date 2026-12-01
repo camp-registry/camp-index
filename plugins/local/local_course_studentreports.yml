@@ -1,7 +1,7 @@
 component: local_course_studentreports
 source: https://github.com/wilsondc5/moodle-local_course_studentreports
 maintainers:
-- github: derbear444
+- github: wilsondc5
 tier: 0
 status: active
 discovered: '2026-07-11'

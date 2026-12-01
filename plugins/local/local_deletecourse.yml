@@ -1,10 +1,11 @@
 component: local_deletecourse
 source: https://github.com/bhardwaj-amit/moodle-local_deletecourse
 maintainers:
-- github: MathieuDomingo
+- github: bhardwaj-amit
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Small local plugin to add a delete button in the course administration menu
+summary: This Moodle plugin allows administrators to search for, filter, and delete
+  courses — either manually or automatically based on inactivity.

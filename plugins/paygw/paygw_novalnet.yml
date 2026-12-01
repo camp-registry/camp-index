@@ -1,13 +1,10 @@
 component: paygw_novalnet
 source: https://github.com/Novalnet-AG/moodle-paygw_novalnet
 maintainers:
-- github: jenasis-novalnet
+- github: Novalnet-AG
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: 'The Moodle Payment Gateway by Novalnet enables secure integration of payments
-  and payment services for all Moodle shops through a full-service platform that allows
-  merchants to automate payment processing, enrich customer experiences, and improve
-  conversion rates via a single interface and contract '
+summary: Moodle Payment Integration by Novalnet

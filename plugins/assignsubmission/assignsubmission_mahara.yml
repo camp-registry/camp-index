@@ -1,11 +1,10 @@
 component: assignsubmission_mahara
 source: https://github.com/MaharaProject/moodle-assignsubmission_mahara
 maintainers:
-- github: lucisgit
+- github: MaharaProject
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Mahara assignment submission plugin for Moodle 2.3+. This is a dev repo,
-  for the latest release check the link.
+summary: Old, unmaintained Mahara assignment submission plugin for Moodle

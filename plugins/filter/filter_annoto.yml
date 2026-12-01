@@ -1,7 +1,7 @@
 component: filter_annoto
 source: https://github.com/AnnotoLegacy/moodle-filter_annoto
 maintainers:
-- github: Annoto
+- github: AnnotoLegacy
 tier: 0
 status: active
 discovered: '2026-07-11'

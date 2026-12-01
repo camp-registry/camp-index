@@ -1,10 +1,10 @@
 component: mod_videofile
 source: https://github.com/lemonad/moodle-mod_videofile
 maintainers:
-- github: ewallah
+- github: lemonad
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Videofile is a Moodle 2.4+ resource plugin intended to provide teachers
+summary: Easy cross-browser compatible videos for Moodle 2.5+ via Video.js.

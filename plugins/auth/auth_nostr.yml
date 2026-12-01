@@ -1,7 +1,7 @@
 component: auth_nostr
 source: https://github.com/ismos-xyz/moodle-auth_nostr
 maintainers:
-- github: LibreriadeSatoshi
+- github: ismos-xyz
 tier: 0
 status: active
 discovered: '2026-07-11'

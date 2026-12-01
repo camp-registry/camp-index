@@ -1,7 +1,7 @@
 component: customfield_dynamic
 source: https://github.com/soorajsingh/moodle-customfield_dynamic
 maintainers:
-- github: datnguyenthang
+- github: soorajsingh
 tier: 0
 status: active
 discovered: '2026-07-11'

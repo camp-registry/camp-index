@@ -1,10 +1,12 @@
 component: tinymce_helixmedia
 source: https://github.com/streamingltd/MEDIAL-Moodle-TinyMCE
 maintainers:
-- github: roglos
+- github: streamingltd
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This is the Helix Media Library Tiny MCE HTML editor plugin for Moodle 2.x.
+summary: 'The MEDIAL Moodle TinyMCE text editor plugin. Support for this plugin has
+  now been discontinued, there is a new MEDIAL TinyMCE 6+ plugin which can be used
+  with Moodle 4.1+ available here: https://github.com/streamingltd/MEDIAL-Moodle-TinyEditor'

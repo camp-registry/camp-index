@@ -1,7 +1,7 @@
 component: block_libanswers
 source: https://github.com/sharpprojects/moodle-block_libanswers
 maintainers:
-- github: sharpchi
+- github: sharpprojects
 tier: 0
 status: active
 discovered: '2026-07-11'

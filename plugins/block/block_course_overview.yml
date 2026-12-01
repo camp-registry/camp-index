@@ -1,7 +1,7 @@
 component: block_course_overview
 source: https://github.com/thepurpleblob/moodle-block_course_overview
 maintainers:
-- github: catalyst
+- github: thepurpleblob
 tier: 0
 status: active
 discovered: '2026-07-11'

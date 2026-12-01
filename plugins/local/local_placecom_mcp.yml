@@ -1,7 +1,7 @@
 component: local_placecom_mcp
 source: https://github.com/RohanParmar22/moodle-local_placecom_mcp
 maintainers:
-- github: GOJO22G
+- github: RohanParmar22
 tier: 0
 status: active
 discovered: '2026-10-03'

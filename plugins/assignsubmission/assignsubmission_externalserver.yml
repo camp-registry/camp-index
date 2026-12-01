@@ -1,7 +1,7 @@
 component: assignsubmission_externalserver
 source: https://github.com/academic-moodle-cooperation/moodle-assignsubmission_externalserver
 maintainers:
-- github: think-modular-digital-solutions-GmbH
+- github: academic-moodle-cooperation
 tier: 0
 status: active
 discovered: '2026-07-11'

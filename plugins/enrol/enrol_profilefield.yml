@@ -1,7 +1,7 @@
 component: enrol_profilefield
 source: https://github.com/vfremaux/moodle-enrol_profilefield
 maintainers:
-- gitlab: riddler_arg
+- github: vfremaux
 tier: 0
 status: active
 discovered: '2026-07-11'

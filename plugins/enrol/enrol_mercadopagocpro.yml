@@ -1,7 +1,7 @@
 component: enrol_mercadopagocpro
 source: https://github.com/JulioTentorAssociates/moodle-enrol_mercadopagocpro
 maintainers:
-- github: jtentor
+- github: JulioTentorAssociates
 tier: 0
 status: active
 discovered: '2026-09-04'

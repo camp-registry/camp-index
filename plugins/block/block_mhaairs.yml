@@ -1,7 +1,7 @@
 component: block_mhaairs
 source: https://github.com/itamart/moodle-block_mhaairs
 maintainers:
-- github: daveyboond
+- github: itamart
 tier: 0
 status: active
 discovered: '2026-07-11'

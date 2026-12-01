@@ -1,10 +1,10 @@
 component: auth_joomdle
 source: https://github.com/aduranterres/auth_joomdle
 maintainers:
-- github: TELELAB
+- github: aduranterres
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-2.0
-summary: This directoty must be in /moodle/auth (Este directorio debe ir en /moodle/auth)
+summary: Joomdle auth plugin for Moodle

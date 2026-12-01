@@ -1,12 +1,13 @@
 component: assignfeedback_poodll
 source: https://github.com/justinhunt/moodle-assignfeedback_poodll
 maintainers:
-- github: udir-moodle
+- github: justinhunt
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This repository is a Composer/Packagist mirror of the Moodle plugin
+summary: Assignment feedback plugin for Moodle 2.3+ that allows recording audio and
+  video or submitting images as feedback
 dependencies:
   filter_poodll: 2018012001

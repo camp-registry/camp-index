@@ -1,10 +1,10 @@
 component: mod_board
 source: https://github.com/brickfield/moodle-mod_board
 maintainers:
-- gitlab: dne-elearning/moodle-magistere
+- github: brickfield
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: Copyright (C) 2026 Brickfield Education Labs
+summary: Board is a collaborative post-it board activity for Moodle students.

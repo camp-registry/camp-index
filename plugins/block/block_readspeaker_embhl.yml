@@ -1,10 +1,11 @@
 component: block_readspeaker_embhl
 source: https://github.com/andstenberg-rs/moodle-block_readspeaker_embhl
 maintainers:
-- github: udir-moodle
+- github: andstenberg-rs
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This repository is a Composer/Packagist mirror of the Moodle plugin
+summary: Moodle block which inserts a Listen button on pages that enable users to
+  listen to content using ReadSpeaker text-to-speech functionality.

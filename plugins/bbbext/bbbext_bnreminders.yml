@@ -1,7 +1,7 @@
 component: bbbext_bnreminders
 source: https://github.com/blindsidenetworks-moodle/moodle-bbbext_bnreminders
 maintainers:
-- github: blindsidenetworks-ps
+- github: blindsidenetworks-moodle
 tier: 0
 status: active
 discovered: '2026-09-04'

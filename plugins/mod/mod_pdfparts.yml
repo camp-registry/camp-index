@@ -1,7 +1,7 @@
 component: mod_pdfparts
 source: https://github.com/radudumbraveanu/moodle-mod_pdfparts
 maintainers:
-- github: vundicind
+- github: radudumbraveanu
 tier: 0
 status: active
 discovered: '2026-07-11'

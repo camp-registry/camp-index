@@ -1,7 +1,7 @@
 component: gradeexport_enhancedxls
 source: https://github.com/MoodleMods/Moodle-Enhanced_xls_grade_export
 maintainers:
-- github: rvincenti07
+- github: MoodleMods
 tier: 0
 status: active
 discovered: '2026-11-03'

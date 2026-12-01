@@ -1,7 +1,7 @@
 component: enrol_pagseguro
 source: https://github.com/danielneis/moodle-enrol_pagseguro
 maintainers:
-- github: AgattiTech
+- github: danielneis
 tier: 0
 status: active
 discovered: '2026-08-03'

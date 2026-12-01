@@ -1,7 +1,7 @@
 component: local_aceengine
 source: https://gitlab.com/letstudygroup/moodle-local_aceengine
 maintainers:
-- gitlab: b82a9a13
+- gitlab: letstudygroup
 tier: 0
 status: active
 discovered: '2026-07-11'

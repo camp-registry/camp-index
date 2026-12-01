@@ -1,7 +1,7 @@
 component: local_lumination
 source: https://github.com/lum-earth/moodle-local_lumination
 maintainers:
-- github: Borjablm
+- github: lum-earth
 tier: 0
 status: active
 discovered: '2026-07-11'

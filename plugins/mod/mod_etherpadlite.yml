@@ -1,10 +1,11 @@
 component: mod_etherpadlite
 source: https://github.com/moodlehu/moodle-mod_etherpadlite
 maintainers:
-- gitlab: dne-elearning/moodle-magistere
+- github: moodlehu
 tier: 0
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
-summary: This is a module, which integrates etherpad-lite in Moodle 3.5 or higher
+summary: This is a moodle plugin for etherpadlite, developed at the Humboldt Universität
+  zu Berlin

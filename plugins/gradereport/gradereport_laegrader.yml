@@ -1,10 +1,10 @@
 component: gradereport_laegrader
 source: https://github.com/bobpuffer/moodle-gradereport_laegrader
 maintainers:
-- github: CLAMP-IT
+- github: bobpuffer
 tier: 0
 status: active
 discovered: '2026-07-23'
 releases: []
 license: GPL-3.0
-summary: 1. Remove any pre-existing versions of the laegrader report
+summary: LAE Grader Report for 2.3 to 2.6

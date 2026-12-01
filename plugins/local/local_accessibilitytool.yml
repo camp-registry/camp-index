@@ -1,7 +1,7 @@
 component: local_accessibilitytool
 source: https://github.com/sharpprojects/moodle-local_accessibilitytool
 maintainers:
-- github: sharpchi
+- github: sharpprojects
 tier: 0
 status: active
 discovered: '2026-07-11'

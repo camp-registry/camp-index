@@ -1,7 +1,7 @@
 component: block_poll
 source: https://github.com/open-lms-open-source/moodle-block_poll
 maintainers:
-- gitlab: rrusso33
+- github: open-lms-open-source
 tier: 0
 status: active
 discovered: '2026-07-11'
