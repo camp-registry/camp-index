@@ -2,9 +2,22 @@ component: datafield_regex
 source: https://github.com/srobotta/moodle-datafield_regex
 maintainers:
 - github: srobotta
-tier: 0
+- name: Stephan Robotta
+tier: 1
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: Moodle plugin for a new datatype regex in the database activity.
+description: |
+  Provides a new field type to the database activity.
+  The field works the same way as the shorttext field type. However,
+  a regular expression can be used to validate the field input. A custom
+  error message can be provided to the user when his input didn't match the
+  regular expession.
+  The use case of such  a field is when a certain value is requested, such
+  as a registration number etc. that follows a certain format to prevend
+  mal formed data.
+security: https://github.com/srobotta/moodle-datafield_regex/security/advisories
+labels:
+  - fully-free
