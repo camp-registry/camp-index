@@ -2,10 +2,14 @@ component: report_ldapaccounts
 source: https://github.com/srobotta/moodle-report_ldapaccounts
 maintainers:
 - github: srobotta
-tier: 0
+- name: Stephan Robotta
+tier: 1
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: This plugin displays a report page and matches user accounts in Moodle with
   an LDAP
+security-contact: https://github.com/srobotta/moodle-report_ldapaccounts/security/advisories
+labels:
+- fully-free
