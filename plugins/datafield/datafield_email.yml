@@ -2,9 +2,13 @@ component: datafield_email
 source: https://github.com/srobotta/moodle-datafield_email
 maintainers:
 - github: srobotta
-tier: 0
+  name: Stephan Robotta
+tier: 1
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: Moodle plugin for new field type email for the database activity.
+security-contact: https://github.com/srobotta/moodle-datafield_email/security/advisories/new
+labels:
+- fully-free
