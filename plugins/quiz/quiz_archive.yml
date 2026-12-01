@@ -80,6 +80,25 @@ releases:
   listing-sha256: 5eef7e63ecabee3c760fe5e225fcda2573b735f66a389178ca825a9314a5aa71
   published: '2026-10-29T16:13:59Z'
   released: '2026-10-29T16:08:57Z'
+- version: v5.3-r3
+  tag: v5.3-r3
+  commit: 9719e0ff3bab58b1079aecb6c1a20bc49b644046
+  moodle-version: 2026120100
+  supported-moodle:
+  - '4.0'
+  - '4.1'
+  - '4.2'
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 2397559d766338b9d2084b64ccb341c3b86ceff498e0f7a58cfc1f86801ff5cd
+  listing-sha256: 5eef7e63ecabee3c760fe5e225fcda2573b735f66a389178ca825a9314a5aa71
+  published: '2026-12-01T23:33:41Z'
+  released: '2026-12-01T23:27:10Z'
 license: GPL-3.0
 summary: moodle-quizarchive
 security-contact: https://github.com/bfh/moodle-quiz_archive/security
