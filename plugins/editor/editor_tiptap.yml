@@ -1,5 +1,5 @@
 component: editor_tiptap
-source: https://github.com/moodle-by-kelsoncm/editor_tiptap
+source: https://github.com/moodle-by-kelsoncm/moodle-editor_tiptap
 maintainers:
 - github: moodle-by-kelsoncm
 tier: 0

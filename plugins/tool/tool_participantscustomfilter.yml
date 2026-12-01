@@ -1,5 +1,5 @@
 component: tool_participantscustomfilter
-source: https://github.com/moodle-by-kelsoncm/tool_participantscustomfilter
+source: https://github.com/moodle-by-kelsoncm/moodle-tool_participantscustomfilter
 maintainers:
 - github: moodle-by-kelsoncm
 tier: 0

@@ -1,5 +1,5 @@
 component: tool_sentry
-source: https://github.com/EsdrasCaleb/moodle-tool_sentry
+source: https://github.com/moodle-observability/moodle-tool_sentry
 maintainers:
 - github: EsdrasCaleb
 tier: 0
