@@ -94,8 +94,12 @@ jobs:
           if [ -z "$findings" ]; then
             echo "nothing needing a human"; exit 0
           fi
-          existing=$(gh issue list --state open --search "in:title \"$title\"" \
-            --json number --jq '.[0].number // empty')
+          # Closed issues count too: closing the issue accepts its finding
+          # set, so an unchanged set stays silent instead of opening a new
+          # issue every day. A changed set reopens the newest one.
+          read -r existing existing_state < <(gh issue list --state all \
+            --search "in:title \"$title\"" --json number,title,state \
+            --jq "map(select(.title == \"$title\")) | sort_by(.number) | last // empty | \"\(.number) \(.state)\"") || true
           if [ -n "$existing" ]; then
             latest=$(gh issue view "$existing" --json body,comments \
               --jq '[.body] + [.comments[].body] | map(select(contains("NEEDS HUMAN"))) | last // ""')
@@ -109,6 +113,9 @@ jobs:
           ${findings}
           \`\`\`"
           if [ -n "$existing" ]; then
+            if [ "$existing_state" = "CLOSED" ]; then
+              gh issue reopen "$existing"
+            fi
             gh issue comment "$existing" --body "$body"
           else
             gh issue create --title "$title" --body "$body" --label org-claim
