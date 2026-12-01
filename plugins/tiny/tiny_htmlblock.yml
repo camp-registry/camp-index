@@ -2,13 +2,13 @@ component: tiny_htmlblock
 source: https://github.com/srobotta/moodle-tiny_htmlblock
 maintainers:
 - github: srobotta
-- name: Stephan Robotta
+  name: Stephan Robotta
 tier: 1
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: A TinyMCE plugin to add predefined html snippets for a better course design
-security-contact: https://github.com/srobotta/moodle-tiny_htmlblock/security/advisories
+security-contact: https://github.com/srobotta/moodle-tiny_htmlblock/security/advisories/new
 labels:
 - fully-free
