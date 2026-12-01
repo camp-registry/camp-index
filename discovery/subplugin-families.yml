@@ -181,3 +181,13 @@ vrroomruntime:
   name: VR room runtimes
   established: "2026-10-10"
   issue: https://github.com/camp-registry/camp-index/issues/543
+userdeleteaction:
+  parent: tool_userautodelete
+  name: User auto-delete actions
+  established: "2026-12-01"
+  issue: https://github.com/camp-registry/camp-index/issues/670
+videoprogresssource:
+  parent: local_video_bridge
+  name: Video Bridge sources
+  established: "2026-12-01"
+  issue: https://github.com/camp-registry/camp-index/issues/671
