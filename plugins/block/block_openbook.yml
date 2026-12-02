@@ -74,8 +74,25 @@ releases:
   listing-sha256: ad8b4e69ba63757b54236391dac5ea3c45c1a774883db7344e8a16d16b50ca09
   published: '2026-10-23T19:24:29Z'
   released: '2026-10-23T19:20:14Z'
+- version: v5.3-r5
+  tag: v5.3-r5
+  commit: 803c23af13919865feebc5b0b55d6355fbfe5271
+  moodle-version: 2026120200
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  dependencies:
+    mod_openbook: 2026040100
+  zip-sha256: 3b4942a5c8343747171c40035374e69acf0d69ea952a232fe422984f71798264
+  listing-sha256: 8301a75de2b8eca846bcde89f586955aee83b5b0b98677d2e04ddc12fb0db666
+  published: '2026-12-02T10:50:18Z'
+  released: '2026-12-02T10:47:51Z'
 license: GPL-3.0
-summary: The Openbook Resource Block provides links to files provided by a Openbook
+summary: >-
+  The Openbook Resource Block provides links to files provided by a Openbook
   Resource Folder (mod_openbook).
 security-contact: https://github.com/lucaboesch/moodle-block_openbook/security/advisories/new
 labels:
