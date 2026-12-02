@@ -7,9 +7,24 @@ security-contact: https://github.com/sebsoftnl/moodle-tool_usersuspension/securi
 labels:
 - fully-free
 - commercial-support-available
-tier: 1
+tier: 2
 status: active
 discovered: '2026-07-11'
-releases: []
+releases:
+- version: 4.0.7.0
+  tag: 4.0.7.0
+  commit: 2ef75d1fe5d5877604e2d902322568bf448257a9
+  moodle-version: 2026120102
+  supported-moodle:
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: fcdc309f747f084113209637769c9579f73934cf6cd024fa2c519762c31aabee
+  listing-sha256: f5ce67f53ce78851c94d710f0152d62dfa1b408af6cfc97f150b2f12fcc3cb90
+  published: '2026-12-02T13:12:24Z'
+  released: '2026-12-02T12:57:32Z'
 license: GPL-3.0
 summary: SEBSOFT USERSUSPENSION PLUGIN
