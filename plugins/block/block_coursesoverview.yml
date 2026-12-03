@@ -8,6 +8,6 @@ discovered: '2026-10-03'
 releases: []
 license: GPL-3.0
 dependencies:
-  local_coursesoverview: 2026092302
+  local_coursesoverview: 2026112505
 summary: Moodle-Block für interne Zwecke. Er zeigt auf der Kursseite den Fortschritt
   an —
