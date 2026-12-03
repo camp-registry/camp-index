@@ -1,9 +1,13 @@
 component: block_dimensions
 source: https://github.com/uaiblaine/moodle-block_dimensions
 source-repo-id: 1162831406
+security-contact: https://github.com/uaiblaine/camp-claim/security/advisories/new
 maintainers:
 - github: uaiblaine
 tier: 1
+labels:
+- fully-free
+org-claim: uaiblaine
 status: active
 discovered: '2026-07-11'
 releases: []
@@ -11,9 +15,6 @@ license: GPL-3.0
 summary: 'A Moodle block plugin that turns the learner''s active learning plans into
   a dashboard of visual cards: learning plan cards with a competency progress trail,
   and competency cards giving direct access to each competency''s courses.'
-security-contact: https://github.com/uaiblaine/moodle-block_dimensions/security
-labels:
-- fully-free
 dependencies:
   tool_lp: any
   local_dimensions: 2026100500

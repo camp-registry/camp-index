@@ -1,15 +1,16 @@
 component: availability_competency
 source: https://github.com/uaiblaine/moodle-availability_competency
 source-repo-id: 1181743442
+security-contact: https://github.com/uaiblaine/camp-claim/security/advisories/new
 maintainers:
 - github: uaiblaine
 tier: 1
+labels:
+- fully-free
+org-claim: uaiblaine
 status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: Moodle availability plugin, which lets users restrict resources, activities,
   and sections based on course competency.
-security-contact: https://github.com/uaiblaine/moodle-availability_competency/security
-labels:
-- fully-free

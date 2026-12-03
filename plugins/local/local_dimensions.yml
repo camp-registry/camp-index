@@ -1,9 +1,13 @@
 component: local_dimensions
 source: https://github.com/uaiblaine/moodle-local_dimensions
 source-repo-id: 1162825620
+security-contact: https://github.com/uaiblaine/camp-claim/security/advisories/new
 maintainers:
 - github: uaiblaine
 tier: 1
+labels:
+- fully-free
+org-claim: uaiblaine
 status: active
 discovered: '2026-07-11'
 releases: []
@@ -11,6 +15,3 @@ license: GPL-3.0
 summary: This plugin for Moodle expands the native competency framework with new visual
   interfaces, admin panels, and full custom fields support, all without creating new
   database tables.
-security-contact: https://github.com/uaiblaine/moodle-local_dimensions/security
-labels:
-- fully-free
