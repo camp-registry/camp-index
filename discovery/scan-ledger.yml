@@ -173883,6 +173883,16 @@ repos:
     first-seen: '2026-09-04'
     last-checked: '2026-11-03'
     probed: '2026-11-15'
+  uaiblaine/moodle-certificateelement_enrolapply:
+    outcome: written
+    detail: listed as certificateelement_enrolapply
+    first-seen: '2026-12-03'
+    last-checked: '2026-12-03'
+  uaiblaine/moodle-certificateelement_enrolstart:
+    outcome: written
+    detail: listed as certificateelement_enrolstart
+    first-seen: '2026-12-03'
+    last-checked: '2026-12-03'
   uaiblaine/moodle-customfield_pattern:
     outcome: written
     detail: listed as customfield_pattern
@@ -173916,6 +173926,11 @@ repos:
     first-seen: '2026-09-04'
     last-checked: '2026-11-03'
     probed: '2026-11-15'
+  uaiblaine/moodle-local_evidencehub:
+    outcome: written
+    detail: listed as local_evidencehub
+    first-seen: '2026-12-03'
+    last-checked: '2026-12-03'
   uaiblaine/moodle-local_groupdist:
     outcome: exists
     detail: component local_groupdist already registered (first-come, RFC §8)
@@ -173955,6 +173970,11 @@ repos:
     last-checked: '2026-11-03'
     component: profilefield_brasilufmunicipio
     probed: '2026-11-15'
+  uaiblaine/moodle-profilefield_pattern:
+    outcome: written
+    detail: listed as profilefield_pattern
+    first-seen: '2026-12-03'
+    last-checked: '2026-12-03'
   uaiblaine/moodle-profilefield_repeatable:
     outcome: exists
     detail: component profilefield_repeatable already registered (first-come, RFC
@@ -173962,6 +173982,11 @@ repos:
     first-seen: '2026-07-11'
     last-checked: '2026-11-03'
     probed: '2026-11-15'
+  uaiblaine/moodle-theme_dimensions:
+    outcome: written
+    detail: listed as theme_dimensions
+    first-seen: '2026-12-03'
+    last-checked: '2026-12-03'
   ualberta-eclass/moodle-block_course_overview_lite:
     outcome: no-version-php
     detail: no parseable version.php at root of branch master

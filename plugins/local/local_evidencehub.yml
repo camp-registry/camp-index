@@ -1,0 +1,11 @@
+component: local_evidencehub
+source: https://github.com/uaiblaine/moodle-local_evidencehub
+maintainers:
+- github: uaiblaine
+tier: 0
+status: active
+discovered: '2026-12-03'
+releases: []
+license: GPL-3.0
+summary: 'Moodle local plugin: validity of competency evidence, readiness per learning
+  plan template, and verifiable dossiers (Moodle 5.3)'

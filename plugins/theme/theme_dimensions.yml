@@ -1,0 +1,16 @@
+component: theme_dimensions
+source: https://github.com/uaiblaine/moodle-theme_dimensions
+maintainers:
+- github: uaiblaine
+tier: 0
+status: active
+discovered: '2026-12-03'
+releases: []
+license: GPL-3.0
+summary: Moodle theme (Boost Union child) focused on course discovery, course landing
+  pages and the user experience of the competency framework.
+dependencies:
+  theme_boost_union: 2026100503
+  local_unlistedcourses: 2026100506
+  local_dimensions: 2026100543
+  block_dimensions: 2026100508

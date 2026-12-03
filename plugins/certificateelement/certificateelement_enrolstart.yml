@@ -1,0 +1,13 @@
+component: certificateelement_enrolstart
+source: https://github.com/uaiblaine/moodle-certificateelement_enrolstart
+maintainers:
+- github: uaiblaine
+tier: 0
+status: active
+discovered: '2026-12-03'
+releases: []
+license: GPL-3.0
+summary: 'Moodle certificate element (tool_certificate): prints the date the learner''s
+  enrolment in the course started, whatever the enrolment method.'
+dependencies:
+  tool_certificate: 2026100601

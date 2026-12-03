@@ -1,0 +1,13 @@
+component: profilefield_pattern
+source: https://github.com/uaiblaine/moodle-profilefield_pattern
+maintainers:
+- github: uaiblaine
+tier: 0
+status: active
+discovered: '2026-12-03'
+releases: []
+license: GPL-3.0
+summary: 'Moodle user profile field type: single-line text with the input mask and
+  validation of customfield_pattern (CPF, CNPJ, CEP, phone, custom masks, regex)'
+dependencies:
+  customfield_pattern: 2026100500
