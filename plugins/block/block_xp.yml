@@ -112,6 +112,21 @@ releases:
   published: '2026-10-03T11:28:48Z'
   released: '2026-10-03T10:26:28Z'
   listing-sha256: 38ef05b6d16f1dcc80e9963fab8a4734a24265a67b3b56ca6c6dc7a1f5df3e99
+- version: '21.1'
+  tag: v21.1
+  commit: e7acd1722c95b9706a46cd3ec7e3aee44451030f
+  moodle-version: 2026100302
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 3ffb4e767aa6aa9e974b2f3079f628e6c5870c1b5e2dca3a4459b85c76b1d308
+  listing-sha256: 38ef05b6d16f1dcc80e9963fab8a4734a24265a67b3b56ca6c6dc7a1f5df3e99
+  published: '2026-12-03T08:40:55Z'
+  released: '2026-12-03T08:39:34Z'
 license: GPL-3.0
-summary: A gamification plugin for Moodle allowing learners to gain experience points
+summary: >-
+  A gamification plugin for Moodle allowing learners to gain experience points
   and level up.
