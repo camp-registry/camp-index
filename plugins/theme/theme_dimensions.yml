@@ -1,8 +1,13 @@
 component: theme_dimensions
 source: https://github.com/uaiblaine/moodle-theme_dimensions
+source-repo-id: 1419911991
+security-contact: https://github.com/uaiblaine/camp-claim/security/advisories/new
 maintainers:
 - github: uaiblaine
-tier: 0
+tier: 1
+labels:
+- fully-free
+org-claim: uaiblaine
 status: active
 discovered: '2026-12-03'
 releases: []

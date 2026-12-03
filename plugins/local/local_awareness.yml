@@ -1,8 +1,13 @@
 component: local_awareness
 source: https://github.com/uaiblaine/moodle-local_awareness
+source-repo-id: 1200052405
+security-contact: https://github.com/uaiblaine/camp-claim/security/advisories/new
 maintainers:
 - github: uaiblaine
-tier: 0
+tier: 1
+labels:
+- fully-free
+org-claim: uaiblaine
 status: active
 discovered: '2026-07-11'
 releases: []
