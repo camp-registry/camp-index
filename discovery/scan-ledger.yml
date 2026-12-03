@@ -173943,6 +173943,13 @@ repos:
     first-seen: '2026-07-11'
     last-checked: '2026-11-03'
     probed: '2026-11-15'
+  uaiblaine/moodle-local_profilefield_repeatable:
+    outcome: opted-out
+    detail: listing removed at maintainer request (camp-index#917); repository renamed
+      to uaiblaine/moodle-local_dictionaries, which stays listed as local_dictionaries
+    component: local_profilefield_repeatable
+    first-seen: '2026-07-11'
+    last-checked: '2026-12-03'
   uaiblaine/moodle-local_repeatable:
     outcome: written
     detail: listed as local_repeatable
