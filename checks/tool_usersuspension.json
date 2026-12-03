@@ -1,0 +1,1 @@
+{"checked": "2026-12-02", "checker": 5, "component": "tool_usersuspension", "versions": {"4.0.7.0": {"commit": "2ef75d1fe5d5877604e2d902322568bf448257a9", "errors": 0, "facets": {"amd": 4, "code": 5}, "files": 1, "phplint": true, "rules": {"moodle.Commenting.InlineComment.NotCapital": 1}, "tag": "4.0.7.0", "warnings": 1}}}
