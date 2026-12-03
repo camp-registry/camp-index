@@ -6,12 +6,25 @@ maintainers:
 security-contact: https://github.com/pedrolois/moodle-theme_flexium/security
 labels:
 - fully-free
-tier: 1
+tier: 2
 status: active
 discovered: '2026-11-03'
-releases: []
+releases:
+- version: 1.0.3
+  tag: v1.0.3
+  commit: d888c34670f914a8869eddd8007dfb077ccdf88d
+  moodle-version: 2026120300
+  supported-moodle:
+  - '5.3'
+  dependencies:
+    theme_boost: 2026100500
+  zip-sha256: 035e6f14c49db4b3bc10386af3044fc37dc1844e0fdddb5fb1ef3f30783028f1
+  listing-sha256: ad77c4870bade2647c75a6b7029a2b06f94067e1b8e5cfca1a375e3adbd45a4e
+  published: '2026-12-03T22:09:38Z'
+  released: '2026-12-03T22:09:05Z'
 license: GPL-3.0
-summary: 'Flexium: a flexible Moodle theme. Design more. Code less. A dynamic, configurable
-  Moodle theme that puts you in control.'
+summary: >-
+  Flexium: a flexible Moodle theme. Design more. Code less. A dynamic,
+  configurable Moodle theme that puts you in control.
 dependencies:
   theme_boost: 2026100500
