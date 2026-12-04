@@ -191,3 +191,23 @@ videoprogresssource:
   name: Video Bridge sources
   established: "2026-12-01"
   issue: https://github.com/camp-registry/camp-index/issues/671
+smarturlmeta:
+  parent: mod_smarturl
+  name: Smart URL metadata types
+  established: "2026-12-04"
+  issue: https://github.com/camp-registry/camp-index/issues/929
+smarturlplayer:
+  parent: mod_smarturl
+  name: Smart URL players
+  established: "2026-12-04"
+  issue: https://github.com/camp-registry/camp-index/issues/930
+smarturlsource:
+  parent: mod_smarturl
+  name: Smart URL resource catalogues
+  established: "2026-12-04"
+  issue: https://github.com/camp-registry/camp-index/issues/931
+tiptap:
+  parent: editor_tiptap
+  name: TipTap plugins
+  established: "2026-12-04"
+  issue: https://github.com/camp-registry/camp-index/issues/932
