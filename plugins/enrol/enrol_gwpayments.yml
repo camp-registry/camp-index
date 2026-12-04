@@ -7,9 +7,23 @@ security-contact: https://github.com/sebsoftnl/moodle-enrol_gwpayments/security
 labels:
 - fully-free
 - commercial-support-available
-tier: 1
+tier: 2
 status: active
 discovered: '2026-07-11'
-releases: []
+releases:
+- version: 1.6.0
+  tag: 1.6.0
+  commit: 5bf3d9f8f0ec2a9240d949710604e6e2fcde8805
+  moodle-version: 2026120400
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 9dd23431203b83f7c3e6039bbe6f88251c15d76e3563b84e1567db38cd95d0c6
+  listing-sha256: 7336f38095252f574c8ea6290f76c988913c78e0fa0a54e76ee7bcdb68d3d35e
+  published: '2026-12-04T16:03:13Z'
+  released: '2026-12-04T15:16:13Z'
 license: GPL-3.0
 summary: SEBSOFT PAYMENTS ENROLMENT PLUGIN
