@@ -8,10 +8,26 @@ labels:
 - external-account
 - paid-service
 - commercial-support-available
-tier: 1
+tier: 2
 status: active
 discovered: '2026-07-11'
-releases: []
+releases:
+- version: v1.0.6
+  tag: 1.0.6
+  commit: 1318e2f29c1de59fec6e423b0f08a62db37c917b
+  moodle-version: 2026120400
+  supported-moodle:
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 9f1d2f1d64e65af98a574427f84e24be5b57f629e641bc47a35aa5740c6f21ba
+  listing-sha256: fcf8cde82555526c9136aa71e91a51e1c25951b09c7f0ab0c2c78003c31937d2
+  published: '2026-12-04T15:21:55Z'
+  released: '2026-12-04T15:13:55Z'
 license: GPL-3.0
-summary: The Mollie payment gateway provides a Payment Gateway for Mollie that can
-  be used
+summary: >-
+  The Mollie payment gateway provides a Payment Gateway for Mollie that can be
+  used
