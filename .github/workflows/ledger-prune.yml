@@ -20,6 +20,15 @@ on:
 permissions:
   contents: read           # pushes use the app token, not GITHUB_TOKEN
 
+# One ledger writer at a time (camp-index#934): the discovery scan and
+# the nightly ledger prune both rewrite discovery/scan-ledger.yml and
+# rebase before pushing, so a second writer fails at the end on a ledger
+# conflict. The shared group queues instead of overlapping; GitHub keeps
+# one pending run per group, so a newer queued run replaces an older one.
+concurrency:
+  group: scan-ledger
+  cancel-in-progress: false
+
 jobs:
   prune:
     # Runs only in the canonical repository: a fork with Actions enabled
