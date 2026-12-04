@@ -141,8 +141,7 @@ releases:
   published: '2026-11-29T16:47:46Z'
   released: '2026-11-29T16:34:01Z'
 license: GPL-3.0
-summary: >-
-  GPL-licensed Moodle Certificate manager element for flexible localized date
+summary: GPL-licensed Moodle Certificate manager element for flexible localized date
   formatting.
 dependencies:
   tool_certificate: any

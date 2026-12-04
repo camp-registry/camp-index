@@ -8,6 +8,6 @@ discovered: '2026-09-04'
 releases: []
 license: GPL-3.0
 dependencies:
-  aiprovider_ragflow: any
+  aiprovider_ragflow: 2026113000
 summary: A course AI tutor as a Moodle block. Placed in a course, it shows a chat
   drawer that answers from a

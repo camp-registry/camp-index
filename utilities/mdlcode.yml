@@ -18,9 +18,9 @@ labels:
 - freemium
 first-seen: '2026-08-13'
 metrics:
-  checked: '2026-12-03'
+  checked: '2026-12-04'
   latest-release:
-    tag: 1.6.6
+    tag: 1.6.7
     url: https://open-vsx.org/extension/LMSCloud/mdlcode
-    date: '2026-10-17T16:09:19.487090Z'
-  updated: '2026-10-17T16:09:19.487090Z'
+    date: '2026-12-03T09:43:19.738562Z'
+  updated: '2026-12-03T09:43:19.738562Z'

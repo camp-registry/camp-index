@@ -1,11 +1,11 @@
-updated: '2026-11-16T03:11:43Z'
+updated: '2026-12-03T00:41:29Z'
 stars: 0
 forks: 1
-open-issues: 0
+open-issues: 3
 archived: false
 latest-tag:
-  tag: v2026090302
-  date: '2026-11-16T02:52:35Z'
-checked: '2026-11-18'
+  tag: v2026120201
+  date: '2026-12-03T00:34:00Z'
+checked: '2026-12-04'
 ci: moodle-plugin-ci
 renamed-to: https://github.com/catalyst/moodle-block_sqlreports

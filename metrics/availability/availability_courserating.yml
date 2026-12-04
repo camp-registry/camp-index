@@ -1,13 +1,13 @@
-updated: '2026-11-06T23:03:39Z'
+updated: '2026-11-28T22:16:55Z'
 stars: 0
 forks: 0
 open-issues: 0
 archived: false
 latest-release:
-  tag: v1.1.0
-  date: '2026-10-28T23:56:04Z'
+  tag: v1.6.0
+  date: '2026-11-28T22:17:01Z'
 latest-tag:
-  tag: camp/v1.1.0
-  date: '2026-11-06T23:03:36Z'
-checked: '2026-11-18'
+  tag: v1.6.0
+  date: '2026-11-28T22:06:20Z'
+checked: '2026-12-04'
 ci: moodle-plugin-ci

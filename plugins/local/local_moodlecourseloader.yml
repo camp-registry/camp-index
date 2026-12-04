@@ -1,5 +1,5 @@
 component: local_moodlecourseloader
-source: https://github.com/LibreriadeSatoshi/moodle-local_moodlecourseloader
+source: https://github.com/ismos-xyz/moodle-local_moodlecourseloader
 maintainers:
 - github: LibreriadeSatoshi
 tier: 0
