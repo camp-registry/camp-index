@@ -1,0 +1,14 @@
+component: smarturlsource_courseurls
+source: https://github.com/didactika/moodle-smarturlsource_courseurls
+maintainers:
+- github: didactika
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Smart URL catalogue extension for Moodle that lets teachers create a Smart
+  URL from a URL activity the course already has, picked from the Choose a resource
+  dialog.
+dependencies:
+  mod_smarturl: 2026112811

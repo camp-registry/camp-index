@@ -1,0 +1,13 @@
+component: smarturlplayer_youtube
+source: https://github.com/didactika/moodle-smarturlplayer_youtube
+maintainers:
+- github: didactika
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Smart URL player extension for Moodle that plays YouTube links in the privacy-enhanced
+  YouTube player, with every option of the player set once for the site.
+dependencies:
+  mod_smarturl: 2026112809

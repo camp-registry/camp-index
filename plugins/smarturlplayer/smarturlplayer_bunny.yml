@@ -1,0 +1,13 @@
+component: smarturlplayer_bunny
+source: https://github.com/didactika/moodle-smarturlplayer_bunny
+maintainers:
+- github: didactika
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Smart URL player extension for Moodle that plays Bunny Stream videos in their
+  player, with site-wide player options, signed addresses and page code.
+dependencies:
+  mod_smarturl: 2026112809

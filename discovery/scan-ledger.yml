@@ -83697,33 +83697,25 @@ repos:
     first-seen: '2026-11-03'
     last-checked: '2026-12-04'
   didactika/moodle-smarturlmeta_identifier:
-    outcome: needs-review
-    detail: unknown plugin type 'smarturlmeta'; family establishment review required
-      before listing (camp-tools#16)
+    outcome: written
+    detail: listed as smarturlmeta_identifier
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
-    component: smarturlmeta_identifier
   didactika/moodle-smarturlplayer_bunny:
-    outcome: needs-review
-    detail: unknown plugin type 'smarturlplayer'; family establishment review required
-      before listing (camp-tools#16)
+    outcome: written
+    detail: listed as smarturlplayer_bunny
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
-    component: smarturlplayer_bunny
   didactika/moodle-smarturlplayer_youtube:
-    outcome: needs-review
-    detail: unknown plugin type 'smarturlplayer'; declares dependency on listed mod_smarturl;
-      family establishment review required before listing (camp-tools#16)
+    outcome: written
+    detail: listed as smarturlplayer_youtube
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
-    component: smarturlplayer_youtube
   didactika/moodle-smarturlsource_courseurls:
-    outcome: needs-review
-    detail: unknown plugin type 'smarturlsource'; family establishment review required
-      before listing (camp-tools#16)
+    outcome: written
+    detail: listed as smarturlsource_courseurls
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
-    component: smarturlsource_courseurls
   didactika/moodle-tool_flowboard:
     outcome: no-version-php
     detail: no parseable version.php at root of branch main
@@ -132340,12 +132332,10 @@ repos:
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
   moodle-by-kelsoncm/moodle-tiptap_office:
-    outcome: needs-review
-    detail: unknown plugin type 'tiptap'; declares dependency on listed editor_tiptap;
-      family establishment review required before listing (camp-tools#16)
+    outcome: written
+    detail: listed as tiptap_office
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
-    component: tiptap_office
   moodle-by-kelsoncm/moodle-tool_participantscustomfilter:
     outcome: exists
     detail: component tool_participantscustomfilter already registered (first-come,

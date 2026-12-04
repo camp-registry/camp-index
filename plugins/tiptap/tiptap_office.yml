@@ -1,0 +1,12 @@
+component: tiptap_office
+source: https://github.com/moodle-by-kelsoncm/moodle-tiptap_office
+maintainers:
+- github: moodle-by-kelsoncm
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Import from Word (.docx) for the Moodle TipTap editor (tiptap_office)
+dependencies:
+  editor_tiptap: 2026112300

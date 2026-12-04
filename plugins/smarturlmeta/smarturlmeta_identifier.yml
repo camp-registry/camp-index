@@ -1,0 +1,13 @@
+component: smarturlmeta_identifier
+source: https://github.com/didactika/moodle-smarturlmeta_identifier
+maintainers:
+- github: didactika
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Smart URL metadata extension for Moodle that adds an ISBN field type: each
+  ISBN-10 or ISBN-13 is checked and saved in one canonical form.'
+dependencies:
+  mod_smarturl: 2026112602
