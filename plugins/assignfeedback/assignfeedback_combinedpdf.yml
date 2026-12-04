@@ -1,0 +1,14 @@
+component: assignfeedback_combinedpdf
+source: https://github.com/jontulloch/moodle-assignfeedback_combinedpdf
+maintainers:
+- github: jontulloch
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle 5.2 Assignment feedback plugin for exporting selected submissions
+  and saved feedback as combined PDF packages in a ZIP.
+dependencies:
+  mod_assign: 2026042000
+  assignfeedback_editpdf: 2026042000

@@ -1,0 +1,11 @@
+component: local_mcp_connector
+source: https://github.com/Teci-AI/moodle-local_mcp_connector
+maintainers:
+- github: Teci-AI
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle local plugin that adds course-authoring web service functions for
+  moodle-mcp-connector. Maintained by Teci.

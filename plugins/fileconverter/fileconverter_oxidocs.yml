@@ -1,0 +1,11 @@
+component: fileconverter_oxidocs
+source: https://github.com/Ryujiyasu/moodle-fileconverter_oxidocs
+maintainers:
+- github: Ryujiyasu
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle document converter: Word and PowerPoint submissions to PDF on your
+  server with oxidocs, no LibreOffice, nothing sent out'

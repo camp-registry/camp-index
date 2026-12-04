@@ -1,0 +1,11 @@
+component: block_compassfont
+source: https://github.com/michaelsw2484-art/moodle-block_compassfont
+maintainers:
+- github: michaelsw2484-art
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'CompassFont: a Moodle block that sets one readable look for a whole course:
+  font type, size, text colour, and section and activity colours.'

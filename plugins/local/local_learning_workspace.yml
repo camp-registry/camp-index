@@ -1,0 +1,13 @@
+component: local_learning_workspace
+source: https://github.com/cutthreat/moodle-local_learning_workspace
+maintainers:
+- github: cutthreat
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Experimental community Moodle local plugin for reusable learning-workspace
+  flows
+dependencies:
+  tool_usertours: 2026042000

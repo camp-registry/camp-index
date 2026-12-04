@@ -1,0 +1,9 @@
+component: local_notice
+source: https://github.com/Palton-s/moodle_notice
+maintainers:
+- github: Palton-s
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

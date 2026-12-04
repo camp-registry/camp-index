@@ -1,0 +1,11 @@
+component: tool_adminagent
+source: https://github.com/jasondorey/moodle-tool_admin_agent
+maintainers:
+- github: jasondorey
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle 5.2+ Admin AI Agent (tool_adminagent) — 1.0.0-alpha. Chat widget with
+  tool-calling, approvals, and function catalog.

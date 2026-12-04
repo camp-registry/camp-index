@@ -1,0 +1,11 @@
+component: logstore_siem
+source: https://github.com/devlms/moodle-logstore_siem
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle log store: security events as JSON lines to a file or syslog, for
+  a SIEM'

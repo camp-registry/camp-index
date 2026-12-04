@@ -1,0 +1,12 @@
+component: mod_peerreviewstudio
+source: https://github.com/jmolpea/moodle-mod_peerreviewstudio
+maintainers:
+- github: jmolpea
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Peer Review Studio (mod_peerreviewstudio): peer review activity for Moodle
+  with rubric reviews, automatic reviewer matching, anonymous feedback and an optional
+  AI second review through the Moodle AI subsystem.'

@@ -1,0 +1,10 @@
+component: auth_captcha
+source: https://github.com/toroxx/moodle-auth-captcha
+maintainers:
+- github: toroxx
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle Login CAPTCHA Plugin

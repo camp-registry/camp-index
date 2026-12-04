@@ -1,0 +1,10 @@
+component: local_enrolconditions
+source: https://github.com/moodle-by-kelsoncm/moodle-local_enrolconditions
+maintainers:
+- github: moodle-by-kelsoncm
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Condition engine for enrol_conditional: enrolcond subplugins and hook'

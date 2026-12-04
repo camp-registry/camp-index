@@ -1,0 +1,11 @@
+component: message_notifyhub
+source: https://github.com/devlms/moodle-message_notifyhub
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle notification hub: one copy per user on the first channel that works,
+  fallback, delivery log, SMS and email results, signed channel installs'

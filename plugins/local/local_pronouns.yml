@@ -1,0 +1,12 @@
+component: local_pronouns
+source: https://github.com/elearning-univie/moodle-local_pronouns
+maintainers:
+- github: elearning-univie
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: The local_pronouns plugin allows users to select their preferred pronouns
+  in their Moodle profile to reflect the diversity of gender identities. This can
+  support an inclusive teaching and learning space.

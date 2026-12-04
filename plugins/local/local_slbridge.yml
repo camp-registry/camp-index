@@ -1,0 +1,10 @@
+component: local_slbridge
+source: https://github.com/nelliemuller/moodle-local_slbridge
+maintainers:
+- github: nelliemuller
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Simulator Learning Bridge for Moodle, Second Life and OpenSimulator

@@ -1,0 +1,12 @@
+component: local_eventcalendar
+source: https://github.com/DigitalAdventureMT/moodle-local_eventcalendar
+maintainers:
+- github: DigitalAdventureMT
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle plugin for site-wide countdown calendars (Advent, Lent, New Year,
+  Halloween, Chinese New Year): daily unlocking boxes, notifications, access rules
+  and reports.'

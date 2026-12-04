@@ -1,0 +1,11 @@
+component: local_alerthub
+source: https://github.com/moodle-observability/moodle-local_alerthub
+maintainers:
+- github: moodle-observability
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle alert hub: deduplicates, routes and digests alerts of other plugins
+  and delivers them through the Message API'

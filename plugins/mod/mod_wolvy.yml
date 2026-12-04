@@ -1,0 +1,13 @@
+component: mod_wolvy
+source: https://github.com/Wolvy-Media-Hub/moodle-mod_wolvy
+maintainers:
+- github: Wolvy-Media-Hub
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle activity: a protected Wolvy video with a per-student watermark and
+  a "watch at least N %" completion rule'
+dependencies:
+  filter_wolvy: 2026112200

@@ -1,0 +1,13 @@
+component: theme_letstudy
+source: https://gitlab.com/letstudygroup/moodle-theme_letstudy
+maintainers:
+- gitlab: letstudygroup
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Letstudy, a free Moodle theme: a child of Boost with shapes, styles, skins,
+  a setup wizard and accessibility tools. Moodle 4.5 to 5.3. By Letstudy Group.'
+dependencies:
+  theme_boost: 2025041400

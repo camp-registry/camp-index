@@ -1,0 +1,11 @@
+component: local_aiquestions_m2
+source: https://github.com/molnar5tamas/moodle-local_aiquestions_m2
+maintainers:
+- github: molnar5tamas
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: This plugin allows you to automatically create questions on a given text
+  using AI providers through Moodle's built-in AI subsystem.

@@ -1,0 +1,9 @@
+component: local_aiquiz
+source: https://github.com/upb-nlp/moodle-local_aiquiz
+maintainers:
+- github: upb-nlp
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

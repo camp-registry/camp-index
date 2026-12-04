@@ -1,0 +1,9 @@
+component: block_mappingtracker
+source: https://github.com/lesavvytinker/moodle-block_mappingtracker
+maintainers:
+- github: lesavvytinker
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

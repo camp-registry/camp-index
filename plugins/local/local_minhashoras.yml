@@ -1,0 +1,11 @@
+component: local_minhashoras
+source: https://github.com/Italosant21/moodle-local_minhashoras
+maintainers:
+- github: Italosant21
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Plugin Moodle que mostra ao aluno, no perfil, quantas horas ele tem em cada
+  categoria de capacitação, e gera relatórios para a gestão com exportação para Excel

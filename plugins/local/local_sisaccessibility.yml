@@ -1,0 +1,9 @@
+component: local_sisaccessibility
+source: https://github.com/gfariasonline/moodle-local_sisaccessibility
+maintainers:
+- github: gfariasonline
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

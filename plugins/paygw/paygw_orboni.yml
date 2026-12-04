@@ -1,0 +1,11 @@
+component: paygw_orboni
+source: https://github.com/orboni/moodle-paygw_orboni
+maintainers:
+- github: orboni
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Orboni for Moodle: crypto payments (USDT, USDC, BTC, ETH and more) for course
+  fees, straight to your own wallets.'

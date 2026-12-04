@@ -1,0 +1,12 @@
+component: local_advancedexport
+source: https://github.com/ruigoncalveskaraoke82/moodle-local_advancedexport
+maintainers:
+- github: ruigoncalveskaraoke82
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle local plugin for advanced export of response data.
+dependencies:
+  mod_questionnaire: 2024080100

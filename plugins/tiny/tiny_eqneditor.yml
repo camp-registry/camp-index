@@ -1,0 +1,10 @@
+component: tiny_eqneditor
+source: https://github.com/willzyba/moodle-tiny_eqneditor
+maintainers:
+- github: willzyba
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Tinymce fxeditor Equation Edtiro plugin for moodle

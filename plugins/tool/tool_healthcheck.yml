@@ -1,0 +1,11 @@
+component: tool_healthcheck
+source: https://github.com/moodle-observability/moodle-tool_healthcheck
+maintainers:
+- github: moodle-observability
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle admin tool providing liveness/readiness endpoints for Kubernetes and
+  load balancers

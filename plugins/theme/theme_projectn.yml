@@ -1,0 +1,9 @@
+component: theme_projectn
+source: https://github.com/ericfalcon/moodle-theme-project-n
+maintainers:
+- github: ericfalcon
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

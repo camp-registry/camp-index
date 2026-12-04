@@ -1,0 +1,11 @@
+component: mod_oksigeniajepyso
+source: https://github.com/OksigeniaSL/moodle-mod_oksigeniajepyso
+maintainers:
+- github: OksigeniaSL
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Exercise routines in Moodle with a 3D figure that keeps the tempo, the side
+  and the sets; every session counts towards completion and grade (Oksigenia Jepyso)

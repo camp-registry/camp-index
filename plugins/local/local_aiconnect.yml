@@ -1,0 +1,10 @@
+component: local_aiconnect
+source: https://github.com/chgold/moodle-ai-connect
+maintainers:
+- github: chgold
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle AI Connect — GoldT WebMCP Bridge for Moodle LMS

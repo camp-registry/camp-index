@@ -1,0 +1,10 @@
+component: workshopeval_teacher
+source: https://github.com/devlms/moodle-workshopeval_teacher
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle Workshop: grade for assessment by closeness to the teacher''s assessment'

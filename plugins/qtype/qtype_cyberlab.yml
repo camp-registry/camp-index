@@ -1,0 +1,13 @@
+component: qtype_cyberlab
+source: https://github.com/blagojevicboban/moodle-qtype_cyberlab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'CyberLab for Moodle: security quiz questions graded on the server (question
+  type)'
+dependencies:
+  filter_cyberlab: 2026120303

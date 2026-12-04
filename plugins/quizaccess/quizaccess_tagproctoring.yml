@@ -1,0 +1,11 @@
+component: quizaccess_tagproctoring
+source: https://github.com/tandreigaabriel/moodle-quizaccess_tagproctoring
+maintainers:
+- github: tandreigaabriel
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: TAG Proctoring — quiz access rule for browser-based exam proctoring in Moodle
+  (commercial)

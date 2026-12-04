@@ -1,0 +1,11 @@
+component: theme_promet
+source: https://github.com/akucharski/moodle-theme-promet
+maintainers:
+- github: akucharski
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  theme_boost: 2025092600

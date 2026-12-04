@@ -1,0 +1,11 @@
+component: local_signupnotify
+source: https://github.com/albertzulu/moodle-local_signupnotify
+maintainers:
+- github: albertzulu
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle local plugin that notifies administrators when users self-register
+  and confirm their email-based accounts.

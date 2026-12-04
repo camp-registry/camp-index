@@ -1,0 +1,10 @@
+component: search_typesense
+source: https://github.com/mfgroupllc/moodle-search_typesense
+maintainers:
+- github: mfgroupllc
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Typesense global search engine plugin for Moodle (GPLv3, freemium-ready)

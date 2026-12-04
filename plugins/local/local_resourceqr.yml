@@ -1,0 +1,11 @@
+component: local_resourceqr
+source: https://github.com/aboarken/moodle-resourceqr
+maintainers:
+- github: aboarken
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Generate and download QR codes for Moodle course resources and activities
+  directly from the activity menu

@@ -1,0 +1,12 @@
+component: local_ltihub
+source: https://github.com/Moodle-in-Niedersachsene-V/local_ltihub
+maintainers:
+- github: Moodle-in-Niedersachsene-V
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  auth_lti: any
+  enrol_lti: any

@@ -1,0 +1,9 @@
+component: local_quickcards
+source: https://github.com/Matheu46/moodle-local_quickcards
+maintainers:
+- github: Matheu46
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

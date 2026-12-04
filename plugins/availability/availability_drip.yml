@@ -1,0 +1,10 @@
+component: availability_drip
+source: https://github.com/devlms/moodle-availability_drip
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle restriction: open content N days after each learner enrolled'

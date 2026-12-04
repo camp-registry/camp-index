@@ -1,0 +1,11 @@
+component: theme_reclaimedwood
+source: https://github.com/adamjenkins/moodle-theme_reclaimedwood
+maintainers:
+- github: adamjenkins
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  theme_boost: 2026100500

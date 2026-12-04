@@ -1,0 +1,9 @@
+component: tool_assessmentgen
+source: https://github.com/pd431/moodle_assessment_generator
+maintainers:
+- github: pd431
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

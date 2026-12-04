@@ -1,0 +1,12 @@
+component: format_sectiontabs
+source: https://github.com/ericfalcon/moodle-format_sectiontabs
+maintainers:
+- github: ericfalcon
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Format de cours accessible avec onglets et menu de sections pour Moodle
+dependencies:
+  format_topics: any

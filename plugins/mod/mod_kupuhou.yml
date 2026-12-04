@@ -1,0 +1,10 @@
+component: mod_kupuhou
+source: https://github.com/adamjenkins/moodle-mod_kupuhou
+maintainers:
+- github: adamjenkins
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Kupu Hou: listen-and-match vocabulary activity for Moodle'

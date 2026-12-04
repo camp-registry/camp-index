@@ -1,0 +1,11 @@
+component: factor_backupcodes
+source: https://github.com/devlms/moodle-factor_backupcodes
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: One-time backup codes for Moodle multi-factor authentication, for lost phones.
+  Moodle 4.5 to 5.3.

@@ -1,0 +1,11 @@
+component: userdeleteaction_resendconfirmation
+source: https://github.com/gams78/moodle-userdeleteaction_resendconfirmation
+maintainers:
+- github: gams78
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  tool_userautodelete: 2026072600

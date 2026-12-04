@@ -1,0 +1,11 @@
+component: block_quickcards
+source: https://github.com/Matheu46/moodle-block_quickcards
+maintainers:
+- github: Matheu46
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: QuickCards is a comprehensive spaced repetition flashcard plugin for Moodle
+  4.x and 5.x built directly as a Moodle Block.

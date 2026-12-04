@@ -1,0 +1,13 @@
+component: filter_mediabank
+source: https://github.com/billsensei/moodle-filter_mediabank
+maintainers:
+- github: billsensei
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Media bank text alternatives for Moodle 5.0 to 5.3: alt text, captions and
+  transcripts from the Media bank (Alpha). Needs contenttype_mediabank.'
+dependencies:
+  contenttype_mediabank: 2026110200

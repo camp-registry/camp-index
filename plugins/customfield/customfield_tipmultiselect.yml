@@ -1,0 +1,13 @@
+component: customfield_tipmultiselect
+source: https://github.com/manaselab/moodle-customfield_tipmultiselect
+maintainers:
+- github: manaselab
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle custom field type for courses that allows selecting multiple values
+  from a shared option list. Requires local_tipmultiselect.
+dependencies:
+  local_tipmultiselect: 2026081200

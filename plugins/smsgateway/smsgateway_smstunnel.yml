@@ -1,0 +1,12 @@
+component: smsgateway_smstunnel
+source: https://github.com/narcisbodea/moodle-smsgateway_smstunnel
+maintainers:
+- github: narcisbodea
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Send Moodle's SMS — MFA sign-in codes and notifications — from your own Android
+  phone, from your own number, through SMSTunnel. A plugin for Moodle's core SMS subsystem
+  (Moodle 4.5+).

@@ -1,0 +1,10 @@
+component: workshopallocation_upload
+source: https://github.com/devlms/moodle-workshopallocation_upload
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle Workshop: allocate reviewers from a CSV, Excel or LibreOffice list'

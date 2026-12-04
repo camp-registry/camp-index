@@ -1,0 +1,11 @@
+component: local_spatialforumpro
+source: https://github.com/ZasZorglub/moodle-local_spatialforumpro
+maintainers:
+- github: ZasZorglub
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  mod_spatialforum: 2026111600

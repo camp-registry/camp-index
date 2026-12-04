@@ -1,0 +1,11 @@
+component: local_examtelemetry
+source: https://github.com/tandreigaabriel/moodle-local_examtelemetry
+maintainers:
+- github: tandreigaabriel
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Exam Telemetry for Moodle: privacy-minimised browser and server diagnostics
+  for quiz attempts, with an explainable incident classifier (local_examtelemetry)'

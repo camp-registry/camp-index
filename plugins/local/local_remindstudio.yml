@@ -1,0 +1,11 @@
+component: local_remindstudio
+source: https://github.com/biruhlxd/moodle-local_remindstudio
+maintainers:
+- github: biruhlxd
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Reminder Studio: automatic reminders and nudges for Moodle learners, built
+  around each learner''s deadline and pace'

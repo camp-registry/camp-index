@@ -1,0 +1,11 @@
+component: assignfeedback_modelsolution
+source: https://github.com/code4teaching/moodle-assignfeedback_modelsolution
+maintainers:
+- github: code4teaching
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle assignment feedback plugin: model solutions released after each student''s
+  own due date'

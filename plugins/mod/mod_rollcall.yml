@@ -1,0 +1,13 @@
+component: mod_rollcall
+source: https://github.com/victordeniz/moodle-mod_rollcall
+maintainers:
+- github: victordeniz
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Actividad que lista a los alumnos del curso y permite al profesorado clasificarlos
+  por categorías (repetidor, Erasmus, etc.). Moodle 5.2 activity module that lists
+  a course's students and lets teachers classify them into colour-coded categories
+  (repeater, Erasmus, etc.).

@@ -1,0 +1,12 @@
+component: block_oksigeniatembiapo
+source: https://github.com/OksigeniaSL/moodle-block_oksigeniatembiapo
+maintainers:
+- github: OksigeniaSL
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle block for the personal area: the dashboard of whoever runs something
+  in the centre, with every Oksigenia service''s urgent alerts together and a door
+  to each (Oksigenia Tembiapo)'

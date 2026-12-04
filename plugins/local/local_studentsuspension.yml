@@ -1,0 +1,11 @@
+component: local_studentsuspension
+source: https://github.com/Italosant21/moodle-local_studentsuspension
+maintainers:
+- github: Italosant21
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Plugin Moodle que suspende alunos de se inscrever em novos cursos por um
+  período, mantendo o acesso aos cursos em andamento

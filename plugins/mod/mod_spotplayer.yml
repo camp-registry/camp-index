@@ -1,0 +1,11 @@
+component: mod_spotplayer
+source: https://github.com/imanirad73/moodle-mod_spotplayer
+maintainers:
+- github: imanirad73
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'SpotPlayer activity module for Moodle: per-student SpotPlayer licences with
+  personal watermarks'

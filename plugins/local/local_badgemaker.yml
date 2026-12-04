@@ -1,0 +1,12 @@
+component: local_badgemaker
+source: https://github.com/Lebanese-Alternative-Learning/Moodle-Badge-Maker
+maintainers:
+- github: Lebanese-Alternative-Learning
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle 4.5 plugin: gives every course one badge drawn from its picture and
+  name (Arabic supported), replaces old badges keeping students'' awards. Made by
+  LAL for Tabshoura. GPL v3.'

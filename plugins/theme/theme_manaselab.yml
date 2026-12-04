@@ -1,0 +1,13 @@
+component: theme_manaselab
+source: https://github.com/manaselab/moodle-theme_manaselab
+maintainers:
+- github: manaselab
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle theme for the MANAS E-LAB digital platform (Kyrgyz-Turkish Manas University,
+  Erasmus+ CBHE project).
+dependencies:
+  theme_boost: 2026042000

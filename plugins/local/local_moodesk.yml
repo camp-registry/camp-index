@@ -1,0 +1,11 @@
+component: local_moodesk
+source: https://github.com/digital-mood/moodle-local_moodesk
+maintainers:
+- github: digital-mood
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: mooDesk (local_moodesk), help desk plugin for Moodle®. Mirror of the released
+  package.

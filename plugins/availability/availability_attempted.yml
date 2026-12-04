@@ -1,0 +1,11 @@
+component: availability_attempted
+source: https://github.com/misko92/moodle-availability_attempted
+maintainers:
+- github: misko92
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle restrict access condition: require a submitted quiz attempt, whatever
+  the grade'

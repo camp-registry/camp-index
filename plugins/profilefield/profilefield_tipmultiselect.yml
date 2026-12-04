@@ -1,0 +1,13 @@
+component: profilefield_tipmultiselect
+source: https://github.com/manaselab/moodle-profilefield_tipmultiselect
+maintainers:
+- github: manaselab
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle user profile field type that allows selecting multiple values from
+  a shared option list. Requires local_tipmultiselect.
+dependencies:
+  local_tipmultiselect: 2026081200

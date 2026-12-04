@@ -1,0 +1,9 @@
+component: local_aiquestiongen
+source: https://github.com/billsensei/moodle-local_aiquestiongen
+maintainers:
+- github: billsensei
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

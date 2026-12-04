@@ -1,0 +1,12 @@
+component: tiny_electrolab
+source: https://github.com/blagojevicboban/moodle-tiny_electrolab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'ElectroLab (tiny): DC circuit simulator for Moodle'
+dependencies:
+  filter_electrolab: 2026120310

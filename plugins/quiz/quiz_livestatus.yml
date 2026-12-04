@@ -1,0 +1,11 @@
+component: quiz_livestatus
+source: https://github.com/wishmerhill/moodle-quiz_livestatus
+maintainers:
+- github: wishmerhill
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle quiz report showing live, in-memory grading of students' saved answers
+  while a quiz is running (vibe coded)

@@ -1,0 +1,10 @@
+component: local_odea
+source: https://github.com/odea-education/moodle-local_odea
+maintainers:
+- github: odea-education
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Odea for Moodle (local_odea): connects a Moodle site to Odea in one click'

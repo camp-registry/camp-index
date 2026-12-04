@@ -1,0 +1,12 @@
+component: mod_classroomtoolbox
+source: https://github.com/billsensei/moodle-mod_classroomtoolbox
+maintainers:
+- github: billsensei
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Classroom Toolbox: a teacher''s toolbox for the classroom screen, in one
+  Moodle activity - name wheel (with a second wheel for pairs), group generator, stopwatch,
+  timers with alarm sounds, counters and scoreboard.'

@@ -1,0 +1,10 @@
+component: local_coursetitan
+source: https://github.com/justaddwater-in/moodle-local_coursetitan
+maintainers:
+- github: justaddwater-in
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: AI course generator for Moodle. Bring your own OpenAI or Claude key, no middleman.

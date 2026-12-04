@@ -1,0 +1,13 @@
+component: bookingextension_examplanning
+source: https://github.com/Wunderbyte-GmbH/moodle-bookingextension_examplanning
+maintainers:
+- github: Wunderbyte-GmbH
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  mod_booking: 2026112000
+  local_wunderbyte_table: 2026112000
+  local_entities: 2026120300

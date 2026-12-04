@@ -1,0 +1,11 @@
+component: availability_permission
+source: https://github.com/108design/moodle-availability_permission
+maintainers:
+- github: 108design
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Restriction by permission for Moodle. Restrict access to Moodle activities
+  and course sections by a Moodle permission.

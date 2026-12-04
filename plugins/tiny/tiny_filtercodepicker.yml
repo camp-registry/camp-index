@@ -1,0 +1,12 @@
+component: tiny_filtercodepicker
+source: https://github.com/108design/moodle-tiny_filtercodepicker
+maintainers:
+- github: 108design
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Find, preview and insert FilterCodes in the Moodle TinyMCE editor.
+dependencies:
+  filter_filtercodes: 2026101200

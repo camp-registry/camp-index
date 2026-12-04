@@ -1,0 +1,11 @@
+component: theme_goias
+source: https://github.com/EliasSantiago/moodle-theme_goias
+maintainers:
+- github: EliasSantiago
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  theme_boost: 2026042000

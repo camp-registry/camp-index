@@ -1,0 +1,13 @@
+component: local_vdsnoemail
+source: https://github.com/vds-gmbh/moodle-local_vdsnoemail
+maintainers:
+- github: vds-gmbh
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'VdS-internal Moodle local plugin: flags users with random-...@vds.de placeholder
+  emails in the noemail profile field used by local_recertify.'
+dependencies:
+  local_recertify: 2026042900

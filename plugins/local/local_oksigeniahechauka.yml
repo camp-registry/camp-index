@@ -1,0 +1,11 @@
+component: local_oksigeniahechauka
+source: https://github.com/OksigeniaSL/moodle-local_oksigeniahechauka
+maintainers:
+- github: OksigeniaSL
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Oksigenia Hechauka: information screens and digital signage managed from
+  Moodle'

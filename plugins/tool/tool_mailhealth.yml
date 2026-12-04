@@ -1,0 +1,11 @@
+component: tool_mailhealth
+source: https://github.com/nomideusz/moodle-tool_mailhealth
+maintainers:
+- github: nomideusz
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle admin tool that finds out why email goes to spam or never arrives:
+  checks mail settings, SPF, DKIM, DMARC and MX.'

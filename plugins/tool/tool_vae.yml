@@ -1,0 +1,11 @@
+component: tool_vae
+source: https://github.com/jeanlouismartinez/moodle-tool_vae
+maintainers:
+- github: jeanlouismartinez
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle admin tool for VAE (validation of acquired experience): a dated,
+  attributed, verifiable trace of skills. Moodle 5.3. GPL v3 or later.'

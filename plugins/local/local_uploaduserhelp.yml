@@ -1,0 +1,11 @@
+component: local_uploaduserhelp
+source: https://github.com/wishmerhill/moodle-local_uploaduserhelp
+maintainers:
+- github: wishmerhill
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle local plugin: help icon and default value for the username template
+  in Upload users (vibe coded)'

@@ -1,0 +1,10 @@
+component: block_redqueen
+source: https://github.com/JRRdeveloper/moodle-block_redqueen
+maintainers:
+- github: JRRdeveloper
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Creation of básic moodle-block-plugin inspired on Resident Evil´s Red Queen

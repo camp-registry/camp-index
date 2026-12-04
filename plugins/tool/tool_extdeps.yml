@@ -1,0 +1,11 @@
+component: tool_extdeps
+source: https://github.com/moodle-observability/moodle-tool_extdeps
+maintainers:
+- github: moodle-observability
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle admin tool that finds and checks the external dependencies of the
+  courses (YouTube, Vimeo, eduplay, SCORM)

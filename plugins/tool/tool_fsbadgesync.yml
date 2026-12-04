@@ -1,0 +1,11 @@
+component: tool_fsbadgesync
+source: https://github.com/ngandrass/moodle-tool_fsbadgesync
+maintainers:
+- github: ngandrass
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: A small Moodle plugin that grants defined badges on foodsharing based on
+  Moodle events

@@ -1,0 +1,13 @@
+component: qtype_codelab
+source: https://github.com/blagojevicboban/moodle-qtype_codelab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'CodeLab question type for Moodle: programming questions graded on Jobe with
+  tests'
+dependencies:
+  tiny_codelab: 2026120924

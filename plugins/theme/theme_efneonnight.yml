@@ -1,0 +1,13 @@
+component: theme_efneonnight
+source: https://github.com/anarosiris/moodle-theme_efneonnight
+maintainers:
+- github: anarosiris
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Neon Night: free dark theme for Moodle 5.2 and 5.3, child of Boost Union.
+  By eLearning Fácil'
+dependencies:
+  theme_boost_union: 2026042019

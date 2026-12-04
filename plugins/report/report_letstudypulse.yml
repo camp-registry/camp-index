@@ -1,0 +1,11 @@
+component: report_letstudypulse
+source: https://gitlab.com/letstudygroup/moodle-report_letstudypulse
+maintainers:
+- gitlab: letstudygroup
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Site pulse for Moodle: new users, enrolments, completions and active users
+  over a period. By Letstudy Group.'

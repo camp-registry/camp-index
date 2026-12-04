@@ -1,0 +1,11 @@
+component: local_learnmetrics
+source: https://github.com/biruhlxd/moodle-local_learnmetrics
+maintainers:
+- github: biruhlxd
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'LearnMetrics: learning analytics and real learning time for Moodle, including
+  SCORM, with site and course dashboards and Report builder sources.'

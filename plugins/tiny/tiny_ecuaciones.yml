@@ -1,0 +1,11 @@
+component: tiny_ecuaciones
+source: https://github.com/SIED-Facultad-de-Ciencias-Economicas/moodle-tiny_ecuaciones
+maintainers:
+- github: SIED-Facultad-de-Ciencias-Economicas
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Visual equation editor for Moodle (TinyMCE): build formulas with buttons,
+  no LaTeX needed.'

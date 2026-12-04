@@ -1,0 +1,13 @@
+component: tool_adeleautogroup
+source: https://github.com/ralferlebach/moodle-tool_adeleautogroup
+maintainers:
+- github: ralferlebach
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  enrol_adele: 2026120200
+  local_adele: 2026120200
+  mod_adele: 2026120200

@@ -1,0 +1,12 @@
+component: mod_visa
+source: https://github.com/smadje/moodle-mod_visa
+maintainers:
+- github: smadje
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Module d''activité Moodle : visas oraux par exercice, demandés par l''étudiant
+  depuis la page du cours, validés par l''enseignant, avec file d''attente, tentatives
+  et barème paramétrables.'

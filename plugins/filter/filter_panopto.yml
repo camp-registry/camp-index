@@ -1,0 +1,15 @@
+component: filter_panopto
+source: https://github.com/Panopto/moodle-filter_panopto
+maintainers:
+- github: Panopto
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: The filter displays Panopto videos in course content where Moodle would otherwise
+  remove the player.
+dependencies:
+  block_panopto: 2026092200
+  mod_lti: any
+  tiny_panoptoltibutton: 2026092200

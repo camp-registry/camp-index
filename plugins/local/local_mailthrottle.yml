@@ -1,0 +1,11 @@
+component: local_mailthrottle
+source: https://github.com/AlainL88/moodle-local_mailthrottle
+maintainers:
+- github: AlainL88
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Lightweight Moodle 5.3+ local plugin to throttle outgoing emails using the
+  before_email_to_user hook (MDL-69724) and atomic file locking.

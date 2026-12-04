@@ -1,0 +1,9 @@
+component: report_evidencereporter
+source: https://github.com/lesavvytinker/moodle-report_evidencereporter
+maintainers:
+- github: lesavvytinker
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

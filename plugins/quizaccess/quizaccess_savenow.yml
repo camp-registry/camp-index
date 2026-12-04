@@ -1,0 +1,12 @@
+component: quizaccess_savenow
+source: https://github.com/FernUni-UniDistance/moodle-quizaccess_savenow
+maintainers:
+- github: FernUni-UniDistance
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle quiz access rule that adds a "Save my answers" button and the Ctrl+S
+  / Cmd+S shortcut to quiz attempt pages, so students can save their answers at any
+  time without leaving the page or finishing the attempt.

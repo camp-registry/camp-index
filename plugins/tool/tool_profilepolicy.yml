@@ -1,0 +1,10 @@
+component: tool_profilepolicy
+source: https://github.com/108design/moodle-tool_profilepolicy
+maintainers:
+- github: 108design
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Profile-based policy documents and acceptance records for Moodle 5.3

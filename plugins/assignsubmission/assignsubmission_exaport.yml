@@ -1,0 +1,11 @@
+component: assignsubmission_exaport
+source: https://github.com/Moodle-in-Niedersachsene-V/assignsubmission_exaport
+maintainers:
+- github: Moodle-in-Niedersachsene-V
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  block_exaport: 2026111202

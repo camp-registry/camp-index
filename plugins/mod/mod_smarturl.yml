@@ -1,0 +1,13 @@
+component: mod_smarturl
+source: https://github.com/didactika/moodle-mod_smarturl
+maintainers:
+- github: didactika
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle activity module for resources that live at a URL: shows them inside
+  Moodle as cards, embeds or viewers, describes them with site-defined fields and
+  builds each learner''s link. Extensible with players, metadata types, catalogues
+  and completion rules.'

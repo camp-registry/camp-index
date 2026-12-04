@@ -1,0 +1,9 @@
+component: format_fredki
+source: https://github.com/lernsteine/moodle-format_fredki
+maintainers:
+- github: lernsteine
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

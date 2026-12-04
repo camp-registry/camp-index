@@ -1,0 +1,12 @@
+component: local_finalgrades
+source: https://github.com/devlms/moodle-local_finalgrades
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Final grade submission for Moodle: teachers submit and lock course totals,
+  an optional approver signs off, and a nightly CSV export goes to the student records
+  system.'

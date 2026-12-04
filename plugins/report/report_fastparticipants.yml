@@ -1,0 +1,12 @@
+component: report_fastparticipants
+source: https://github.com/daniloalexandre182/moodle-report_fastparticipants
+maintainers:
+- github: daniloalexandre182
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle 4.5 course report: fast replacement for the course participants page
+  (/user/index.php) in courses with many users — opens without querying, user search
+  and filters, bulk actions.'

@@ -1,0 +1,13 @@
+component: tiny_shelllab
+source: https://github.com/blagojevicboban/moodle-tiny_shelllab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'ShellLab for Moodle: TinyMCE button that inserts Linux and Git terminal
+  exercises'
+dependencies:
+  filter_shelllab: 2026120302

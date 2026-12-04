@@ -1,0 +1,11 @@
+component: local_flexiset
+source: https://github.com/mkpelletier/moodle-local_flexiset
+maintainers:
+- github: mkpelletier
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: FlexiSet grades a Moodle quiz from a required core plus optional question
+  groups.

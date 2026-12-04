@@ -1,0 +1,14 @@
+component: local_merqamreports
+source: https://github.com/r-sa3di/moodle-local_merqamreports
+maintainers:
+- github: r-sa3di
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle 5.3 Report builder data source for MuTMS program allocations, with
+  company separation (local_merqamreports)
+dependencies:
+  tool_muprog: 2026111753
+  tool_certificate: 2026111000

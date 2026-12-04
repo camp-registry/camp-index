@@ -1,0 +1,11 @@
+component: report_deadlines
+source: https://github.com/devlms/moodle-report_deadlines
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle course report: assignments due soon and how many students have not
+  submitted'

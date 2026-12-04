@@ -1,0 +1,9 @@
+component: mod_scormmakercmi5
+source: https://github.com/grilo-cricri/moodle-mod_scormmakercmi5
+maintainers:
+- github: grilo-cricri
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

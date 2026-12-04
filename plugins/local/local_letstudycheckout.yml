@@ -1,0 +1,11 @@
+component: local_letstudycheckout
+source: https://gitlab.com/letstudygroup/moodle-local_letstudycheckout
+maintainers:
+- gitlab: letstudygroup
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'One-step checkout for Moodle: buy a course in one step with the payment
+  gateways of Moodle. By Letstudy Group.'

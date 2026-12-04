@@ -1,0 +1,11 @@
+component: contenttype_mediabank
+source: https://github.com/billsensei/moodle-contenttype_mediabank
+maintainers:
+- github: billsensei
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: The addition of other types of media files that can be added to the Content
+  Bank in Moodle.

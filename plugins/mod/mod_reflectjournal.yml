@@ -1,0 +1,12 @@
+component: mod_reflectjournal
+source: https://github.com/jeius/moodle-mod_reflectjournal
+maintainers:
+- github: jeius
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Reflection Journal — Moodle 5.3 LTS activity module (portfolio): prompt,
+  single learner entry with deadline, teacher feedback + gradebook grade. Core-API-first,
+  tested, agent-ready.'

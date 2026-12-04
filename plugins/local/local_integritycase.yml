@@ -1,0 +1,11 @@
+component: local_integritycase
+source: https://github.com/devlms/moodle-local_integritycase
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Academic integrity case management for Moodle: report, investigate, student
+  response, decision and appeal, with a full audit trail.'

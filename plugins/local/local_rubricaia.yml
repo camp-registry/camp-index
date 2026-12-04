@@ -1,0 +1,11 @@
+component: local_rubricaia
+source: https://github.com/cdiazbu/moodle-local_rubricaia
+maintainers:
+- github: cdiazbu
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Create, review and apply native Moodle assignment rubrics with the site AI
+  provider or editable offline templates.

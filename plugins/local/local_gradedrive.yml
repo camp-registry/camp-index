@@ -1,0 +1,11 @@
+component: local_gradedrive
+source: https://github.com/GradeDrive/moodle-local_gradedrive
+maintainers:
+- github: GradeDrive
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'GradeDrive for Moodle (local_gradedrive): connects Moodle assignments to
+  GradeDrive AI marking. Read-only copy of our source; issues welcome.'

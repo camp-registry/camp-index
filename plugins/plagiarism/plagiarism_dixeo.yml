@@ -1,0 +1,12 @@
+component: plagiarism_dixeo
+source: https://github.com/dixeo/moodle-plagiarism_dixeo
+maintainers:
+- github: dixeo
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Dixeo plagiarism / authorship plugin for Moodle
+dependencies:
+  local_dixeo: 2026112705

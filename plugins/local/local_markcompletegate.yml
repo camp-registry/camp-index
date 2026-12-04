@@ -1,0 +1,11 @@
+component: local_markcompletegate
+source: https://github.com/pfkellogg/moodle-local_markcompletegate
+maintainers:
+- github: pfkellogg
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle: lock Mark as done until the learner completes (and passes) every
+  H5P on the page. Free, GPL.'

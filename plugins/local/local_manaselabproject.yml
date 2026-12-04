@@ -1,0 +1,10 @@
+component: local_manaselabproject
+source: https://github.com/manaselab/moodle-local_manaselabproject
+maintainers:
+- github: manaselab
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle local plugin with MANAS E-LAB project-specific features and site customisations.

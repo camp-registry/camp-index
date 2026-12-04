@@ -1,0 +1,11 @@
+component: mod_peerfeedback
+source: https://github.com/burkayalgul/moodle-mod_peerfeedback
+maintainers:
+- github: burkayalgul
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle activity: structured peer feedback in activity-owned groups, with
+  teacher review, grading and export.'

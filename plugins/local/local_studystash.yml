@@ -1,0 +1,11 @@
+component: local_studystash
+source: https://github.com/studystashapp/moodle-local_studystash
+maintainers:
+- github: studystashapp
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'StudyStash Moodle plugin: import accessible course files through LTI or
+  OAuth.'

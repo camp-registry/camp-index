@@ -1,0 +1,11 @@
+component: local_kseshpak
+source: https://github.com/valera777pl/moodle-local_kseshpak
+maintainers:
+- github: valera777pl
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle plugin: connect Moodle to KSE Shpak (@kseshpak_bot) with a read-only
+  key, without copying links'

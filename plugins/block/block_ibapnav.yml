@@ -1,0 +1,9 @@
+component: block_ibapnav
+source: https://github.com/AlexssanderTnS/moodle-local-ibapnav
+maintainers:
+- github: AlexssanderTnS
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

@@ -1,0 +1,13 @@
+component: qtype_netlab
+source: https://github.com/blagojevicboban/moodle-qtype_netlab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Auto-graded interactive computer networking quiz question type for Moodle
+  (NetLab)
+dependencies:
+  filter_netlab: 2026120207

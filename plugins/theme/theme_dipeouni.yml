@@ -1,0 +1,14 @@
+component: theme_dipeouni
+source: https://github.com/DIPEO-LearnTech/moodle-theme_dipeouni
+maintainers:
+- github: DIPEO-LearnTech
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'DIPEO Modern University: a free, modern Moodle theme with a landing page,
+  course cards, course hero, dashboard banner and light/dark modes. Moodle 5.3 (main)
+  and 4.5 LTS (MOODLE_405_STABLE).'
+dependencies:
+  theme_boost: 2026100500

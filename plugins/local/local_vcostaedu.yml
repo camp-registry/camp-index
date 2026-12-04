@@ -1,0 +1,9 @@
+component: local_vcostaedu
+source: https://github.com/VCOSTA-Dev/moodle-local_vcostaedu
+maintainers:
+- github: VCOSTA-Dev
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

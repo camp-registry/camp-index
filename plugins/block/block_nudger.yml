@@ -1,0 +1,12 @@
+component: block_nudger
+source: https://github.com/harderth/moodle-block_nudger
+maintainers:
+- github: harderth
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: A Moodle Block Plugin that delivers context-aware nudges to students in the
+  course sidebar, triggered by their behaviour, timing, and semester progress to counter
+  procrastination, low self-regulation, and forum reluctance.

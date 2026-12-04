@@ -1,0 +1,11 @@
+component: local_ai_task_guide
+source: https://github.com/matthiasgruenwald/moodle-local_ai_task_guide
+maintainers:
+- github: matthiasgruenwald
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  local_ai_manager: any

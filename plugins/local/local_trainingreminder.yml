@@ -1,0 +1,10 @@
+component: local_trainingreminder
+source: https://github.com/muhammadshahrukh285-coder/moodle-local_trainingreminder
+maintainers:
+- github: muhammadshahrukh285-coder
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Enterprise training reminder automation for Moodle

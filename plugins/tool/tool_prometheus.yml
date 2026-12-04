@@ -1,0 +1,10 @@
+component: tool_prometheus
+source: https://github.com/moodle-observability/moodle-tool_prometheus
+maintainers:
+- github: moodle-observability
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle admin tool that exposes OpenMetrics/Prometheus metrics

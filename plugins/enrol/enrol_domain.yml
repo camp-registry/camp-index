@@ -1,0 +1,10 @@
+component: enrol_domain
+source: https://github.com/devlms/moodle-enrol_domain
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle enrolment: self enrolment only for chosen email domains'

@@ -1,0 +1,11 @@
+component: videoprogresssource_kinescope
+source: https://github.com/EduardoKrausME/moodle-videoprogresssource_kinescope
+maintainers:
+- github: EduardoKrausME
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  local_video_bridge: 2026102600

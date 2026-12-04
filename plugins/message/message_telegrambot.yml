@@ -1,0 +1,10 @@
+component: message_telegrambot
+source: https://github.com/moodle-by-kelsoncm/moodle-message_telegrambot
+maintainers:
+- github: moodle-by-kelsoncm
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle message processor that delivers notifications through a Telegram bot

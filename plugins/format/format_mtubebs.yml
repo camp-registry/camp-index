@@ -1,0 +1,12 @@
+component: format_mtubebs
+source: https://github.com/sokunthearithmakara/moodle-format_mtubebs
+maintainers:
+- github: sokunthearithmakara
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: MooTube Basic course format for Moodle
+dependencies:
+  mod_interactivevideo: 2026111000

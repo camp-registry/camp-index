@@ -1,0 +1,11 @@
+component: local_doublemark
+source: https://github.com/devlms/moodle-local_doublemark
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Double marking for Moodle Assignment: two independent marks, hidden from
+  each other until both are in. The lead agrees the mark and releases it to the gradebook.'

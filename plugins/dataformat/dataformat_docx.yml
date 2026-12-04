@@ -1,0 +1,11 @@
+component: dataformat_docx
+source: https://github.com/devlms/moodle-dataformat_docx
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle data format: download any Moodle table as a Microsoft Word (.docx)
+  document'

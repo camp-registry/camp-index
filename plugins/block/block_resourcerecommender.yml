@@ -1,0 +1,11 @@
+component: block_resourcerecommender
+source: https://github.com/bojan-oth/moodle-block_resourcerecommender
+maintainers:
+- github: bojan-oth
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: A Moodle block plugin that recommends relevant learning resources to students
+  based on course content.

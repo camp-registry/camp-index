@@ -1,0 +1,9 @@
+component: auth_captchala
+source: https://github.com/Captcha-La/captchala-moodle
+maintainers:
+- github: Captcha-La
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

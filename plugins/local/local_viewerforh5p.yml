@@ -1,0 +1,11 @@
+component: local_viewerforh5p
+source: https://github.com/pfkellogg/moodle-viewer-for-h5p
+maintainers:
+- github: pfkellogg
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Viewer for H5P for Moodle (local_viewerforh5p): see every question and answer
+  in the H5P on a page, for teachers. Free, GPL v3.'

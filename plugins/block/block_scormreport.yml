@@ -1,0 +1,10 @@
+component: block_scormreport
+source: https://github.com/accros-hub/moodle-block_scormreport
+maintainers:
+- github: accros-hub
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: SCORM reporting and progress tracking plugin for Moodle

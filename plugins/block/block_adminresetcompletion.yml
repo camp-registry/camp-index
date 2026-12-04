@@ -1,0 +1,11 @@
+component: block_adminresetcompletion
+source: https://github.com/tandreigaabriel/moodle-block_adminresetcompletion
+maintainers:
+- github: tandreigaabriel
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Admin completion reset block for Moodle: reset a student''s course completion
+  for recertification (block_adminresetcompletion)'

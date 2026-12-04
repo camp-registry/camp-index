@@ -1,0 +1,13 @@
+component: block_alle
+source: https://github.com/mldiakhame/moodle-block_alle
+maintainers:
+- github: mldiakhame
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'ALL-E (Assistant for Lifelong Learning, intelligent and Empathic): a Moodle
+  block that answers learners'' questions from their course materials using Agentic
+  RAG, with source citations, empathetic responses and cloud or on-premise LLMs (OpenRouter,
+  HuggingFace).'

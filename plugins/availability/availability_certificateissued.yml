@@ -1,0 +1,12 @@
+component: availability_certificateissued
+source: https://github.com/108design/moodle-availability_certificateissued
+maintainers:
+- github: 108design
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Restrict access to Moodle activities and course sections by issued certificates.
+dependencies:
+  tool_certificate: 2022112800

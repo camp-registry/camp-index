@@ -1,0 +1,10 @@
+component: block_assignstatuses
+source: https://github.com/opencollegearts/moodleAssignStatuses
+maintainers:
+- github: opencollegearts
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle Block mod

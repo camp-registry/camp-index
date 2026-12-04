@@ -1,0 +1,11 @@
+component: mod_qmatriz
+source: https://github.com/ruigoncalveskaraoke82/moodle-mod_qmatriz
+maintainers:
+- github: ruigoncalveskaraoke82
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle activity module that shows a questionnaire as a matrix: one row per
+  item, questions in columns.'

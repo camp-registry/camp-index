@@ -1,0 +1,11 @@
+component: local_senuaguard
+source: https://github.com/senuamedia/moodle-local_senuaguard
+maintainers:
+- github: senuamedia
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Senua Guard for Moodle 5: spam and abuse protection for your site''s forms,
+  with a review log on your own site.'

@@ -1,0 +1,10 @@
+component: mod_horascurso
+source: https://github.com/Italosant21/moodle-mod_horascurso
+maintainers:
+- github: Italosant21
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Plugin Moodle para registrar carga horária de alunos por sessão

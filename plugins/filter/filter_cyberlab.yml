@@ -1,0 +1,10 @@
+component: filter_cyberlab
+source: https://github.com/blagojevicboban/moodle-filter_cyberlab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'CyberLab for Moodle: cybersecurity exercises that run in the browser (filter)'

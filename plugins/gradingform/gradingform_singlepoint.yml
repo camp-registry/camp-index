@@ -1,0 +1,11 @@
+component: gradingform_singlepoint
+source: https://github.com/devlms/moodle-gradingform_singlepoint
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle single-point rubric: one standard per criterion, marked Not yet /
+  Meets / Beyond with a comment. Assignments and forum grading.'

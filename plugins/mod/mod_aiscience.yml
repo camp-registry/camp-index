@@ -1,0 +1,11 @@
+component: mod_aiscience
+source: https://github.com/lmshostingservices/moodle-mod_aiscience
+maintainers:
+- github: lmshostingservices
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'AI Science Experiment for Moodle: interactive science experiments built
+  from a teacher''s brief, powered by LMS Labs.'

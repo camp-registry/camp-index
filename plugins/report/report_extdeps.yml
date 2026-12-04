@@ -1,0 +1,13 @@
+component: report_extdeps
+source: https://github.com/moodle-observability/moodle-report_extdeps
+maintainers:
+- github: moodle-observability
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle report that shows the external dependencies found by tool_extdeps,
+  with what to do and where to edit
+dependencies:
+  tool_extdeps: 2026112401

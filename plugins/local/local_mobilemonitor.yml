@@ -1,0 +1,13 @@
+component: local_mobilemonitor
+source: https://github.com/dronix69/moodle-local_mobilemonitor
+maintainers:
+- github: dronix69
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Está pensado para equipos de administración que necesitan supervisar el
+  acceso móvil: detectar tokens nuevos, revisar quién los usa, ver desde qué IP se
+  conectan y recibir un aviso cuando un usuario genera tokens de forma inusualmente
+  repetida.'

@@ -1,0 +1,13 @@
+component: quizaccess_flexiset
+source: https://github.com/mkpelletier/moodle-quizaccess_flexiset
+maintainers:
+- github: mkpelletier
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Quiz access rule that turns FlexiSet on and shows the rules to students.
+  Requires local_flexiset.
+dependencies:
+  local_flexiset: 2026101600

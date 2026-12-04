@@ -1,0 +1,11 @@
+component: local_pluginiaconnect
+source: https://github.com/jmolpea/moodle-local_pluginiaconnect
+maintainers:
+- github: jmolpea
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Pluginia Connect: connect AI assistants (Claude, ChatGPT, Microsoft 365
+  Copilot) to sites running Moodle LMS through MCP and OAuth 2.1'

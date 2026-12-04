@@ -1,0 +1,13 @@
+component: tiny_dblab
+source: https://github.com/blagojevicboban/moodle-tiny_dblab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: TinyMCE editor plugin for inserting and editing interactive DBLab SQLite
+  sandboxes in Moodle
+dependencies:
+  filter_dblab: 2026120201

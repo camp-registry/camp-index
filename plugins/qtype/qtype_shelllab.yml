@@ -1,0 +1,13 @@
+component: qtype_shelllab
+source: https://github.com/blagojevicboban/moodle-qtype_shelllab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'ShellLab for Moodle: question type graded from the final state of a Linux
+  and Git terminal'
+dependencies:
+  filter_shelllab: 2026120302

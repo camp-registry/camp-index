@@ -1,0 +1,10 @@
+component: scormreport_timespent
+source: https://github.com/devlms/moodle-scormreport_timespent
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle SCORM report: time each learner spent, per SCO, with status and downloads'

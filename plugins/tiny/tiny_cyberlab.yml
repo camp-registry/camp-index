@@ -1,0 +1,12 @@
+component: tiny_cyberlab
+source: https://github.com/blagojevicboban/moodle-tiny_cyberlab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'CyberLab for Moodle: insert and edit security exercises in TinyMCE'
+dependencies:
+  filter_cyberlab: 2026120303

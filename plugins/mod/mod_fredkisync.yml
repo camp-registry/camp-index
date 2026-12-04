@@ -1,0 +1,9 @@
+component: mod_fredkisync
+source: https://github.com/lernsteine/moodle-mod_fredkisync
+maintainers:
+- github: lernsteine
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

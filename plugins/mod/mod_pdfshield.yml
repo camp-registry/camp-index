@@ -1,0 +1,13 @@
+component: mod_pdfshield
+source: https://github.com/Teci-AI/moodle-mod_pdfshield
+maintainers:
+- github: Teci-AI
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle activity that shows a PDF without download or print: its own PDF.js
+  viewer, the file sent only to the signed-in reader''s viewer, an optional watermark
+  with the reader''s name, and optional page images so the PDF never leaves the server.
+  Moodle 4.5 and 5.x.'

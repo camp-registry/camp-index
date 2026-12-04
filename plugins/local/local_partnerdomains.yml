@@ -1,0 +1,9 @@
+component: local_partnerdomains
+source: https://github.com/Grummel-Fabian/moodle-local_partnerdomains
+maintainers:
+- github: Grummel-Fabian
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

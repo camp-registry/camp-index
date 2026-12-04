@@ -1,0 +1,13 @@
+component: filter_lecturelinks
+source: https://github.com/misko92/moodle-filter_lecturelinks
+maintainers:
+- github: misko92
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle filter: label lecture video review links with the video each viewer
+  will get (companion to mod_lecturevideos)'
+dependencies:
+  mod_lecturevideos: 2026112501

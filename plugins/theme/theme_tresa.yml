@@ -1,0 +1,9 @@
+component: theme_tresa
+source: https://github.com/dhascruz/moodle-theme_tresa
+maintainers:
+- github: dhascruz
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

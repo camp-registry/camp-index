@@ -1,0 +1,10 @@
+component: paygw_chargily
+source: https://github.com/devlms/moodle-paygw_chargily
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Chargily Pay for Moodle: EDAHABIA and CIB card payments in Algerian dinars'

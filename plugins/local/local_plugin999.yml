@@ -1,0 +1,9 @@
+component: local_plugin999
+source: https://github.com/jeanlouismartinez/moodle-local_plugin999
+maintainers:
+- github: jeanlouismartinez
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

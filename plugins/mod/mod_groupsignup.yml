@@ -1,0 +1,11 @@
+component: mod_groupsignup
+source: https://github.com/misko92/moodle-mod_groupsignup
+maintainers:
+- github: misko92
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle activity: students answer one required question per grouping (e.g.
+  teacher, period, class) and are placed in one group of each'

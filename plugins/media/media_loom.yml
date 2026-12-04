@@ -1,0 +1,10 @@
+component: media_loom
+source: https://github.com/devlms/moodle-media_loom
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle media player for Loom videos

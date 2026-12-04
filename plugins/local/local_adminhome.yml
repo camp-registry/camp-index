@@ -1,0 +1,10 @@
+component: local_adminhome
+source: https://github.com/francopantoja/moodle-local_adminhome
+maintainers:
+- github: francopantoja
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Eazy Home: custom home after login for Moodle administrators'

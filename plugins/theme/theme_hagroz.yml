@@ -1,0 +1,11 @@
+component: theme_hagroz
+source: https://github.com/HagemRO/moodle-theme_hagroz
+maintainers:
+- github: HagemRO
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  theme_boost: any

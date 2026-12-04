@@ -1,0 +1,11 @@
+component: booktool_markdown
+source: https://github.com/devlms/moodle-booktool_markdown
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle Book: import Markdown (ChatGPT, Notion, Obsidian, GitHub) as chapters,
+  one per heading'

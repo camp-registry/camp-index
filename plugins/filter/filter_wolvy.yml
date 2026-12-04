@@ -1,0 +1,11 @@
+component: filter_wolvy
+source: https://github.com/Wolvy-Media-Hub/moodle-filter_wolvy
+maintainers:
+- github: Wolvy-Media-Hub
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle filter: [wolvy id="…"] shows a protected Wolvy video with a watermark
+  naming each student'

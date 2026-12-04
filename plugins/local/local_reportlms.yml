@@ -1,0 +1,11 @@
+component: local_reportlms
+source: https://github.com/LdesignMedia/moodle-local_reportlms
+maintainers:
+- github: LdesignMedia
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Report LMS for Moodle: training dashboards for completion, overdue training,
+  attempts and certificates per department.'

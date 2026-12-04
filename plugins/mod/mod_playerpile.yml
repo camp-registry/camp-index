@@ -1,0 +1,12 @@
+component: mod_playerpile
+source: https://github.com/jeanlucio/moodle-mod_playerpile
+maintainers:
+- github: jeanlucio
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'PlayerPile is a tile matching activity for Moodle: tiles stacked in layers,
+  a 7-slot tray, three equal tiles vanish. Question tiles and helps ask the course''s
+  questions, book tiles open short subject notes, over a 100-phase campaign.'

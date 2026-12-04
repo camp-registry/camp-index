@@ -1,0 +1,12 @@
+component: theme_epure
+source: https://github.com/ericfalcon/moodle-theme_epure
+maintainers:
+- github: ericfalcon
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  theme_boost: 2024100700
+  tool_customlang: any

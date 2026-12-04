@@ -1,0 +1,11 @@
+component: fileconverter_heic
+source: https://github.com/breakfastco/moodle-fileconverter_heic
+maintainers:
+- github: breakfastco
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle plugin. Converts raw iPhone .heic and .heif images to .jpg during
+  uploads.

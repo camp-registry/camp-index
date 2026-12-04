@@ -1,0 +1,11 @@
+component: assignsubmission_link
+source: https://github.com/devlms/moodle-assignsubmission_link
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle assignment submissions as links (GitHub, Google Docs, Figma), limited
+  to the sites you allow. Moodle 4.5 to 5.3.

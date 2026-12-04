@@ -1,0 +1,13 @@
+component: tool_onlinecompiler
+source: https://github.com/onlinecompiler-io/moodle-tool_onlinecompiler
+maintainers:
+- github: onlinecompiler-io
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle plugin: a hosted Jobe server for CodeRunner. Connect CodeRunner to
+  OnlineCompiler.io with an API key, test it, and switch back any time.'
+dependencies:
+  qtype_coderunner: any

@@ -1,0 +1,13 @@
+component: local_mediabank
+source: https://github.com/billsensei/moodle-local_mediabank
+maintainers:
+- github: billsensei
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Media bank tools for Moodle 5.0 to 5.3: backup and restore of links, command-line
+  tools and reports. Needs contenttype_mediabank.'
+dependencies:
+  contenttype_mediabank: 2026110200

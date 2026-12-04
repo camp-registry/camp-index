@@ -1,0 +1,11 @@
+component: local_bonifica
+source: https://github.com/Facilo-es/moodle-local_bonifica
+maintainers:
+- github: Facilo-es
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Bonifica: genera los XML de FUNDAE desde Moodle, comprobados con el esquema
+  oficial. Hecho por Facilo.'

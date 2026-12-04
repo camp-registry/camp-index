@@ -1,0 +1,11 @@
+component: repository_chunkupload
+source: https://github.com/ruigoncalveskaraoke82/moodle-repository_chunkupload
+maintainers:
+- github: ruigoncalveskaraoke82
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle repository plugin to upload large files in chunks, with progress,
+  automatic retry and resume.

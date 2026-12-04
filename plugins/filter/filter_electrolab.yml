@@ -1,0 +1,10 @@
+component: filter_electrolab
+source: https://github.com/blagojevicboban/moodle-filter_electrolab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'ElectroLab (filter): DC circuit simulator for Moodle'

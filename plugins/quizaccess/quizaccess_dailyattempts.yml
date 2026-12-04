@@ -1,0 +1,11 @@
+component: quizaccess_dailyattempts
+source: https://github.com/devlms/moodle-quizaccess_dailyattempts
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Limit how many quiz attempts a student can start in any 24 hours. Moodle
+  4.5 to 5.3.

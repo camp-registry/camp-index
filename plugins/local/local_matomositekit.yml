@@ -1,0 +1,10 @@
+component: local_matomositekit
+source: https://github.com/openmost/moodle-matomo-site-kit
+maintainers:
+- github: openmost
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Matomo plugin for Moodle

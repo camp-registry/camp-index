@@ -1,0 +1,11 @@
+component: local_arcs
+source: https://github.com/Arc-Strata/moodle-local_arcs
+maintainers:
+- github: Arc-Strata
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Read-only web services that lets external data systems sync a Moodle site's
+  learning data.

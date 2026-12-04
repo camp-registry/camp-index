@@ -1,0 +1,11 @@
+component: local_intellistream
+source: https://github.com/intelliboard-inc/moodle-local_intellistream
+maintainers:
+- github: intelliboard-inc
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: IntelliStream (local_intellistream) — IntelliBoard event-capture adapter
+  plugin for Moodle. Client distribution repository.

@@ -1,0 +1,9 @@
+component: local_a11y
+source: https://github.com/padilhars/moodle-local_a11y
+maintainers:
+- github: padilhars
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

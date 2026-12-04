@@ -1,0 +1,11 @@
+component: block_le_hub_dashboard
+source: https://github.com/pd431/moodle_block_le_hub_dashboard
+maintainers:
+- github: pd431
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  block_le_dashboard: 2026110500

@@ -1,0 +1,13 @@
+component: local_submissionaudit
+source: https://github.com/vitalis-qw/moodle-local_submissionaudit
+maintainers:
+- github: vitalis-qw
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle local plugin: background checks on assignment submissions (word count,
+  file types, external verdict API) with a tutor audit report. Layered architecture,
+  DI, PHPUnit, CI on PostgreSQL and MariaDB. Topics: moodle, moodle-plugin, moodle-local,
+  php, assignment, academic-integrity, hexagonal-arch'

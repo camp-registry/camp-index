@@ -1,0 +1,11 @@
+component: report_alucoursecompletion
+source: https://github.com/Alumisoft/moodle-report_alucoursecompletion
+maintainers:
+- github: Alumisoft
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Course completion report for site managers: enrolments, completion status
+  and totals per course'

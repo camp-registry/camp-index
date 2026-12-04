@@ -1,0 +1,9 @@
+component: local_courseauthor
+source: https://github.com/rafaelsieber/moodle-local_courseauthor
+maintainers:
+- github: rafaelsieber
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

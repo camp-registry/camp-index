@@ -1,0 +1,9 @@
+component: filter_weblab
+source: https://github.com/blagojevicboban/moodle-filter_weblab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

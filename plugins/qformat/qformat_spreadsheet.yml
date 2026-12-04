@@ -1,0 +1,10 @@
+component: qformat_spreadsheet
+source: https://github.com/devlms/moodle-qformat_spreadsheet
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle question import from a spreadsheet (CSV): multiple choice and true/false'

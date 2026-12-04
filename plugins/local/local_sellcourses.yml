@@ -1,0 +1,11 @@
+component: local_sellcourses
+source: https://github.com/lmshostingservices/moodle-local_sellcourses
+maintainers:
+- github: lmshostingservices
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Sell Courses for Moodle: sell training, book seats, nvoice companies and
+  sync with Xero (local_sellcourss + enrol_sellcourses).'

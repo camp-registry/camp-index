@@ -1,0 +1,9 @@
+component: qtype_ipv4
+source: https://github.com/thua48xsen3iemicy-boop/moodle-qtype_ipv4
+maintainers:
+- github: thua48xsen3iemicy-boop
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

@@ -1,0 +1,9 @@
+component: mod_aicoach
+source: https://github.com/edunover/moodle-mod_aicoach
+maintainers:
+- github: edunover
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

@@ -1,0 +1,12 @@
+component: format_coursify
+source: https://github.com/pedrolois/moodle-format_coursify
+maintainers:
+- github: pedrolois
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Coursify - Moodle course format. Create. Organize. Learn. Show the course
+  as tiles, a learning path, a list or a map, with images, colours, progress, dates,
+  activities in a window and Moodle app support.

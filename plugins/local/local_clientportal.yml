@@ -1,0 +1,10 @@
+component: local_clientportal
+source: https://github.com/lmshostingservices/moodle-local_clientportal
+maintainers:
+- github: lmshostingservices
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Client Portal for Moodle: branded portals for corporate clients.'

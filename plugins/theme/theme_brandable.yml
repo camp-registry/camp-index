@@ -1,0 +1,13 @@
+component: theme_brandable
+source: https://github.com/LucasAubert/moodle-theme_brandable
+maintainers:
+- github: LucasAubert
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Brandable theme for Moodle: restyle Moodle with prompts, preview, publish
+  (requires a Brandable account, free plan available)'
+dependencies:
+  theme_boost: 2024100700

@@ -1,0 +1,13 @@
+component: qtype_dblab
+source: https://github.com/blagojevicboban/moodle-qtype_dblab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Auto-graded SQLite database question type for Moodle with isolated server-side
+  PHP verification
+dependencies:
+  filter_dblab: 2026120201

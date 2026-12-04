@@ -1,0 +1,9 @@
+component: customfield_lookup
+source: https://github.com/AGILEDROP/moodle-customfield_lookup
+maintainers:
+- github: AGILEDROP
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

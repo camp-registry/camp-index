@@ -1,0 +1,13 @@
+component: quizaccess_sebreview
+source: https://github.com/Swansart/moodle-quizaccess_sebreview
+maintainers:
+- github: Swansart
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle quiz access rule that restricts the review of quiz attempts to Safe
+  Exam Browser
+dependencies:
+  quizaccess_seb: any

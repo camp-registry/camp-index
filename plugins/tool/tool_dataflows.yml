@@ -1,0 +1,11 @@
+component: tool_dataflows
+source: https://github.com/exputo/moodle-tool_dataflows
+maintainers:
+- github: exputo
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Mirror of catalyst/moodle-tool_dataflows (upstream repo no longer on GitHub),
+  GPL v3. Kept for SCI's sites.

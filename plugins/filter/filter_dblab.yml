@@ -1,0 +1,11 @@
+component: filter_dblab
+source: https://github.com/blagojevicboban/moodle-filter_dblab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Zero-install client-side SQLite WASM sandbox, live ER diagram and Query Stepper
+  filter for Moodle

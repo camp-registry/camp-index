@@ -1,0 +1,9 @@
+component: quiz_liveboard
+source: https://github.com/aziznrrn/moodle-quiz_liveboard
+maintainers:
+- github: aziznrrn
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

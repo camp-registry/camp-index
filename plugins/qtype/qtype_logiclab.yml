@@ -1,0 +1,12 @@
+component: qtype_logiclab
+source: https://github.com/blagojevicboban/moodle-qtype_logiclab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: LogicLab digital logic simulator for Moodle (qtype_logiclab)
+dependencies:
+  filter_logiclab: 2026120404

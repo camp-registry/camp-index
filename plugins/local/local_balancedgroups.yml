@@ -1,0 +1,11 @@
+component: local_balancedgroups
+source: https://github.com/kindoflost/moodle-local_balancedgroups
+maintainers:
+- github: kindoflost
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle plugin: create balanced student groups (spread categories, equal
+  averages, together/apart rules) using the free Balanced Group Maker.'

@@ -1,0 +1,10 @@
+component: quizaccess_examproctor
+source: https://github.com/32Mins-Digital-Consultancy-Service/moodle-quizaccess_examproctor
+maintainers:
+- github: 32Mins-Digital-Consultancy-Service
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Browser-based proctoring for Moodle quizzes

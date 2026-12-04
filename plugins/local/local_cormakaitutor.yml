@@ -1,0 +1,10 @@
+component: local_cormakaitutor
+source: https://github.com/ecabpro-sudo/moodle-local_cormakaitutor
+maintainers:
+- github: ecabpro-sudo
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Cormak AI Tutor for Moodle. GPL source for the local_cormakaitutor plugin.

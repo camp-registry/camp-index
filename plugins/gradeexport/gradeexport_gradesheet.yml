@@ -1,0 +1,11 @@
+component: gradeexport_gradesheet
+source: https://github.com/devlms/moodle-gradeexport_gradesheet
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle grade export: a printable class grade sheet (PDF) with averages and
+  signature boxes. Moodle 4.5 to 5.3.'

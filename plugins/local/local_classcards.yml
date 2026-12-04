@@ -1,0 +1,11 @@
+component: local_classcards
+source: https://github.com/clarinhasanfrancisco/moodle-local_classcards
+maintainers:
+- github: clarinhasanfrancisco
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Plugin do Moodle para o app ClassCards (login, papel por curso e materiais
+  para flashcards)

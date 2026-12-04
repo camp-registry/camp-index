@@ -1,0 +1,9 @@
+component: report_programreport
+source: https://github.com/Smartlearn-edu/moodle-report_programreport
+maintainers:
+- github: Smartlearn-edu
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0

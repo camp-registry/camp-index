@@ -1,0 +1,11 @@
+component: mod_videotrackerultimate
+source: https://github.com/EduardoKrausME/moodle-mod_videotrackerultimate
+maintainers:
+- github: EduardoKrausME
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+dependencies:
+  local_video_bridge: 2026100618

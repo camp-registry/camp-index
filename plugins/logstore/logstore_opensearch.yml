@@ -1,0 +1,12 @@
+component: logstore_opensearch
+source: https://github.com/moodle-observability/moodle-logstore_opensearch
+maintainers:
+- github: moodle-observability
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Moodle log store that ships pseudonymised standard log events to OpenSearch
+dependencies:
+  tool_opensearch: 2026112302

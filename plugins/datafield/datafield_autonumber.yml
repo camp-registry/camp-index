@@ -1,0 +1,11 @@
+component: datafield_autonumber
+source: https://github.com/devlms/moodle-datafield_autonumber
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: Automatic entry numbers (REQ-0042) for the Moodle Database activity. Moodle
+  4.5 to 5.3.

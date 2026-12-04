@@ -1,0 +1,12 @@
+component: theme_lmslabs
+source: https://github.com/lmshostingservices/moodle-theme_lmslabs
+maintainers:
+- github: lmshostingservices
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'Moodle plugin: theme_lmslabs'
+dependencies:
+  theme_boost: 2024100700

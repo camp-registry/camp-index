@@ -1,0 +1,13 @@
+component: filter_codelab
+source: https://github.com/blagojevicboban/moodle-filter_codelab
+maintainers:
+- github: blagojevicboban
+tier: 0
+status: active
+discovered: '2026-12-04'
+releases: []
+license: GPL-3.0
+summary: 'CodeLab filter for Moodle: program examples as code editors that readers
+  can edit and run'
+dependencies:
+  tiny_codelab: 2026120919
