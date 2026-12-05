@@ -63,10 +63,25 @@ releases:
   listing-sha256: ab9fa04a7f0ca6468c7386008c24a5c7d48d65c87f83021a86b08fee4539d3b0
   published: '2026-11-10T15:13:13Z'
   released: '2026-11-10T13:35:20Z'
+- version: 0.4.6
+  tag: v0.4.6
+  commit: 677619eb540c503be6649075ef2b3690f8f222c7
+  moodle-version: 2026120500
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  dependencies:
+    mod_confprogram: any
+    mod_confsubmissions: any
+  zip-sha256: 677509a14136d16d7c7de01e37a124c1af01b2b932d09af2b6924e9ffb84062b
+  listing-sha256: ab9fa04a7f0ca6468c7386008c24a5c7d48d65c87f83021a86b08fee4539d3b0
+  published: '2026-12-05T12:18:56Z'
+  released: '2026-12-05T10:32:45Z'
 license: GPL-3.0
-summary: Conference Scheduler — a Moodle activity that turns the accepted submissions
-  from modconfprogram into a drag-and-drop time × room schedule, with autoscheduling
-  and print/export support.
+summary: >-
+  Conference Scheduler — a Moodle activity that turns the accepted submissions
+  from modconfprogram into a drag-and-drop time × room schedule, with
+  autoscheduling and print/export support.
 security-contact: https://github.com/adamjenkins/moodle-mod_confscheduler/security
 labels:
 - fully-free
