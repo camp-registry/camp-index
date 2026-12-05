@@ -85,6 +85,19 @@ releases:
   listing-sha256: 500f7f700e404494d1df979b4a292acfdd1f9c423a2595d907ed3e270b074abd
   published: '2026-12-05T10:02:23Z'
   released: '2026-12-05T09:06:34Z'
+- version: 0.1.7
+  tag: v0.1.7
+  commit: f7257b54c6984f78c107b02d6871064fea6d965c
+  moodle-version: 2026120502
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  dependencies:
+    mod_confsubmissions: any
+  zip-sha256: a7a57e3e2e12953f41c74c63def2f5c48da70629ba5cb3c4fd7fd33a4e38f65b
+  listing-sha256: 500f7f700e404494d1df979b4a292acfdd1f9c423a2595d907ed3e270b074abd
+  published: '2026-12-05T12:18:49Z'
+  released: '2026-12-05T10:43:31Z'
 license: GPL-3.0
 summary: >-
   Conference Program (the vetting plugin) — a Moodle activity that takes
