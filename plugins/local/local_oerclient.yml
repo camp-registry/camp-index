@@ -152,6 +152,19 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-11-06T12:11:59Z'
   released: '2026-11-06T11:43:24Z'
+- version: 1.0.11
+  tag: v1.0.11
+  commit: 13335a34e1514291154dec84db92915dfb1c7d1b
+  moodle-version: 2026120500
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 6ac74aba72add8fcf30619429a6b26a82f8bb32154236882423bcb6e154fea37
+  listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
+  published: '2026-12-05T06:03:02Z'
+  released: '2026-12-05T05:07:08Z'
 license: GPL-3.0
 summary: A client plugin to enable communication with an OER Exchange site
 security-contact: https://github.com/adamjenkins/moodle-local_oerclient/security
