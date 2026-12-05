@@ -1,5 +1,5 @@
 component: local_sis_courseschedule
-source: https://github.com/gfariasonline/moodle-local_sis_courseschedule
+source: https://github.com/gfariasonline/moodle-local_siscourseschedule
 maintainers:
 - github: gfariasonline
 tier: 0

@@ -23,8 +23,7 @@ releases:
   published: '2026-12-03T22:09:38Z'
   released: '2026-12-03T22:09:05Z'
 license: GPL-3.0
-summary: >-
-  Flexium: a flexible Moodle theme. Design more. Code less. A dynamic,
-  configurable Moodle theme that puts you in control.
+summary: 'Flexium: a flexible Moodle theme. Design more. Code less. A dynamic, configurable
+  Moodle theme that puts you in control.'
 dependencies:
   theme_boost: 2026100500

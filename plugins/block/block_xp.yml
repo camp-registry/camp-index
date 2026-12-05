@@ -127,6 +127,5 @@ releases:
   published: '2026-12-03T08:40:55Z'
   released: '2026-12-03T08:39:34Z'
 license: GPL-3.0
-summary: >-
-  A gamification plugin for Moodle allowing learners to gain experience points
+summary: A gamification plugin for Moodle allowing learners to gain experience points
   and level up.

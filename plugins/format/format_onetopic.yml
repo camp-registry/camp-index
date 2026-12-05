@@ -17,4 +17,4 @@ releases: []
 summary: Course format with tab-based navigation between sections.
 license: GPL-3.0
 dependencies:
-  format_topics: 2025100600
+  format_topics: 2026100500

@@ -1,5 +1,5 @@
 component: local_sis_notification
-source: https://github.com/gfariasonline/moodle-local_sis_notification
+source: https://github.com/gfariasonline/moodle-local_sisnotification
 maintainers:
 - github: gfariasonline
 tier: 0

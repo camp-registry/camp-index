@@ -6,6 +6,6 @@ archived: false
 latest-tag:
   tag: v2026082101
   date: '2026-11-16T03:08:25Z'
-checked: '2026-11-19'
+checked: '2026-12-05'
 ci: moodle-plugin-ci
 renamed-to: https://github.com/catalyst/moodle-filter_sqlreports

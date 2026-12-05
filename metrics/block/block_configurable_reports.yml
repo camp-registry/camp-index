@@ -1,7 +1,7 @@
-updated: '2026-11-11T19:38:49Z'
+updated: '2026-12-01T11:38:07Z'
 stars: 81
 forks: 181
-open-issues: 33
+open-issues: 36
 archived: false
 latest-release:
   tag: 5.3.3
@@ -9,5 +9,5 @@ latest-release:
 latest-tag:
   tag: 5.3.3
   date: '2026-11-10T12:02:20Z'
-checked: '2026-11-19'
+checked: '2026-12-05'
 renamed-to: https://github.com/jleyva/moodle-block_configurable_reports

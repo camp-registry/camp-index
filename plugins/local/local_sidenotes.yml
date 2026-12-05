@@ -181,6 +181,5 @@ releases:
   published: '2026-11-29T16:56:04Z'
   released: '2026-11-29T16:30:10Z'
 license: GPL-3.0
-summary: >-
-  SideNotes: private Moodle notes, student mode, optional administrator mode and
-  QuickNote migration.
+summary: 'SideNotes: private Moodle notes, student mode, optional administrator mode
+  and QuickNote migration.'

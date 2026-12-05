@@ -1,7 +1,7 @@
 component: enrol_coupon_discount
-source: https://github.com/LibreriadeSatoshi/moodle_coupon_discount
+source: https://github.com/ismos-xyz/moodle_coupon_discount
 maintainers:
-- github: LibreriadeSatoshi
+- github: ismos-xyz
 tier: 0
 status: active
 discovered: '2026-09-04'

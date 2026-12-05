@@ -1,6 +1,6 @@
 updated: '2026-09-27T11:12:05Z'
 stars: 23
-forks: 60
+forks: 59
 open-issues: 29
 archived: false
 latest-release:
@@ -9,5 +9,5 @@ latest-release:
 latest-tag:
   tag: V500.1.2
   date: '2026-09-27T11:07:59Z'
-checked: '2026-11-19'
+checked: '2026-12-05'
 ci: moodle-plugin-ci

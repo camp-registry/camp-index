@@ -11,4 +11,4 @@ summary: Scheduled course category transfers between Moodle platforms — automa
   yearly archiving with health checks and announced, cancellable remote deletions.
   Companion of local_coursetransfer.
 dependencies:
-  local_coursetransfer: 2026072408
+  local_coursetransfer: 2026112002
