@@ -1,0 +1,30 @@
+id: CAMP-2026-0011
+component: mod_confcheckin
+title: Group access and template image fixes in 0.1.6, upgrade from versions before 0.1.6
+severity: low
+affected-versions: <0.1.6
+fixed-in: 0.1.6
+revoke: false
+published: '2026-12-05T12:55:14Z'
+timeline:
+  fix-released: '2026-12-05'
+description: >
+  The maintainer has released 0.1.6 with two security fixes found in
+  their own pre-release review. In affected versions, single and bulk
+  badge, ticket, receipt and certificate downloads and QR check-in did
+  not apply separate-groups restrictions: a user holding the download
+  or scan capability but not "access all groups" could download other
+  groups' attendees' badges, which carry names and ticket details, or
+  check those attendees in. Only custom roles are affected; the default
+  teacher and manager roles can access all groups. Separately, images
+  in ticket templates were fetched from any http(s) URL while badge
+  PDFs were generated, through Moodle's curl with its blocked-hosts
+  list, size limit and timeout; exploiting this requires permission to
+  edit templates. In 0.1.6 downloads and QR check-in apply the same
+  group rule as the check-in report, and template images are fetched
+  only from the site's own host or from hosts listed in the new
+  mod_confcheckin | imagehosts setting. Administrators should upgrade
+  to 0.1.6. Affected versions are not withdrawn from installation
+  channels.
+references:
+- https://github.com/adamjenkins/moodle-mod_confcheckin/compare/v0.1.5...v0.1.6
