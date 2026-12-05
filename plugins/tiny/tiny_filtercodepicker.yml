@@ -1,8 +1,14 @@
 component: tiny_filtercodepicker
 source: https://github.com/108design/moodle-tiny_filtercodepicker
+source-repo-id: 1456720599
+security-contact: andreas@108design.com
 maintainers:
-- github: 108design
-tier: 0
+- github: VOOM108
+  name: 108design (Andreas Giesen)
+tier: 1
+labels:
+- fully-free
+org-claim: 108design
 status: active
 discovered: '2026-12-04'
 releases: []
