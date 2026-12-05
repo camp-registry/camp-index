@@ -77,6 +77,20 @@ releases:
   listing-sha256: ab9fa04a7f0ca6468c7386008c24a5c7d48d65c87f83021a86b08fee4539d3b0
   published: '2026-12-05T12:18:56Z'
   released: '2026-12-05T10:32:45Z'
+- version: 0.4.7
+  tag: v0.4.7
+  commit: 973e9a51cb84218646613a5060adcb872de4f0e5
+  moodle-version: 2026120600
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  dependencies:
+    mod_confprogram: any
+    mod_confsubmissions: any
+  zip-sha256: 4c80566d4fb7a23ced844d671d6739a7633aa69e688d3b888ed77dd4ad06b624
+  listing-sha256: cf0d66f6d6cab48a7705c59abf771763def50c7b6ef59ceaedbd2b5d22d2981b
+  published: '2026-12-05T16:20:26Z'
+  released: '2026-12-05T15:46:16Z'
 license: GPL-3.0
 summary: >-
   Conference Scheduler — a Moodle activity that turns the accepted submissions
