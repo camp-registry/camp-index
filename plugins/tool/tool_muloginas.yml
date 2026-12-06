@@ -83,5 +83,27 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-11-12T23:57:48Z'
   released: '2026-11-12T20:46:14Z'
+- version: v4.5.17.01
+  tag: v4.5.17.01
+  commit: de73c33a3539141538e104959635bbeaa2a12fc2
+  moodle-version: 2026091903
+  supported-moodle:
+  - '4.5'
+  zip-sha256: ece9548562e12c016a81eee8cffe8f7c57887d14aad3231c56f4b84c727142b2
+  listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
+  published: '2026-12-06T21:06:18Z'
+  released: '2026-12-04T18:12:56Z'
+- version: v5.0.12.02
+  tag: v5.0.12.02
+  commit: 69c5da7cdc58c74b7ad3d633bcb3aadeb46af2ba
+  moodle-version: 2026092003
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  zip-sha256: dffddeaadbb6f8d488a178a569c84b3a1fed0a0339ea56adbb340a05b8fc837f
+  listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
+  published: '2026-12-06T21:07:56Z'
+  released: '2026-12-04T18:46:29Z'
 summary: MuTMS Log-in-as via Incognito window plugin for Moodle™ LMS
 license: GPL-3.0
