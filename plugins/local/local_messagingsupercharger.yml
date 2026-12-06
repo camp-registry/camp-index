@@ -77,6 +77,20 @@ releases:
   listing-sha256: 245cebcfe6add156c296e38d6c55596d15ecad2185e48bf5c0bde71c62fad0ec
   published: '2026-12-06T06:45:41Z'
   released: '2026-12-06T06:30:29Z'
+- version: 0.2.1
+  tag: v0.2.1
+  commit: acbb9608291560633dd5fb4c6384673b653ac1f6
+  moodle-version: 2026120602
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: d876dca2f428ae3dcc68d9147a8ef262035683f6ec46d835904a9ccdc2dda1de
+  listing-sha256: 245cebcfe6add156c296e38d6c55596d15ecad2185e48bf5c0bde71c62fad0ec
+  published: '2026-12-06T10:10:16Z'
+  released: '2026-12-06T08:20:58Z'
 license: GPL-3.0
 summary: Supercharge Moodle Messaging
 security-contact: https://github.com/adamjenkins/moodle-local_messagingsupercharger/security
