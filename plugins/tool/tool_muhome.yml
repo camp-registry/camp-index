@@ -95,6 +95,18 @@ releases:
   listing-sha256: 9b5e9c1763eafd5c70be1bc434669c63dbf57cbfb25f2d9c7bbefbbe9d3e5b0c
   published: '2026-11-12T23:57:42Z'
   released: '2026-11-12T20:46:14Z'
+- version: v4.5.17.01
+  tag: v4.5.17.01
+  commit: 4f81b1299f2c05cb49af947b23c95ba9a064e4f2
+  moodle-version: 2026091903
+  supported-moodle:
+  - '4.5'
+  dependencies:
+    tool_mulib: 2026091902
+  zip-sha256: f7521cbd6b3574cb5955375827a727c6a760c452bf74cb0530fbf79865f3336b
+  listing-sha256: 9b5e9c1763eafd5c70be1bc434669c63dbf57cbfb25f2d9c7bbefbbe9d3e5b0c
+  published: '2026-12-06T21:06:15Z'
+  released: '2026-12-04T18:12:56Z'
 summary: MuTMS Custom home pages for Moodle™ LMS
 license: GPL-3.0
 dependencies:
