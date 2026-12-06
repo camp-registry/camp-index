@@ -107,6 +107,20 @@ releases:
   listing-sha256: a237c9c20bb3fc1abd999209cce40c34393cd173039f5e8e993a2fd5203299fc
   published: '2026-12-06T21:06:44Z'
   released: '2026-12-04T18:12:56Z'
+- version: v5.0.12.02
+  tag: v5.0.12.02
+  commit: 53b8a1486095ad876474219631effb22e218eade
+  moodle-version: 2026092003
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  dependencies:
+    tool_mulib: 2026092002
+  zip-sha256: 9f699f302abceccb46db1b8a653e62772996154d19b26ecb27ff4a4e7f6b421f
+  listing-sha256: a237c9c20bb3fc1abd999209cce40c34393cd173039f5e8e993a2fd5203299fc
+  published: '2026-12-06T21:08:31Z'
+  released: '2026-12-04T18:46:29Z'
 summary: MuTMS Interactive book plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:
