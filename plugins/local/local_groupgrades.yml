@@ -1,5 +1,5 @@
 component: local_groupgrades
-source: https://github.com/ytyohanan/moodle-groupgrades
+source: https://github.com/ytyohanan/moodle-local_groupgrades
 maintainers:
 - github: ytyohanan
 tier: 0

@@ -78,6 +78,4 @@ releases:
   published: '2026-12-02T21:51:56Z'
   released: '2026-12-02T21:46:29Z'
 license: GPL-3.0
-summary: >-
-  A Moodle local plugin that reports the site to GuardLMS for security
-  monitoring
+summary: A Moodle local plugin that reports the site to GuardLMS for security monitoring

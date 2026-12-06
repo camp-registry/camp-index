@@ -50,9 +50,8 @@ releases:
   published: '2026-11-23T04:25:50Z'
   released: '2026-11-23T04:16:43Z'
 license: GPL-3.0
-summary: >-
-  The shared engine behind the sheetmusic Moodle plugin suite: a document model,
-  ABC and
+summary: 'The shared engine behind the sheetmusic Moodle plugin suite: a document
+  model, ABC and'
 security-contact: https://github.com/adamjenkins/moodle-local_sheetmusic/security
 labels:
 - fully-free
