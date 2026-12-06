@@ -83,5 +83,15 @@ releases:
   listing-sha256: ad171bdb3540fbd3382117784b02eab81307c5a48b50f79937fa88235fc35e35
   published: '2026-11-12T23:58:21Z'
   released: '2026-11-12T20:46:14Z'
+- version: v4.5.17.01
+  tag: v4.5.17.01
+  commit: ceee9ca3d67fcc81625a593ebaa34bc6a09cf228
+  moodle-version: 2026091903
+  supported-moodle:
+  - '4.5'
+  zip-sha256: 4dadce5c0cd49b54e8e71c754cd524f1d06ab93485d5c87b0f21d7c97621a278
+  listing-sha256: ad171bdb3540fbd3382117784b02eab81307c5a48b50f79937fa88235fc35e35
+  published: '2026-12-06T21:06:44Z'
+  released: '2026-12-04T18:12:56Z'
 summary: MuTMS Training credits custom field plugin for Moodle™ LMS
 license: GPL-3.0
