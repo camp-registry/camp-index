@@ -113,6 +113,21 @@ releases:
   listing-sha256: 2b6c18eb32288672362a3b45aaa7f7f5edde3c6d9585e0d7425f0f70c2b0fd60
   published: '2026-11-12T23:57:51Z'
   released: '2026-11-12T20:46:14Z'
+- version: v4.5.17.01
+  tag: v4.5.17.01
+  commit: 390d825caa93a75d5f661308458c4cf86ecd5f8d
+  moodle-version: 2026091903
+  supported-moodle:
+  - '4.5'
+  dependencies:
+    tool_mulib: 2026091902
+    enrol_muprog: 2026091900
+    block_muprog_my: 2026091900
+    block_muprogmyoverview: 2026091900
+  zip-sha256: 286a437841304773244a440239769c68afdec9d5dd664a21d4053d099c17507c
+  listing-sha256: 2b6c18eb32288672362a3b45aaa7f7f5edde3c6d9585e0d7425f0f70c2b0fd60
+  published: '2026-12-06T21:06:18Z'
+  released: '2026-12-04T18:12:56Z'
 summary: MuTMS Programs plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:
