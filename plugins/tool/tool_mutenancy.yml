@@ -191,6 +191,18 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-06T21:08:09Z'
   released: '2026-12-04T18:46:29Z'
+- version: v5.1.10.01
+  tag: v5.1.10.01
+  commit: 3688416d5206de0935ae9f9bfc781c6a133d6e28
+  moodle-version: 2026092103
+  supported-moodle:
+  - '5.1'
+  dependencies:
+    tool_mulib: 2026092002
+  zip-sha256: 0c18fae2a861f9c33486f9afac0ec4ef0eb49dbcd60b4b8ec7641d8edf1ad362
+  listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
+  published: '2026-12-06T21:09:10Z'
+  released: '2026-12-04T19:05:16Z'
 summary: MuTMS  Multi-tenancy plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:
