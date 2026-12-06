@@ -83,5 +83,27 @@ releases:
   listing-sha256: 29dbc186f45a18a6ee8f503ee6820b3b627007bf96122893acc2b09fc5f6fee4
   published: '2026-11-12T23:58:16Z'
   released: '2026-11-12T20:46:14Z'
+- version: v4.5.17.01
+  tag: v4.5.17.01
+  commit: b03b3d6ee9120923f8778c9d1a03fcc0f83b1e93
+  moodle-version: 2026091903
+  supported-moodle:
+  - '4.5'
+  zip-sha256: 9c0d5ba1a4d6f70e0df2708425e1a3628a2da019a1b4be74fb23d33ebc10509b
+  listing-sha256: 29dbc186f45a18a6ee8f503ee6820b3b627007bf96122893acc2b09fc5f6fee4
+  published: '2026-12-06T21:06:41Z'
+  released: '2026-12-04T18:12:56Z'
+- version: v5.0.12.02
+  tag: v5.0.12.02
+  commit: 994494a1c18d14fd0be196de83db32f01bc6503f
+  moodle-version: 2026092003
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  zip-sha256: 1cb65343d325e6ab0ffcc6c48e526bd52a768a9e5ad361eed9098d8d2223c9ce
+  listing-sha256: 29dbc186f45a18a6ee8f503ee6820b3b627007bf96122893acc2b09fc5f6fee4
+  published: '2026-12-06T21:08:30Z'
+  released: '2026-12-04T18:46:29Z'
 license: GPL-3.0
 summary: MuTMS Programs enrolment plugin for Moodle™ LMS
