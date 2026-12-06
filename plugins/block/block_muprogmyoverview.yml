@@ -107,6 +107,20 @@ releases:
   listing-sha256: df3493645e0c3bdfdf241f4f219b68ba830395a83eb483269eaf66860ce99cbb
   published: '2026-12-06T21:06:33Z'
   released: '2026-12-04T18:12:56Z'
+- version: v5.0.12.02
+  tag: v5.0.12.02
+  commit: f967bf14bf8d53016ff1a2ad0109a62773843a43
+  moodle-version: 2026092003
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  dependencies:
+    tool_mulib: 2026092002
+  zip-sha256: 50e8806a791d3b016b776b8d3b6851a2e9f006b22d4123df90058242a9e93bf2
+  listing-sha256: df3493645e0c3bdfdf241f4f219b68ba830395a83eb483269eaf66860ce99cbb
+  published: '2026-12-06T21:08:25Z'
+  released: '2026-12-04T18:46:29Z'
 license: GPL-3.0
 summary: MuTMS My programs overview page for Moodle™ LMS
 dependencies:
