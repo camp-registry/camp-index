@@ -83,5 +83,15 @@ releases:
   listing-sha256: 9bbe456875752adef79562034f49100c9ab8a2b2877cef1efa41e99f3f0316a6
   published: '2026-11-12T23:57:46Z'
   released: '2026-11-12T20:46:14Z'
+- version: v4.5.17.01
+  tag: v4.5.17.01
+  commit: ad94534fe0bd9e87d6f2aa8526d1418e365d5b9a
+  moodle-version: 2026091903
+  supported-moodle:
+  - '4.5'
+  zip-sha256: f64b4a06db986bbe4bd34149fb41c193b32a5c315615d34824efe8171afd527b
+  listing-sha256: 9bbe456875752adef79562034f49100c9ab8a2b2877cef1efa41e99f3f0316a6
+  published: '2026-12-06T21:06:17Z'
+  released: '2026-12-04T18:12:56Z'
 license: GPL-3.0
 summary: Additional MuTMS tools library plugin for Moodle™ LMS
