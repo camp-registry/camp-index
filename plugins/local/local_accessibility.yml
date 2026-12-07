@@ -105,8 +105,23 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-11-10T15:13:03Z'
   released: '2026-11-10T13:35:19Z'
+- version: 3.0.10
+  tag: v3.0.10
+  commit: 6acd80a3d8f2395ff8f8bfe2dae827392644612f
+  moodle-version: 2026120700
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 6d402c7a53b210a5a5b1c89f2c4f0af430e2c65d7d6d4e02b9e3bdebc948fc1d
+  listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
+  published: '2026-12-07T08:05:08Z'
+  released: '2026-12-07T07:52:51Z'
 license: GPL-3.0
-summary: An accessibility plugin that allows users to customize the visual appearance
+summary: >-
+  An accessibility plugin that allows users to customize the visual appearance
   of a Moodle to suit individual preferences.
 security-contact: https://github.com/adamjenkins/moodle-local_accessibility/security
 labels:
