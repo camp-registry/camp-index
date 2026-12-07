@@ -28,6 +28,21 @@ releases:
   - 311
   - 401
   maturity: stable
+- version: v2.0.0
+  tag: v2.0.0
+  commit: b12a807de9951e486e880304c09eb7f84a75cd70
+  moodle-version: 2026120700
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 847400d751f05e6b7a8976ca403c768052b2572663bd91c97053dc0dfa2de1d5
+  listing-sha256: 578aa5e439d45c9333212fa86ef5df045996d027841b4bbe720e23f712323356
+  published: '2026-12-07T19:58:01Z'
+  released: '2026-12-07T19:57:33Z'
 license: GPL-3.0
-summary: A Moodle plugin that allows the launching of xAPI content using the Rustici
+summary: >-
+  A Moodle plugin that allows the launching of xAPI content using the Rustici
   Launch Method.
