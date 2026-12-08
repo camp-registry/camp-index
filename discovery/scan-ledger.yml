@@ -37799,6 +37799,11 @@ repos:
     first-seen: '2026-08-03'
     last-checked: '2026-12-04'
     probed: '2026-12-06'
+  Open-Source-Learning/moodle-local_versioncontrol:
+    outcome: written
+    detail: listed as local_versioncontrol
+    first-seen: '2026-12-08'
+    last-checked: '2026-12-08'
   Open2005/Java-moodle:
     outcome: no-version-php
     detail: no parseable version.php at root of branch main

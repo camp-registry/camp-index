@@ -1,0 +1,12 @@
+component: local_versioncontrol
+source: https://github.com/Open-Source-Learning/moodle-local_versioncontrol
+maintainers:
+- github: Open-Source-Learning
+tier: 0
+status: active
+discovered: '2026-12-08'
+releases: []
+license: GPL-3.0
+summary: 'Moodle plugin that keeps a Git-backed history of every course and activity:
+  see what changed, who changed it and why, compare versions, and stop editors overwriting
+  each other''s work.'
