@@ -5,14 +5,29 @@ security-contact: https://github.com/Open-Source-Learning/camp-claim/security/ad
 maintainers:
 - github: andrewhancox
   name: Andrew Hancox
-tier: 1
+tier: 2
 labels:
 - commercial-support-available
 org-claim: open-source-learning
 status: active
 discovered: '2026-12-08'
-releases: []
+releases:
+- version: 1.1.0
+  tag: v1.1.0
+  commit: 86f6bde2802ba30e5f8e43b35e962518e86e78e7
+  moodle-version: 2026120402
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: d33ade7c2a25dc4a383b05239c21d93381d4650bd01f2ef096763d9b585ec2ca
+  listing-sha256: bae49b6136efda6a4652ac09d7968854d5ccdd7f7fa358951ff8ebcd4d7542ad
+  published: '2026-12-08T14:11:47Z'
+  released: '2026-12-08T13:47:50Z'
 license: GPL-3.0
-summary: 'Moodle plugin that keeps a Git-backed history of every course and activity:
-  see what changed, who changed it and why, compare versions, and stop editors overwriting
-  each other''s work.'
+summary: >-
+  Moodle plugin that keeps a Git-backed history of every course and activity:
+  see what changed, who changed it and why, compare versions, and stop editors
+  overwriting each other's work.
