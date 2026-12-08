@@ -1,8 +1,14 @@
 component: local_versioncontrol
 source: https://github.com/Open-Source-Learning/moodle-local_versioncontrol
+source-repo-id: 1271026076
+security-contact: https://github.com/Open-Source-Learning/camp-claim/security/advisories/new
 maintainers:
-- github: Open-Source-Learning
-tier: 0
+- github: andrewhancox
+  name: Andrew Hancox
+tier: 1
+labels:
+- commercial-support-available
+org-claim: open-source-learning
 status: active
 discovered: '2026-12-08'
 releases: []
