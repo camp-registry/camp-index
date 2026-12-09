@@ -2,9 +2,13 @@ component: tiny_multilang2
 source: https://github.com/bfh/moodle-tiny_multilang2
 maintainers:
 - github: bfh
-tier: 0
+  name: Bern University of Applied Sciences
+tier: 1
 status: active
 discovered: '2026-07-10'
 releases: []
 license: GPL-3.0
 summary: TinyMCE multilanguage plugin
+security-contact: https://github.com/bfh/moodle-tiny_multilang2/security
+labels:
+- fully-free
