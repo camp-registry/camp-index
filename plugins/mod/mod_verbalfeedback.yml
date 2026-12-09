@@ -2,9 +2,13 @@ component: mod_verbalfeedback
 source: https://github.com/bfh/moodle-mod_verbalfeedback
 maintainers:
 - github: bfh
-tier: 0
+  name: Bern University of Applied Sciences
+tier: 1
 status: active
 discovered: '2026-07-10'
 releases: []
 summary: The Verbal Feedback Moodle Activity
 license: GPL-3.0
+security-contact: https://github.com/bfh/moodle-mod_verbalfeedback/security
+labels:
+- fully-free
