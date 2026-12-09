@@ -6,14 +6,29 @@ maintainers:
   github: a-camacho
 - name: Luca Bösch
   github: lucaboesch
-tier: 1
+tier: 2
 security-contact: https://github.com/a-camacho/moodle-mod_openbook/security
 status: active
 discovered: '2026-07-10'
-releases: []
-summary: Student files can be collected via the Openbook resource folder activity.
-  Teacher's files can also be collected. All those files are then made available to
-  students, for instance during a computer based exam.
+releases:
+- version: v5.3-r2
+  tag: v5.3-r2
+  commit: 2707a20f3d08cc9bc4feaeb2efb360a1817eef4e
+  moodle-version: 2026120901
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: b195cb0a3da75b7edfd5ea6ffd9bd2d45c89f420d311f089a209dabef287d0f7
+  listing-sha256: ac8d23c2ac7c6d6eb609a97d932a06d0c57aede1a51fb96e0d5c3a891a53c872
+  published: '2026-12-09T14:41:12Z'
+  released: '2026-12-09T14:37:28Z'
+summary: >-
+  Student files can be collected via the Openbook resource folder activity.
+  Teacher's files can also be collected. All those files are then made available
+  to students, for instance during a computer based exam.
 license: GPL-3.0
 labels:
 - fully-free
