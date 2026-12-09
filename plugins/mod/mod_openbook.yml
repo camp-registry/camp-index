@@ -1,5 +1,6 @@
 component: mod_openbook
 source: https://github.com/a-camacho/moodle-mod_openbook
+source-repo-id: 1008842192
 maintainers:
 - name: André Camacho
   github: a-camacho
