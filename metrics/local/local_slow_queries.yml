@@ -1,4 +1,4 @@
-updated: '2026-11-19T10:59:54Z'
+updated: '2026-12-10T18:35:28Z'
 stars: 0
 forks: 0
 open-issues: 0
@@ -9,5 +9,5 @@ latest-release:
 latest-tag:
   tag: 1.1.14
   date: '2026-11-01T01:48:57Z'
-checked: '2026-11-25'
+checked: '2026-12-10'
 ci: moodle-plugin-ci

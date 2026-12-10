@@ -95,6 +95,4 @@ releases:
   published: '2026-11-25T17:39:24Z'
   released: '2026-11-25T17:39:00Z'
 license: GPL-3.0
-summary: >-
-  Per-instance Moodle plugin that exposes operational health, environment
-  details,
+summary: Per-instance Moodle plugin that exposes operational health, environment details,
