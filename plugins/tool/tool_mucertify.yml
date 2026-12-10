@@ -178,6 +178,25 @@ releases:
   listing-sha256: ce06340800881285d08a87281be714256fefb3202a599f76749c127ae58daeb0
   published: '2026-12-10T16:36:40Z'
   released: '2026-12-10T08:19:35Z'
+- version: v5.0.12.03
+  tag: v5.0.12.03
+  commit: 4a9944462249295a86adb76385af6c1d3256986a
+  moodle-version: 2026092004
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  dependencies:
+    tool_mulib: 2026092002
+    enrol_muprog: 2026092000
+    block_muprog_my: 2026092000
+    block_muprogmyoverview: 2026092000
+    tool_muprog: 2026092000
+    block_mucertify_my: 2026092000
+  zip-sha256: f56f479bffc001cb6d02a0eb295cece8f2b9cb30e32cd1bb8da0884a46e25564
+  listing-sha256: ce06340800881285d08a87281be714256fefb3202a599f76749c127ae58daeb0
+  published: '2026-12-10T16:37:47Z'
+  released: '2026-12-10T08:18:52Z'
 license: GPL-3.0
 summary: MuTMS  Certifications plugin for Moodle™ LMS
 dependencies:
