@@ -25,10 +25,9 @@ releases:
   listing-sha256: ac8d23c2ac7c6d6eb609a97d932a06d0c57aede1a51fb96e0d5c3a891a53c872
   published: '2026-12-09T14:41:12Z'
   released: '2026-12-09T14:37:28Z'
-summary: >-
-  Student files can be collected via the Openbook resource folder activity.
-  Teacher's files can also be collected. All those files are then made available
-  to students, for instance during a computer based exam.
+summary: Student files can be collected via the Openbook resource folder activity.
+  Teacher's files can also be collected. All those files are then made available to
+  students, for instance during a computer based exam.
 license: GPL-3.0
 labels:
 - fully-free

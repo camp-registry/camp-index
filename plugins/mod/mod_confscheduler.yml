@@ -92,10 +92,9 @@ releases:
   published: '2026-12-05T16:20:26Z'
   released: '2026-12-05T15:46:16Z'
 license: GPL-3.0
-summary: >-
-  Conference Scheduler — a Moodle activity that turns the accepted submissions
-  from modconfprogram into a drag-and-drop time × room schedule, with
-  autoscheduling and print/export support.
+summary: Conference Scheduler — a Moodle activity that turns the accepted submissions
+  from modconfprogram into a drag-and-drop time × room schedule, with autoscheduling
+  and print/export support.
 security-contact: https://github.com/adamjenkins/moodle-mod_confscheduler/security
 labels:
 - fully-free

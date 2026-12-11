@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Moodle Booking Module
 dependencies:
-  local_wunderbyte_table: 2026112000
+  local_wunderbyte_table: 2026120900
