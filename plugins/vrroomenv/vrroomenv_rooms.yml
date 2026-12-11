@@ -72,6 +72,18 @@ releases:
   listing-sha256: 103ac37cc02e64f364089597329872d8db5c41446d9b83c832f6c78477d0a204
   published: '2026-12-01T05:51:51Z'
   released: '2026-12-01T03:43:00Z'
+- version: 0.2.3
+  tag: v0.2.3
+  commit: 80b98ec78609feb6285cab383c522899c7491636
+  moodle-version: 2026120600
+  supported-moodle:
+  - '5.3'
+  dependencies:
+    mod_vrroom: 2026112901
+  zip-sha256: ab96c84c4d5effdfa142e6fa2b4fe005a12c9b21da659e9c73a5e0d46acbf949
+  listing-sha256: 67e93fd22be8c1173407105eff7c0655c1e662c2093426ec1b842bb5d45428a5
+  published: '2026-12-11T11:40:38Z'
+  released: '2026-12-05T16:03:12Z'
 license: GPL-3.0
 dependencies:
   mod_vrroom: 2026100804
