@@ -2,10 +2,22 @@ component: mod_vrmakerspace
 source: https://github.com/adamjenkins/moodle-mod_vrmakerspace
 maintainers:
 - github: adamjenkins
-tier: 1
+tier: 2
 status: active
 discovered: '2026-12-04'
-releases: []
+releases:
+- version: 0.2.3
+  tag: v0.2.3
+  commit: fc3373e2176bdb1e8fbb7ca72fdbf34a90b93a2a
+  moodle-version: 2026121100
+  supported-moodle:
+  - '5.3'
+  dependencies:
+    vrroomruntime_builtin: 2026112901
+  zip-sha256: 7b55af828997738025963b4a68d9161cd3eab2099920140b7b3535126a1f51ce
+  listing-sha256: 5c8fa49aa0de39a7b5918da0a5786fbc2de99353d8db7218ce9daea67363347a
+  published: '2026-12-11T11:40:29Z'
+  released: '2026-12-11T10:55:04Z'
 license: GPL-3.0
 dependencies:
   vrroomruntime_builtin: 2026101100
