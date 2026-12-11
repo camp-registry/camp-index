@@ -2,7 +2,8 @@ component: theme_boost_union
 source: https://github.com/moodle-an-hochschulen/moodle-theme_boost_union
 maintainers:
 - github: moodle-an-hochschulen
-tier: 0
+  name: Moodle an Hochschulen e.V.
+tier: 1
 status: active
 discovered: '2026-07-10'
 releases: []
@@ -13,3 +14,6 @@ summary: Theme Boost Union is an enhanced child theme of Boost which is intended
 license: GPL-3.0
 dependencies:
   theme_boost: 2026100500
+security-contact: https://github.com/moodle-an-hochschulen/moodle-theme_boost_union/security
+labels:
+- fully-free
