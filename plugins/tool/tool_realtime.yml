@@ -27,7 +27,22 @@ releases:
   - 405
   - 503
   maturity: stable
+- version: 2.2.0
+  tag: v2.2.0
+  commit: 89e31ba08f36089ca89d5c19e513d92d1a65ee86
+  moodle-version: 2026121100
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 0261368a6ff7961bca616a659d7761d0c01a53f3b68498599a7f671861da4d74
+  listing-sha256: 850cb37136d7ff156c8184c5a3ad84c970a59701223de9e83e236a99f2bf2c80
+  published: '2026-12-11T11:19:04Z'
+  released: '2026-12-11T11:06:36Z'
 license: GPL-3.0
-summary: Add real-time server-to-browser communication to your plugins via WebSockets
-  or polling. Send notifications from PHP, receive events in JavaScript, no page reloads
-  needed.
+summary: >-
+  Add real-time server-to-browser communication to your plugins via WebSockets
+  or polling. Send notifications from PHP, receive events in JavaScript, no page
+  reloads needed.
