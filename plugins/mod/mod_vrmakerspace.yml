@@ -1,5 +1,6 @@
 component: mod_vrmakerspace
 source: https://github.com/adamjenkins/moodle-mod_vrmakerspace
+source-repo-id: 1445480434
 maintainers:
 - github: adamjenkins
 tier: 2

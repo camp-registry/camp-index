@@ -1,5 +1,6 @@
 component: tiny_multilang2
 source: https://github.com/bfh/moodle-tiny_multilang2
+source-repo-id: 621802964
 maintainers:
 - github: bfh
   name: Bern University of Applied Sciences

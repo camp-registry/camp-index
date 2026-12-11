@@ -1,5 +1,6 @@
 component: mod_verbalfeedback
 source: https://github.com/bfh/moodle-mod_verbalfeedback
+source-repo-id: 468252463
 maintainers:
 - github: bfh
   name: Bern University of Applied Sciences
