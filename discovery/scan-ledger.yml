@@ -127713,6 +127713,11 @@ repos:
     first-seen: '2026-09-04'
     last-checked: '2026-11-03'
     probed: '2026-12-02'
+  lmscloud-io/moodle-mod_miniapp:
+    outcome: written
+    detail: listed as mod_miniapp
+    first-seen: '2026-12-11'
+    last-checked: '2026-12-11'
   lmscloud-io/moodle-tool_aiagent-docs:
     outcome: no-version-php
     detail: no parseable version.php at root of branch main
