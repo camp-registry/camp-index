@@ -1,7 +1,7 @@
 component: qbehaviour_regexpadaptivewithhelp
-source: https://github.com/rezeau/moodle-qbehaviour_regexpadaptivewithhelp
+source: https://github.com/vrooyen/moodle-qbehaviour_regexpadaptivewithhelp
 maintainers:
-- github: rezeau
+- github: vrooyen
 tier: 0
 status: active
 discovered: '2026-07-11'

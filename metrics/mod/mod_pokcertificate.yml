@@ -1,7 +1,7 @@
 updated: '2026-07-14T19:57:49Z'
 stars: 0
 forks: 1
-open-issues: 4
+open-issues: 6
 archived: false
 latest-release:
   tag: v1.0.10-compat-4.0-4.2
@@ -9,4 +9,4 @@ latest-release:
 latest-tag:
   tag: v2026071300-rc1
   date: '2026-07-14T18:25:57Z'
-checked: '2026-11-27'
+checked: '2026-12-12'

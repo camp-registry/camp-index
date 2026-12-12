@@ -1,7 +1,7 @@
 component: qbehaviour_regexpadaptivewithhelpnopenalty
-source: https://github.com/rezeau/moodle-qbehaviour_regexpadaptivewithhelpnopenalty
+source: https://github.com/vrooyen/moodle-qbehaviour_regexpadaptivewithhelpnopenalty
 maintainers:
-- github: rezeau
+- github: vrooyen
 tier: 0
 status: active
 discovered: '2026-07-11'
@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: question behaviour for regexp question type only (Adaptive mode with help
   and no penalties)
 dependencies:
-  qbehaviour_regexpadaptivewithhelp: 2024050200
+  qbehaviour_regexpadaptivewithhelp: 2026112600

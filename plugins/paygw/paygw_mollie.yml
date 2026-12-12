@@ -28,6 +28,5 @@ releases:
   published: '2026-12-04T15:21:55Z'
   released: '2026-12-04T15:13:55Z'
 license: GPL-3.0
-summary: >-
-  The Mollie payment gateway provides a Payment Gateway for Mollie that can be
-  used
+summary: The Mollie payment gateway provides a Payment Gateway for Mollie that can
+  be used
