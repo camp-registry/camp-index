@@ -4,11 +4,25 @@ source-repo-id: 1485837731
 maintainers:
 - github: lmscloud-io
 - github: marinaglancy
-tier: 1
+tier: 2
 security-contact: https://github.com/lmscloud-io/moodle-mod_miniapp/security/advisories
 labels:
 - fully-free
 status: active
 discovered: '2026-12-11'
-releases: []
+releases:
+- version: 4.5.0
+  tag: v4.5.0
+  commit: 415d75bf6547ce547207ec11661caf5a17883bb0
+  moodle-version: 2026121100
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 19bad2a9b26fa4dbb49410ff508b95ca466bd8de817e76ccb02cc3974b2e9d0a
+  listing-sha256: d1443e1c2e16f6991e4e1ec636a0f375e1d21c4eebf960ba45d4600fe65da4a0
+  published: '2026-12-12T19:18:34Z'
+  released: '2026-12-11T11:54:19Z'
 license: GPL-3.0
