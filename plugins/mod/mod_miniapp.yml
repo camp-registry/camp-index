@@ -2,7 +2,11 @@ component: mod_miniapp
 source: https://github.com/lmscloud-io/moodle-mod_miniapp
 maintainers:
 - github: lmscloud-io
-tier: 0
+- github: marinaglancy
+tier: 1
+security-contact: https://github.com/lmscloud-io/moodle-mod_miniapp/security/advisories
+labels:
+- fully-free
 status: active
 discovered: '2026-12-11'
 releases: []
