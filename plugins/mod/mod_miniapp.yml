@@ -1,5 +1,6 @@
 component: mod_miniapp
 source: https://github.com/lmscloud-io/moodle-mod_miniapp
+source-repo-id: 1485837731
 maintainers:
 - github: lmscloud-io
 - github: marinaglancy
