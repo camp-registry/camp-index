@@ -119,6 +119,20 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-12-07T08:05:08Z'
   released: '2026-12-07T07:52:51Z'
+- version: 3.0.11
+  tag: v3.0.11
+  commit: c81c43e45a2f0df2fa7646e5850810b6c392602d
+  moodle-version: 2026121300
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: d9079199073caaf591af0c86429b050bf2aab7a31836130933dec49fc363447e
+  listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
+  published: '2026-12-13T12:15:28Z'
+  released: '2026-12-13T05:54:31Z'
 license: GPL-3.0
 summary: >-
   An accessibility plugin that allows users to customize the visual appearance
