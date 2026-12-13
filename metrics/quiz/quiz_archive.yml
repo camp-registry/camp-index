@@ -1,13 +1,13 @@
-updated: '2026-10-29T16:09:33Z'
+updated: '2026-12-01T23:28:54Z'
 stars: 4
 forks: 3
 open-issues: 1
 archived: false
 latest-release:
-  tag: v5.3-r2
-  date: '2026-10-29T16:10:00Z'
+  tag: v5.3-r3
+  date: '2026-12-01T23:29:32Z'
 latest-tag:
-  tag: v5.3-r2
-  date: '2026-10-29T16:08:57Z'
-checked: '2026-11-28'
+  tag: v5.3-r3
+  date: '2026-12-01T23:27:10Z'
+checked: '2026-12-13'
 ci: moodle-plugin-ci

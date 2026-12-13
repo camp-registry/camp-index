@@ -1,7 +1,7 @@
 component: qtype_regexp
-source: https://github.com/rezeau/moodle-qtype_regexp
+source: https://github.com/vrooyen/moodle-qtype_regexp
 maintainers:
-- github: rezeau
+- github: vrooyen
 tier: 0
 status: active
 discovered: '2026-07-11'
@@ -9,5 +9,5 @@ releases: []
 license: GPL-3.0
 summary: regular expression short answer question type
 dependencies:
-  qbehaviour_regexpadaptivewithhelp: 2024050200
-  qbehaviour_regexpadaptivewithhelpnopenalty: 2024050200
+  qbehaviour_regexpadaptivewithhelp: 2026112600
+  qbehaviour_regexpadaptivewithhelpnopenalty: 2026112600
