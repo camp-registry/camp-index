@@ -11,3 +11,5 @@ summary: Liquid is a sleek, modern, and highly customizable Moodle theme designe
   to elevate the user experience. With an automatic dark mode and a streamlined front
   page featuring configurable sliders and FAQ blocks, Liquid offers a polished and
   sophisticated aesthetic while enhancing Moodle’s core function
+dependencies:
+  theme_boost: 2026100500

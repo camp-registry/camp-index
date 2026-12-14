@@ -6,4 +6,7 @@ archived: false
 latest-release:
   tag: v1.0.0
   date: '2026-06-26T04:04:20Z'
-checked: '2026-11-29'
+latest-tag:
+  tag: v1.0.1
+  date: '2026-07-10T00:39:47Z'
+checked: '2026-12-14'

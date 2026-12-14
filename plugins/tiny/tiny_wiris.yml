@@ -11,4 +11,4 @@ summary: This repository contains the MathType TinyMCE plugin for Moodle version
   later than 4.2, which integrates WIRIS tools to enable users to type and handwrite
   mathematical notation in Moodle with MathType for TinyMCE editor.
 dependencies:
-  filter_wiris: 2026110900
+  filter_wiris: 2026121000
