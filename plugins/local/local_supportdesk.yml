@@ -180,6 +180,22 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-12-03T20:50:36Z'
   released: '2026-12-03T20:42:15Z'
+- version: 1.20.0
+  tag: v1.20.0
+  commit: e3293a56758c902d4354902fa6bbbf5c407aa765
+  moodle-version: 2026121400
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: ecf7ad2aaf26bdef4562be80fb51d3cbf02d122d8a9507c81ae6fadb93893026
+  listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
+  published: '2026-12-14T15:18:48Z'
+  released: '2026-12-14T15:08:27Z'
 license: GPL-3.0
-summary: Support tickets for Moodle by 108design, with teams, attachments and notifications.
-  Optional guest tickets use Cloudflare Turnstile; Magic Link sign-in is optional.
+summary: >-
+  Support tickets for Moodle by 108design, with teams, attachments and
+  notifications. Optional guest tickets use Cloudflare Turnstile; Magic Link
+  sign-in is optional.
