@@ -142,6 +142,21 @@ releases:
   listing-sha256: fff5cac5d8efa0355f6cf129723c18f105a6c34921b5b198b09bf9844b73d06c
   published: '2026-12-14T11:16:10Z'
   released: '2026-12-13T22:56:11Z'
+- version: v5.0.12.03
+  tag: v5.0.12.03
+  commit: 8da8b7429b8ff68819966fc415915dc5ed9b761b
+  moodle-version: 2026092004
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  dependencies:
+    tool_muprog: 2026092000
+    tool_certificate: 2025041400
+  zip-sha256: 0d47e553719a05fd3fda965bdb84905cee9d9fbc9cc25575d2e89325fc97c547
+  listing-sha256: fff5cac5d8efa0355f6cf129723c18f105a6c34921b5b198b09bf9844b73d06c
+  published: '2026-12-14T11:17:46Z'
+  released: '2026-12-13T22:57:40Z'
 license: GPL-3.0
 summary: MuTMS Program elements for Certificate plugin
 dependencies:
