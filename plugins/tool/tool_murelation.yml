@@ -121,6 +121,32 @@ releases:
   listing-sha256: 55b321e33f7dc5a16e8ac6697ceb8b62da9699001a76905103361a6ed7e20f85
   published: '2026-12-06T21:08:02Z'
   released: '2026-12-04T18:46:29Z'
+- version: v4.5.17.02
+  tag: v4.5.17.02
+  commit: 8f59f6f3d1908eb5158e25261b2b24584a8ba456
+  moodle-version: 2026091904
+  supported-moodle:
+  - '4.5'
+  dependencies:
+    tool_mulib: 2026091902
+  zip-sha256: 7fc2bac8168dc8b07b922b57445b0780d8e64f86fcc99fa569312acafd8d0292
+  listing-sha256: 55b321e33f7dc5a16e8ac6697ceb8b62da9699001a76905103361a6ed7e20f85
+  published: '2026-12-14T11:16:27Z'
+  released: '2026-12-13T22:56:11Z'
+- version: v5.0.12.03
+  tag: v5.0.12.03
+  commit: a170d1b24a8ed5d8f0cee8573f83e3f8311b13db
+  moodle-version: 2026092004
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  dependencies:
+    tool_mulib: 2026092002
+  zip-sha256: a9ee16e588171558885c55970de889ee4c97a1e35ed2fc737cbc76b52b957064
+  listing-sha256: 55b321e33f7dc5a16e8ac6697ceb8b62da9699001a76905103361a6ed7e20f85
+  published: '2026-12-14T11:17:58Z'
+  released: '2026-12-13T22:57:40Z'
 summary: MuTMS Supervisors and teams plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:
