@@ -121,6 +121,18 @@ releases:
   listing-sha256: 17f78976d6eb5f39cffd518cb116bd403f14ea224151354ccdcc4bbcabe4016b
   published: '2026-12-06T21:08:13Z'
   released: '2026-12-04T18:46:29Z'
+- version: v4.5.17.02
+  tag: v4.5.17.02
+  commit: 392beffafa1e012b743d7811783e9855f0f4aaa9
+  moodle-version: 2026091904
+  supported-moodle:
+  - '4.5'
+  dependencies:
+    tool_mulib: 2026091902
+  zip-sha256: 7756cf79e9ac76d9c4ceeb59c3e691a13c3f1f5d0799eabe15e2ac0c55925358
+  listing-sha256: 17f78976d6eb5f39cffd518cb116bd403f14ea224151354ccdcc4bbcabe4016b
+  published: '2026-12-14T14:44:01Z'
+  released: '2026-12-13T22:56:11Z'
 summary: MuTMS  My certifications block for Moodle™ LMS
 license: GPL-3.0
 dependencies:
