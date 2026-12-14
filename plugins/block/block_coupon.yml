@@ -7,9 +7,23 @@ security-contact: https://github.com/sebsoftnl/moodle-block_coupon/security
 labels:
 - fully-free
 - commercial-support-available
-tier: 1
+tier: 2
 status: active
 discovered: '2026-07-11'
-releases: []
+releases:
+- version: 5.0.0.0
+  tag: 5.0.0.0
+  commit: 2521c57d31201097950cad8ba5cc836d2e32c3f0
+  moodle-version: 2026120100
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 57a6b08909a18d6bacd59b38bbade5d305eddcb45f8c4ba2b72053f53c74b769
+  listing-sha256: 3c0fbf548939d61fa025e12eaf468235d480ee0674ea6531b5468f2aa3296458
+  published: '2026-12-14T12:14:24Z'
+  released: '2026-12-14T08:12:06Z'
 license: GPL-3.0
 summary: Open source Moodle plugin to create access coupons (or vouchers) for users
