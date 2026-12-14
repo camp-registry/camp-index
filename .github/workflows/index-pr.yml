@@ -295,8 +295,16 @@ jobs:
           # locate package clamav" (#828). When apt has no clamav candidate, log the
           # runner's sources and add the Ubuntu archive directly. Packages
           # are still verified against the image's own Ubuntu keyring.
+          # apt-get update exits non-zero when ANY source fails, including
+          # third-party ones the image carries: on 2026-12-14
+          # packages.microsoft.com answered 403 and the step died before
+          # the check below (#1027, camp-index PR #1016). The update is not
+          # the test; the clamav candidate is. Warn and carry on.
           apt_get() { sudo apt-get -o Acquire::Retries=3 "$@"; }
-          apt_get update
+          apt_update() {
+            apt_get update || echo "::warning title=apt-get update reported errors::A package source failed to update (see the log above). Carrying on: the install below only needs a clamav candidate."
+          }
+          apt_update
           if ! apt-cache policy clamav 2>/dev/null | grep -q 'Candidate: [0-9]'; then
             echo "::warning title=Runner without an Ubuntu package source::apt had no candidate for clamav. Added archive.ubuntu.com as a source and carried on."
             ls -l /etc/apt/sources.list.d/ /etc/apt/apt-mirrors.txt || true
@@ -308,7 +316,7 @@ jobs:
               "Components: main" \
               "Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg" \
               | sudo tee /etc/apt/sources.list.d/camp-ubuntu-archive.sources
-            apt_get update
+            apt_update
           fi
           apt_get install -y --no-install-recommends clamav
           sudo systemctl stop clamav-freshclam || true
