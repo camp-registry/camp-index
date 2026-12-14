@@ -494,8 +494,12 @@ jobs:
       # database. Site installation is exercised by the warn-only step
       # below instead, for every plugin rather than only those shipping
       # tests, and without gating on it (camp-index#366).
+      # --no-plugin-node: no check here runs grunt or any Node tool, so a
+      # plugin's own package.json is never needed. Installing it lets a
+      # dev dependency that cannot build on the branch's Node fail the
+      # release (node-sass 9 on Moodle 5.3's Node 22, camp-index#1006).
       - name: Install plugin into a fresh Moodle
-        run: moodle-plugin-ci install --plugin ./plugin --db-host=127.0.0.1 --no-init
+        run: moodle-plugin-ci install --plugin ./plugin --db-host=127.0.0.1 --no-init --no-plugin-node
         env:
           DB: pgsql
           MOODLE_BRANCH: ${{ matrix.moodle-branch }}
