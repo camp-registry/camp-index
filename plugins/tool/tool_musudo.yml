@@ -129,6 +129,34 @@ releases:
   listing-sha256: 448b26b324986eb8fe6483dd89b19b9c7b23e7fe7d486327e73e07983089fcef
   published: '2026-12-06T21:08:02Z'
   released: '2026-12-04T18:46:29Z'
+- version: v4.5.17.02
+  tag: v4.5.17.02
+  commit: e3e98bf68b6786a4bcf1a0ad833b9e9e78ac443c
+  moodle-version: 2026091904
+  supported-moodle:
+  - '4.5'
+  dependencies:
+    tool_mulib: 2026091902
+    tool_mfa: 2024100700
+  zip-sha256: a548fd45229a4ef3ef9a9fb6ccbca1213b3534dc9b38e2f62f69dea4a00f8288
+  listing-sha256: 448b26b324986eb8fe6483dd89b19b9c7b23e7fe7d486327e73e07983089fcef
+  published: '2026-12-14T11:16:28Z'
+  released: '2026-12-13T22:56:11Z'
+- version: v5.0.12.03
+  tag: v5.0.12.03
+  commit: d3a89321b0e2694cf55570b4cde37dfc83f6348a
+  moodle-version: 2026092004
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  dependencies:
+    tool_mulib: 2026092002
+    tool_mfa: 2025041400
+  zip-sha256: f399c99efce7d76de1489eb76b8949e71d56d402a89a133a1a9ef283d7877c36
+  listing-sha256: 448b26b324986eb8fe6483dd89b19b9c7b23e7fe7d486327e73e07983089fcef
+  published: '2026-12-14T11:18:10Z'
+  released: '2026-12-13T22:57:40Z'
 license: GPL-3.0
 summary: MuTMS Privileged sessions (aka sudo) plugin for Moodle™ LMS
 dependencies:
