@@ -105,5 +105,15 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-12-06T21:07:56Z'
   released: '2026-12-04T18:46:29Z'
+- version: v4.5.17.02
+  tag: v4.5.17.02
+  commit: 43e01ca8ac39777b789e453bc40ef0083bd084c9
+  moodle-version: 2026091904
+  supported-moodle:
+  - '4.5'
+  zip-sha256: 5241227388db7a2094ff55c90493e905cb4855154bf431f7793e2558770eda2f
+  listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
+  published: '2026-12-14T11:16:24Z'
+  released: '2026-12-13T22:56:11Z'
 license: GPL-3.0
 summary: MuTMS Compromised password blocking plugin for Moodle™ LMS
