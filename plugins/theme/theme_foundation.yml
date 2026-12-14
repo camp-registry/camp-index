@@ -46,6 +46,18 @@ releases:
   - 405
   - 405
   maturity: stable
+- version: 503.0.1
+  tag: V503.0.1-3
+  commit: 7e38d03e8aec73f52bbcc8246621e73625a3d041
+  moodle-version: 2026102100
+  supported-moodle:
+  - '5.3'
+  dependencies:
+    theme_boost: 2026100500
+  zip-sha256: 899104e9af1635819d0ca979e16152d02c8276dd86c74266045e5352c51a178c
+  listing-sha256: d6ab13b0344bcc2a58ad550920edcf4783716f39877bb634816590c8674884ca
+  published: '2026-12-14T14:02:25Z'
+  released: '2026-12-13T17:34:31Z'
 summary: Foundation theme for Moodle.
 license: GPL-3.0
 dependencies:
