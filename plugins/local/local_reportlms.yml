@@ -2,7 +2,11 @@ component: local_reportlms
 source: https://github.com/LdesignMedia/moodle-local_reportlms
 maintainers:
 - github: LdesignMedia
-tier: 0
+security-contact: https://github.com/LdesignMedia/moodle-local_reportlms/security/advisories/new
+tier: 1
+labels:
+- paid-service
+- external-account
 status: active
 discovered: '2026-12-04'
 releases: []
