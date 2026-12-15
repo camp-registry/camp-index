@@ -127,6 +127,16 @@ releases:
   listing-sha256: 020465794596ff5f2fbfbc62f1df1d3672c12729b91bb6cdb73f8769556fc30b
   published: '2026-12-11T11:40:42Z'
   released: '2026-12-11T10:30:02Z'
+- version: 0.2.8
+  tag: v0.2.8
+  commit: a77ccd3a73b3929e9c26e65e4d9920ae049e11e1
+  moodle-version: 2026121501
+  supported-moodle:
+  - '5.3'
+  zip-sha256: f21a52bc37713ea0ad7d6aa15a9af526a1453462d46479b1468745e4df2fee7e
+  listing-sha256: 020465794596ff5f2fbfbc62f1df1d3672c12729b91bb6cdb73f8769556fc30b
+  published: '2026-12-15T15:14:02Z'
+  released: '2026-12-15T14:20:04Z'
 license: GPL-3.0
 summary: VR Rooms for Moodle
 security-contact: https://github.com/adamjenkins/moodle-mod_vrroom/security
