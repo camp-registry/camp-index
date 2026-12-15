@@ -5,13 +5,28 @@ security-contact: https://github.com/Open-Source-Learning/camp-claim/security/ad
 maintainers:
 - github: andrewhancox
   name: Andrew Hancox
-tier: 1
+tier: 2
 labels:
 - commercial-support-available
 org-claim: open-source-learning
 status: active
 discovered: '2026-12-15'
-releases: []
+releases:
+- version: 1.0.0
+  tag: v1.0.0
+  commit: 0ebae65c679bdeccc3af0c2f97071d6ac983d762
+  moodle-version: 2026121501
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 8b27a5614fa60e612118f30a7ac09e24291ea699149837452102ea1208e1f16d
+  listing-sha256: 7a132ed63659e393453827891ad533993552043bf6a44fc56456ad14cb2df70b
+  published: '2026-12-15T13:52:35Z'
+  released: '2026-12-15T12:56:35Z'
 license: GPL-3.0
-summary: 'Moodle plugin: keep a record of every email Moodle sends, with a report
-  to search and read them'
+summary: >-
+  Moodle plugin: keep a record of every email Moodle sends, with a report to
+  search and read them
