@@ -30,5 +30,27 @@ releases:
   - 401
   - 501
   maturity: stable
+- version: 5.3.2
+  tag: v5.3.2
+  commit: 0d1b9b7b8c61fae103d96cd658eb43f9995710b3
+  moodle-version: 2026121500
+  supported-moodle:
+  - '4.1'
+  - '4.2'
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 401
+  - 503
+  maturity: stable
+  zip-sha256: 3ddbb002749c82ed3f99d2ed100a26b6a8d995d0ba436f953012c433034cace1
+  published: '2026-12-15T12:14:53Z'
+  released: '2026-12-15T12:11:14Z'
+  listing-sha256: b56dbfb45ded99302eae838ce64b1dc6644bc4c5c1b069d6423f70526b3f43d8
 summary: Quick navigation - local plugin for Moodle 3.x
 license: GPL-3.0
