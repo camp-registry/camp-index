@@ -83,5 +83,18 @@ releases:
   listing-sha256: 00793e63f9074482c726a3b611631bf3cee2220e9a089f7aa5be5e83271df48f
   published: '2026-11-24T01:06:30Z'
   released: '2026-11-24T00:31:28Z'
+- version: 5.3.3
+  tag: v5.3.3
+  commit: 9c4e13d7a13e06b5c2b233e3cc449b7025d58241
+  moodle-version: 2026113103
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 378d80e6f36cd98d9fe379f3041cbf319db44933532ffbe35464b64e7964426d
+  listing-sha256: 00793e63f9074482c726a3b611631bf3cee2220e9a089f7aa5be5e83271df48f
+  published: '2026-12-15T23:48:37Z'
+  released: '2026-12-15T22:01:57Z'
 summary: Questionnaire module for Moodle - Contributed module
 license: GPL-3.0
