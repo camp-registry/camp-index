@@ -26,6 +26,20 @@ releases:
   listing-sha256: bae49b6136efda6a4652ac09d7968854d5ccdd7f7fa358951ff8ebcd4d7542ad
   published: '2026-12-08T14:11:47Z'
   released: '2026-12-08T13:47:50Z'
+- version: 1.1.1
+  tag: v1.1.1
+  commit: ef86a47a63b02cb4566a71b5d99fada3b216440c
+  moodle-version: 2026121500
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: fa18289a51070a0b1687b637d466be8701cfdc2642df4ee55c5df562e3f6e263
+  listing-sha256: bae49b6136efda6a4652ac09d7968854d5ccdd7f7fa358951ff8ebcd4d7542ad
+  published: '2026-12-15T15:20:05Z'
+  released: '2026-12-15T15:14:15Z'
 license: GPL-3.0
 summary: >-
   Moodle plugin that keeps a Git-backed history of every course and activity:
