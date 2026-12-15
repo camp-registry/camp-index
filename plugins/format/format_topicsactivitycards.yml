@@ -1,10 +1,10 @@
 component: format_topicsactivitycards
-source: https://github.com/andrewhancox/format_topicsactivitycards
+source: https://github.com/Open-Source-Learning/moodle-format_topicsactivitycards
 maintainers:
-- github: andrewhancox
+- github: Open-Source-Learning
 tier: 0
 status: active
 discovered: '2026-10-01'
 releases: []
 license: GPL-3.0
-summary: Extension of topics format to present activities as cards
+summary: A simple format to allow topics and activities to be displayed as cards.
