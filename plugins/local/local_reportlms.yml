@@ -1,5 +1,6 @@
 component: local_reportlms
 source: https://github.com/LdesignMedia/moodle-local_reportlms
+source-repo-id: 1452659436
 maintainers:
 - github: LdesignMedia
 security-contact: https://github.com/LdesignMedia/moodle-local_reportlms/security/advisories/new

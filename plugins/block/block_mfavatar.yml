@@ -1,5 +1,6 @@
 component: block_mfavatar
 source: https://github.com/LdesignMedia/moodle-block_mfavatar
+source-repo-id: 126401935
 maintainers:
 - github: LdesignMedia
 security-contact: https://github.com/LdesignMedia/moodle-block_mfavatar/security/advisories/new

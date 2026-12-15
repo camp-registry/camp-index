@@ -1,5 +1,6 @@
 component: availability_ipaddress
 source: https://github.com/LdesignMedia/moodle-availability_ipaddress
+source-repo-id: 186599424
 maintainers:
 - github: LdesignMedia
 security-contact: https://github.com/LdesignMedia/moodle-availability_ipaddress/security/advisories/new
