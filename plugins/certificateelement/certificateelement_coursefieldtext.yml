@@ -148,9 +148,27 @@ releases:
   listing-sha256: db4476f9c578e684f70686dd3e782fe36908ce34a10df6338967dcb9f377e0a4
   published: '2026-11-29T16:55:57Z'
   released: '2026-11-29T16:27:40Z'
+- version: 1.9.0
+  tag: v1.9.0
+  commit: f20874a889bd082db6364a33c039d21f1776bb93
+  moodle-version: 2026121500
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  dependencies:
+    tool_certificate: 2025031804
+    customfield_multiline: 2026102700
+  zip-sha256: 2e6fa2083af0e6ab96da5f3ba6308e7dbdbc11dd88fd4250d0bea79f615b16c0
+  listing-sha256: db4476f9c578e684f70686dd3e782fe36908ce34a10df6338967dcb9f377e0a4
+  published: '2026-12-15T13:34:26Z'
+  released: '2026-12-15T13:27:45Z'
 license: GPL-3.0
-summary: 'Certificate Multitool: paired course custom fields and certificate elements
-  for Moodle. GPL v3 or later.'
+summary: >-
+  Certificate Multitool: paired course custom fields and certificate elements
+  for Moodle. GPL v3 or later.
 dependencies:
   tool_certificate: 2025031804
   customfield_multiline: 2026102700
