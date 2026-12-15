@@ -37799,6 +37799,11 @@ repos:
     first-seen: '2026-08-03'
     last-checked: '2026-12-04'
     probed: '2026-12-06'
+  Open-Source-Learning/moodle-local_emaillog:
+    outcome: written
+    detail: listed as local_emaillog
+    first-seen: '2026-12-15'
+    last-checked: '2026-12-15'
   Open-Source-Learning/moodle-local_versioncontrol:
     outcome: written
     detail: listed as local_versioncontrol
