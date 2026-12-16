@@ -111,10 +111,24 @@ releases:
   listing-sha256: 05e108afe3cfb35977bf86e697a8e5c732ccf93279c5200ca833d7432ef769bf
   published: '2026-12-05T16:20:24Z'
   released: '2026-12-05T16:01:00Z'
+- version: 0.1.9
+  tag: v0.1.9
+  commit: d919958e9f1197c028a0bcac9e273ed12bcca439
+  moodle-version: 2026121600
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  dependencies:
+    mod_confsubmissions: any
+  zip-sha256: aa52e5595bccb8ae1f66547ac30d4f51356307b2ad830e53e5cfee7233dc3483
+  listing-sha256: 05e108afe3cfb35977bf86e697a8e5c732ccf93279c5200ca833d7432ef769bf
+  published: '2026-12-16T00:48:52Z'
+  released: '2026-12-15T23:35:44Z'
 license: GPL-3.0
-summary: Conference Program (the vetting plugin) — a Moodle activity that takes submissions
-  from modconfsubmissions through a reviewer workflow, then publishes the accepted
-  programme.
+summary: >-
+  Conference Program (the vetting plugin) — a Moodle activity that takes
+  submissions from modconfsubmissions through a reviewer workflow, then
+  publishes the accepted programme.
 security-contact: https://github.com/adamjenkins/moodle-mod_confprogram/security
 labels:
 - fully-free
