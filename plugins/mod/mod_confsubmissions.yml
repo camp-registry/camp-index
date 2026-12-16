@@ -106,6 +106,17 @@ releases:
   listing-sha256: a2402a8b26545b23d37d4f68370012fe9c29339e6d9dd20ed8630a619c3f0b7f
   published: '2026-12-05T16:21:14Z'
   released: '2026-12-05T15:55:33Z'
+- version: 0.1.10
+  tag: v0.1.10
+  commit: a2feb3b5fb292883b1769d350409c1467e67d879
+  moodle-version: 2026121600
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  zip-sha256: b7f2c375402ce089f72f7af0c5b5ccd5a643784298300996e2d7b5c555321e8a
+  listing-sha256: a2402a8b26545b23d37d4f68370012fe9c29339e6d9dd20ed8630a619c3f0b7f
+  published: '2026-12-16T00:48:52Z'
+  released: '2026-12-16T00:01:26Z'
 license: GPL-3.0
 summary: Conference Submissions — a Moodle activity for running a call for abstracts.
 security-contact: https://github.com/adamjenkins/moodle-mod_confsubmissions/security
