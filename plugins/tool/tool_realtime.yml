@@ -42,7 +42,6 @@ releases:
   published: '2026-12-11T11:19:04Z'
   released: '2026-12-11T11:06:36Z'
 license: GPL-3.0
-summary: >-
-  Add real-time server-to-browser communication to your plugins via WebSockets
-  or polling. Send notifications from PHP, receive events in JavaScript, no page
-  reloads needed.
+summary: Add real-time server-to-browser communication to your plugins via WebSockets
+  or polling. Send notifications from PHP, receive events in JavaScript, no page reloads
+  needed.
