@@ -25,4 +25,18 @@ releases:
   listing-sha256: d1443e1c2e16f6991e4e1ec636a0f375e1d21c4eebf960ba45d4600fe65da4a0
   published: '2026-12-12T19:18:34Z'
   released: '2026-12-11T11:54:19Z'
+- version: 4.5.1
+  tag: v4.5.1
+  commit: cf7feab3412dd0adb463d7c7f3e53818b8511518
+  moodle-version: 2026121600
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 6e12c1b55ba3b70961e23547262767464575a7135f2841baedcbf5aaddf6a374
+  listing-sha256: d1443e1c2e16f6991e4e1ec636a0f375e1d21c4eebf960ba45d4600fe65da4a0
+  published: '2026-12-16T09:50:38Z'
+  released: '2026-12-16T09:49:28Z'
 license: GPL-3.0
