@@ -1,8 +1,14 @@
 component: format_topicsactivitycards
 source: https://github.com/Open-Source-Learning/moodle-format_topicsactivitycards
+source-repo-id: 1271025484
+security-contact: https://github.com/Open-Source-Learning/camp-claim/security/advisories/new
 maintainers:
-- github: Open-Source-Learning
-tier: 0
+- github: andrewhancox
+  name: Andrew Hancox
+tier: 1
+labels:
+- commercial-support-available
+org-claim: open-source-learning
 status: active
 discovered: '2026-10-01'
 releases: []
