@@ -98,9 +98,24 @@ releases:
   listing-sha256: 55d9869165f29d44c265cf3eda850fd76dd2a5457e8b7bd88eaa53424adfa587
   published: '2026-12-05T16:20:29Z'
   released: '2026-12-05T16:03:48Z'
+- version: 0.2.0
+  tag: v0.2.0
+  commit: 890a37da25582d06f83fff1eb7b7ce7126be2318
+  moodle-version: 2026121600
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  dependencies:
+    mod_confprogram: any
+  zip-sha256: 3d1390006d9fe67a30b81be7b01653c8521d6acb6549d73df721055d2e2177ba
+  listing-sha256: 55d9869165f29d44c265cf3eda850fd76dd2a5457e8b7bd88eaa53424adfa587
+  published: '2026-12-16T00:48:38Z'
+  released: '2026-12-16T00:28:28Z'
 license: GPL-3.0
-summary: Conference Check-in — a Moodle activity for issuing and selling conference
-  tickets, printing QR-coded badges, recording attendance, and issuing certificates.
+summary: >-
+  Conference Check-in — a Moodle activity for issuing and selling conference
+  tickets, printing QR-coded badges, recording attendance, and issuing
+  certificates.
 security-contact: https://github.com/adamjenkins/moodle-mod_confcheckin/security
 labels:
 - fully-free
