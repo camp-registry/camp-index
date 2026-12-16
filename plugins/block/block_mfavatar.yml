@@ -4,11 +4,30 @@ source-repo-id: 126401935
 maintainers:
 - github: LdesignMedia
 security-contact: https://github.com/LdesignMedia/moodle-block_mfavatar/security/advisories/new
-tier: 1
+tier: 2
 labels:
 - fully-free
 status: active
 discovered: '2026-07-10'
-releases: []
+releases:
+- version: 5.2.1
+  tag: v5.2.1
+  commit: 42f7ee6bd9cbcd2bd273c20ec23ab569f8afa3fe
+  moodle-version: 2026121600
+  supported-moodle:
+  - '4.0'
+  - '4.1'
+  - '4.2'
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 22e234fcd26caf2df626ad4517b5cc44167c15b9550fff1d939a3783165f91af
+  listing-sha256: 1ded50d65c43b46aac93fced22fef5235e12dfc986f0e92e67c70cb1565aee67
+  published: '2026-12-16T09:12:51Z'
+  released: '2026-12-16T09:09:56Z'
 summary: Make a avatar with your webcam in Moodle
 license: GPL-3.0
