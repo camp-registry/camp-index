@@ -223,6 +223,19 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-11-06T12:11:48Z'
   released: '2026-11-06T11:50:00Z'
+- version: 1.2.5
+  tag: v1.2.5
+  commit: 43be08117ffceb130b42a2e67fb44f45324c9eef
+  moodle-version: 2026121601
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 7587ccb95108e1929f9d0ea229754c5f90cada5e626156485a7a6f78be781394
+  listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
+  published: '2026-12-16T13:22:18Z'
+  released: '2026-12-16T12:55:22Z'
 license: GPL-3.0
 summary: An exchange plugin to enable Open Educational Resource sharing
 security-contact: https://github.com/adamjenkins/moodle-local_oerexchange/security
