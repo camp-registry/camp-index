@@ -1,7 +1,7 @@
 component: block_lesson_essay_feedback
-source: https://github.com/rezeau/moodle-block_lesson_essay_feedback
+source: https://github.com/vrooyen/moodle-block_lesson_essay_feedback
 maintainers:
-- github: rezeau
+- github: vrooyen
 tier: 0
 status: active
 discovered: '2026-07-11'

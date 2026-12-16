@@ -14,5 +14,5 @@ releases: []
 license: GPL-3.0
 summary: Universal catalogue - PREVIEW
 dependencies:
-  tool_mulib: 2026112553
-  tool_mureport: 2026112653
+  tool_mulib: 2026121453
+  tool_mureport: 2026121453

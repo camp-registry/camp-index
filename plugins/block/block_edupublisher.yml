@@ -13,4 +13,4 @@ summary: This plugin allows to build an internal course database that is taggabl
 dependencies:
   block_enrolcode: 2026110100
   block_exacomp: 2020091000
-  local_table_sql: 2025110800
+  local_table_sql: 2026121400

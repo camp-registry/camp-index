@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Page tracker tracks page visits and provid smart monitoring and page backlinks
 dependencies:
-  format_page: 2019091601
+  format_page: 2026112700

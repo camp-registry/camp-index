@@ -129,3 +129,5 @@ releases:
   released: '2026-12-13T22:57:40Z'
 summary: MuTMS Log-in-as via Incognito window plugin for Moodle™ LMS
 license: GPL-3.0
+dependencies:
+  tool_mulib: 2026121453

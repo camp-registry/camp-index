@@ -1,5 +1,5 @@
 component: local_imprint
-source: https://github.com/abkoch/imprint
+source: https://github.com/abkoch/moodle-local_imprint
 maintainers:
 - github: abkoch
 tier: 0
