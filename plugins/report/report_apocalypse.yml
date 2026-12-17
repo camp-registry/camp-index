@@ -1,8 +1,15 @@
 component: report_apocalypse
 source: https://github.com/catalyst/moodle-report_apocalypse
+source-repo-id: 159117437
+security-contact: https://www.catalyst-au.net/security
 maintainers:
 - github: catalyst
-tier: 0
+  name: Catalyst IT
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: catalyst
 status: active
 discovered: '2026-07-11'
 releases: []

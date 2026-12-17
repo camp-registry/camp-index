@@ -1,8 +1,15 @@
 component: tool_question_reducer
 source: https://github.com/catalyst/moodle-tool_question_reducer
+source-repo-id: 153565146
+security-contact: https://www.catalyst-au.net/security
 maintainers:
 - github: catalyst
-tier: 0
+  name: Catalyst IT
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: catalyst
 status: active
 discovered: '2026-09-04'
 releases: []

@@ -1,8 +1,15 @@
 component: ltisource_params
 source: https://github.com/catalyst/moodle-ltisource_params
+source-repo-id: 902616030
+security-contact: https://www.catalyst-au.net/security
 maintainers:
 - github: catalyst
-tier: 0
+  name: Catalyst IT
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: catalyst
 status: active
 discovered: '2026-09-04'
 releases: []

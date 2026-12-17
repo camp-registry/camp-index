@@ -1,8 +1,15 @@
 component: gradepenalty_reattemptmaxscore
 source: https://github.com/catalyst/moodle-gradepenalty_reattemptmaxscore
+source-repo-id: 1089120926
+security-contact: https://www.catalyst-au.net/security
 maintainers:
 - github: catalyst
-tier: 0
+  name: Catalyst IT
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: catalyst
 status: active
 discovered: '2026-09-04'
 releases: []
