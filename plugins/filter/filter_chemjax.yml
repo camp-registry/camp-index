@@ -2,10 +2,13 @@ component: filter_chemjax
 source: https://github.com/adamjenkins/moodle-filter_chemjax
 maintainers:
 - github: adamjenkins
-tier: 0
+tier: 1
 status: active
 discovered: '2026-09-04'
 releases: []
 license: GPL-3.0
 summary: A Moodle 5.x text filter that renders chemistry notation using the \cjx{...}
   syntax via isolated MathJax 2.
+security-contact: https://github.com/adamjenkins/moodle-filter_chemjax/security
+labels:
+- fully-free
