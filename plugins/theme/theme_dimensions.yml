@@ -16,6 +16,6 @@ summary: Moodle theme (Boost Union child) focused on course discovery, course la
   pages and the user experience of the competency framework.
 dependencies:
   theme_boost_union: 2026100503
-  local_unlistedcourses: 2026100506
+  local_unlistedcourses: 2026100517
   local_dimensions: 2026100543
   block_dimensions: 2026100508

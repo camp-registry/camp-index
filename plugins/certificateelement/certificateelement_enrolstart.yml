@@ -15,4 +15,4 @@ license: GPL-3.0
 summary: 'Moodle certificate element (tool_certificate): prints the date the learner''s
   enrolment in the course started, whatever the enrolment method.'
 dependencies:
-  tool_certificate: 2026100601
+  tool_certificate: 2026121400

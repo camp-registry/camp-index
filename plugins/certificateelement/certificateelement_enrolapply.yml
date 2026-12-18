@@ -15,5 +15,5 @@ license: GPL-3.0
 summary: 'Moodle certificate element (tool_certificate): prints the learner''s answer
   to a question of their enrol_apply enrolment application.'
 dependencies:
-  tool_certificate: 2026100601
+  tool_certificate: 2026121400
   enrol_apply: 2026112109
