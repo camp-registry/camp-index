@@ -99,6 +99,28 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-12-15T08:09:03Z'
   released: '2026-12-15T08:03:55Z'
+- version: 1.13.1
+  tag: v1.13.1
+  commit: ab5ca4bc0406dca7fd98e9b1bb8afabeb51cf19c
+  moodle-version: 2026121801
+  supported-moodle:
+  - '3.9'
+  - '3.10'
+  - '3.11'
+  - '4.0'
+  - '4.1'
+  - '4.2'
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: a277598d216326f2f352689c2f8f21b598af9c50b1616557aaf4e91320d6c879
+  listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
+  published: '2026-12-18T13:41:07Z'
+  released: '2026-12-18T13:35:21Z'
 license: GPL-3.0
 summary: >-
   A Moodle local plugin that reports the site to GuardLMS for security
