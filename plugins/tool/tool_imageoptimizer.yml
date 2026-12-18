@@ -124,6 +124,19 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-17T10:46:37Z'
   released: '2026-12-17T10:32:11Z'
+- version: 1.8.0
+  tag: v1.8.0
+  commit: 66a9246ec5c3680cc63b434502aebc86441984f8
+  moodle-version: 2026121802
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: dcbec3455ca287732b7697dba3944f7421b35a97682beffb7c32a99d9efc231f
+  listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
+  published: '2026-12-18T13:10:47Z'
+  released: '2026-12-18T12:54:12Z'
 license: GPL-3.0
 summary: An admin tool plugin for Moodle that automatically resizes and recompresses
 security-contact: https://github.com/adamjenkins/moodle-tool_imageoptimizer/security
