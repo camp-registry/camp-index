@@ -2,7 +2,10 @@ component: repository_aiimage
 source: https://github.com/justinhunt/moodle-repository_aiimage
 maintainers:
 - github: justinhunt
-tier: 0
+tier: 1
+security-contact: https://github.com/justinhunt/moodle-repository_aiimage/security/advisories/new
+labels:
+- fully-free
 status: active
 discovered: '2026-07-11'
 releases: []
