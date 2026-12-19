@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Teachers upload or paste an article; AI drafts EFL questions from it; nothing
+  reaches the question bank until the teacher approves it. Targets Moodle 5.0 or later.

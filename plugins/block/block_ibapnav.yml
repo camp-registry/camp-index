@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Plugin de bloco para Moodle que adiciona uma navegação em formato de pílula
+  no final dos conteúdos do curso:'

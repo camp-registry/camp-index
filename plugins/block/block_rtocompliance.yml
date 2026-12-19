@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Dashboard block surfacing AVETMISS compliance status at a glance
 dependencies:
-  local_rtocompliance: 2026050500127
+  local_rtocompliance: 2026050500

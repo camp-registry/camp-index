@@ -1,7 +1,7 @@
 component: local_berufsbildung
-source: https://github.com/jsAce7/moodle-local_berufsbildung
+source: https://github.com/moodle-berufsbildung/moodle-local_berufsbildung
 maintainers:
-- github: jsAce7
+- github: moodle-berufsbildung
 tier: 0
 status: active
 discovered: '2026-11-03'

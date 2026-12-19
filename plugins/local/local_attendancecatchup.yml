@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   mod_attendance: 2026042103
+summary: A Moodle local plugin that changes a learner's Absent mark in the Attendance
+  activity to Caught up once they have completed the activities a teacher chose for
+  the session they missed.

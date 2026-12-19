@@ -9,3 +9,5 @@ releases: []
 license: GPL-3.0
 dependencies:
   report_evidencereporter: 2026121500
+summary: 'A small block for assessors: what''s waiting to be marked, with a button
+  to Evidence Reporter''s marking page. What it counts depends on where it sits:'

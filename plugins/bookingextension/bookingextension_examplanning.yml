@@ -11,3 +11,4 @@ dependencies:
   mod_booking: 2026112000
   local_wunderbyte_table: 2026112000
   local_entities: 2026120300
+summary: Subplugin of modbooking (bookingextensionexamplanning).

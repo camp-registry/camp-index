@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'A Moodle course format that turns a course into a calm, image-led learning
+  space. Learners, trainers and the AI companion FredKI talk with each other in the
+  course, in the tradition of constructivist learning: the course is a place for conversation,
+  not only a place for files and quizzes.'

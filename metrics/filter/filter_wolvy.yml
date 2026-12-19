@@ -3,4 +3,10 @@ stars: 0
 forks: 0
 open-issues: 0
 archived: false
-checked: '2026-12-04'
+latest-release:
+  tag: v1.2.0
+  date: '2026-11-28T15:31:47Z'
+latest-tag:
+  tag: v1.2.0
+  date: '2026-11-28T15:27:03Z'
+checked: '2026-12-19'

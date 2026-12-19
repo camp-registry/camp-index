@@ -1,5 +1,5 @@
 component: auth_captchala
-source: https://github.com/Captcha-La/captchala-moodle
+source: https://github.com/Captcha-La/moodle-auth_captchala
 maintainers:
 - github: Captcha-La
 tier: 0
@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Privacy-first CAPTCHA for Moodle 4.4 through 5.3. Adds a CaptchaLa challenge
+  to the login form, the self-registration form and the forgotten password form, with
+  server-side validation of every submission.

@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'A second factor for Moodle''s multi-factor authentication (toolmfa): each
+  sign-in is approved from a notice on the phone.'

@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   block_le_dashboard: 2026110500
+summary: 'A Dashboard block for education support (hub) staff: every assessment in
+  the modules they look after, grouped by whose turn it is (Ready to go, Chase, In
+  progress, Done), each tagged with why it is there.'

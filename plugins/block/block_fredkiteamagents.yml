@@ -10,3 +10,6 @@ license: GPL-3.0
 dependencies:
   block_fredkitheagent: 2026110300
   format_fredki: 2026111200
+summary: AI agents take part in a Moodle course like participants. Each agent has
+  its own Moodle account, is enrolled in the course with the role "AI agent" and knows
+  the content of its own knowledge folder in the course.

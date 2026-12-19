@@ -9,3 +9,7 @@ releases: []
 license: GPL-3.0
 dependencies:
   mod_customcert: 2026100500
+summary: A Custom certificate element that prints different text depending on the
+  learner who receives the certificate. One certificate design can say "With distinction",
+  "With merit" or "Successfully completed", print a programme name per department,
+  or show a line only to learners who completed the course.

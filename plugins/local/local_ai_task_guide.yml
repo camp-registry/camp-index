@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   local_ai_manager: any
+summary: Moodle-Zusatzplugin (Component localaitaskguide), das echte Moodle-Aktivitätsseiten
+  um einen aufgabenbezogenen Aufgabenbot ergänzt — auf Basis von localaimanager und
+  im visuellen Anschluss an blockaichat.

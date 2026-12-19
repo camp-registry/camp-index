@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   mod_qbank: any
+summary: Copy Question Bank adds a Copy Question Bank option to Moodle's interactive
+  course backup. It selects question bank activities owned by the course and groups
+  their native backup controls together so each bank can be reviewed separately.

@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Short description: A Reflective journal submission type for Moodle Assignments:
+  students write a series of reflective entries, their tutor comments on each one,
+  and the whole journal is marked once.'

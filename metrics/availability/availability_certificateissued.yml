@@ -3,4 +3,11 @@ stars: 0
 forks: 0
 open-issues: 0
 archived: false
-checked: '2026-12-04'
+latest-release:
+  tag: v1.7.0
+  date: '2026-11-29T16:47:02Z'
+latest-tag:
+  tag: v1.7.0
+  date: '2026-11-29T16:32:04Z'
+checked: '2026-12-19'
+ci: moodle-plugin-ci

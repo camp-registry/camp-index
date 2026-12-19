@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'WebLab turns an embedded exercise into a live web programming sandbox: HTML,
+  CSS and JavaScript files in a CodeMirror editor with tabs, a preview that updates
+  as you type (Auto-run) or on Run, a Desktop / Tablet / Mobile width switch, a Flexbox/Grid
+  layout inspector, a live accessibility checker (se'

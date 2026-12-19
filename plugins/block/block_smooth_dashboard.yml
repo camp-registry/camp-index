@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle Dashboard block that shows a student their day at a glance, across
+  all their courses, in a clean card layout that works on phones and in the Moodle
+  app.

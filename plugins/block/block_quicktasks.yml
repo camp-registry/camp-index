@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: QuickTasks is a student-centered personal productivity and self-regulated
+  learning block for Moodle. It provides learners with an autonomous space to organize
+  their study tasks through a lightweight Checklist on the Dashboard and an interactive
+  Kanban Board in full page.

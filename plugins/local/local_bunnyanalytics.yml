@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Tracks how students watch Bunny Stream videos embedded in Moodle courses
+  and shows it to lecturers.

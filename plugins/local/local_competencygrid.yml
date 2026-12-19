@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Create competency grids together in Moodle, share them and export them for
+  Exabis Competence Grids (blockexacomp) or Moodle competency frameworks. The plugin
+  replaces external editors such as Komet for creating grids.

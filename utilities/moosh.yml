@@ -15,7 +15,7 @@ install:
 license: GPL-3.0
 first-seen: '2026-08-12'
 metrics:
-  updated: '2026-12-16T15:57:12Z'
+  updated: '2026-12-19T08:06:05Z'
   stars: 265
   forks: 193
   open-issues: 38
@@ -26,4 +26,4 @@ metrics:
   latest-tag:
     tag: '1.27'
     date: '2025-02-08T17:04:04Z'
-  checked: '2026-12-18'
+  checked: '2026-12-19'

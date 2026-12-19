@@ -7,3 +7,4 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Generate Moodle quizzes from your course materials with an AI service.

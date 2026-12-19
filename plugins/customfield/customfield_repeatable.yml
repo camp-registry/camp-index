@@ -16,4 +16,4 @@ summary: 'Moodle custom field type: repeatable sets of columns (free text, dicti
   codes, patterns) for courses, cohorts, groups and other custom field areas, built
   on local_repeatable'
 dependencies:
-  local_repeatable: 2026042004
+  local_repeatable: 2026100500

@@ -1,5 +1,5 @@
 component: availability_proctor
-source: https://github.com/constructor-tech/alemira-proctor-moodle-plugin
+source: https://github.com/constructor-tech/moodle-availability_proctor
 maintainers:
 - github: constructor-tech
 tier: 0

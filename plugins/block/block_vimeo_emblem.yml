@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Awards a course badge after a learner watches a Vimeo video embedded in a
+  course block. The block counts unique seconds watched and issues the selected badge
+  when the configured percentage is reached.

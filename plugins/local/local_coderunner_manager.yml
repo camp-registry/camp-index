@@ -9,3 +9,5 @@ releases: []
 license: GPL-3.0
 summary: 'Prototype manager for the CodeRunner question type (CodeRunner 6): prototypes
   live outside the question bank, with versioning, inheritance and a per-course library.'
+dependencies:
+  qtype_coderunner: 2026120700

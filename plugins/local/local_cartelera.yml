@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Plugin local para Moodle que proporciona una página por curso (local/cartelera/index.php?id=IDCURSO)
+  donde los usuarios autorizados pueden consultar las tareas (modassign) visibles
+  para su perfil junto con su fecha de entrega, registrando además cada acceso ("pase")
+  en base de datos con marca tempor

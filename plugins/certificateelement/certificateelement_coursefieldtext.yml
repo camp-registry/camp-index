@@ -183,9 +183,8 @@ releases:
   published: '2026-12-18T03:57:06Z'
   released: '2026-12-18T03:52:04Z'
 license: GPL-3.0
-summary: >-
-  Certificate Multitool: paired course custom fields and certificate elements
-  for Moodle. GPL v3 or later.
+summary: 'Certificate Multitool: paired course custom fields and certificate elements
+  for Moodle. GPL v3 or later.'
 dependencies:
   tool_certificate: 2025031804
   customfield_multiline: 2026102700

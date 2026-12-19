@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle 5.3 filter plugin that injects extra content into existing activities
+  before they are displayed — without modifying the activities themselves.

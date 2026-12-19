@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   mod_attendance: 2026042103
+summary: Upload a Zoom meeting participant report (CSV) into an existing session of
+  the Attendance activity and mark the learners who were in the meeting, after one
+  review screen and one confirmation.

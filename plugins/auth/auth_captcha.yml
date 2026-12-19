@@ -1,5 +1,5 @@
 component: auth_captcha
-source: https://github.com/toroxx/moodle-auth-captcha
+source: https://github.com/toroxx/moodle-auth_captcha
 maintainers:
 - github: toroxx
 tier: 0

@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   block_exaport: 2026111202
+summary: Submission plugin for the Moodle assignment activity. Students hand in one
+  of their ePortfolio views ("Sammelmappen") from Exabis ePortfolio (blockexaport)
+  as their submission.

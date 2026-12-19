@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: This Moodle text filter automatically replaces PeerTube video links from
+  allowed instances with an embedded video player (iFrame). Links to all other hosts
+  remain unchanged plain links.

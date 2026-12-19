@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: This section is in English, for international administrators evaluating the
+  plugin. The rest of this README (starting at A11Y for Moodle - Plugin de Acessibilidade
+  para Moodle) is in Portuguese, the primary language of the development team and
+  of the institution this plugin was built for.

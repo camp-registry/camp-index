@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'A Moodle block plugin that brings the same idea as the Free AI and Agents
+  Obsidian app into the Moodle ecosystem: an AI chat that runs on a shared free token
+  pool, with no account, no signup and no API key needed to start, plus an optional
+  bring-your-own-key path.'

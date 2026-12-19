@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Show live, interactive Power BI reports inside any Moodle content: pages,
+  labels, books, course summaries, forum posts and anything else that uses the text
+  editor.'

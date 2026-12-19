@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: AI placement for the authoring tool modlearningunit (Lerneinheit) of Moodle
+  in Niedersachsen e. V.
