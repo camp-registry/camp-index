@@ -2,7 +2,12 @@ component: repository_cloudpoodll
 source: https://github.com/justinhunt/moodle-repository_cloudpoodll
 maintainers:
 - github: justinhunt
-tier: 0
+tier: 1
+security-contact: https://github.com/justinhunt/moodle-repository_cloudpoodll/security/advisories/new
+labels:
+- paid-service
+- external-account
+- commercial-support-available
 status: active
 discovered: '2026-07-11'
 releases: []
