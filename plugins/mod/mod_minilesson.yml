@@ -274,5 +274,21 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-12-04T08:15:23Z'
   released: '2026-12-04T08:12:06Z'
+- version: 1.1.66
+  tag: v1.1.66
+  commit: 85552f02de15b135a0f6930fae99efac72ec974a
+  moodle-version: 2026121901
+  supported-moodle:
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 63b3c6e710e8c6c87fffc42e330468ddd852f9909596cf121e092bd61ddc8c64
+  listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
+  published: '2026-12-20T04:10:55Z'
+  released: '2026-12-19T13:24:14Z'
 license: GPL-3.0
 summary: Poodll Mini Lesson
