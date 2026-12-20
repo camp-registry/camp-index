@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Shape the primary navigation and the user menu, and keep users on the pages
+  meant for them

@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle quiz access rule that requires a live RProctor AI proctoring session
+  before a student can start or continue a quiz.

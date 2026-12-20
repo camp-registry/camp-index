@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: TinyMCE editor plugin for inserting and editing interactive DBLab SQLite
   sandboxes in Moodle
 dependencies:
-  filter_dblab: 2026120201
+  filter_dblab: 2026121201

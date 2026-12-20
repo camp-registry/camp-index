@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle activity module that receives unit-test results submitted from a
+  student's IDE and displays them per assignment. Students see their own runs and
+  a pass rate; teachers see every student's runs and can drill into individual test
+  cases.

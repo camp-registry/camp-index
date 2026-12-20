@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Teachers (localteacher) adds a searchable directory of teaching staff to
+  Moodle. It uses existing Moodle accounts, course role assignments and profile information,
+  so there is no separate teacher database to maintain and no scheduled synchronisation
+  to configure.

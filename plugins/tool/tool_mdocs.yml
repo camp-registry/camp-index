@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle admin tool that turns the Markdown documentation shipped inside
+  your installed plugins into a browsable, in-Moodle Documentation Center — conceptually
+  like mkdocs, but rendered natively by Moodle with no separate build step.

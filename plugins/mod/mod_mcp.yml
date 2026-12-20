@@ -9,3 +9,7 @@ releases: []
 license: GPL-3.0
 dependencies:
   local_mcp: 2026112407
+summary: Interactive Experience (Experiência Interativa) is a Moodle activity for
+  creating pages, exercises and simulations with HTML, CSS and JavaScript, server-side
+  grading from self-contained JSON questions and ChatGPT/Claude authoring through
+  localmcp.

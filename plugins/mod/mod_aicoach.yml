@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: AI Coach est une activité d’évaluation formative développée par Christophe
+  Coussement (EDUNOVER). L’enseignant choisit les sources du cours et l’objectif à
+  travailler. Le coach conduit un dialogue socratique et donne à l’étudiant un bilan
+  de sa compréhension.

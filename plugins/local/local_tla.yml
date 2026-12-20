@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Read-only, course-scoped analytics for real Moodle courses. Version 0.2.0-rc1
+  adds a configuration-based assessment-design check and contextual interpretation
+  of high final grades. No demo data, grade simulation or generated task variants
+  are used by the plugin runtime.

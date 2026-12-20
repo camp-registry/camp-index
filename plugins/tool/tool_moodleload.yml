@@ -1,5 +1,5 @@
 component: tool_moodleload
-source: https://github.com/moogwai-dev/moodle-tool_moodleload
+source: https://github.com/moogwai-dev/moodle-tool_mooload
 maintainers:
 - github: moogwai-dev
 tier: 0

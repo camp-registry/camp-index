@@ -1,7 +1,7 @@
-updated: '2026-11-27T07:12:27Z'
+updated: '2026-12-16T23:09:24Z'
 stars: 22
 forks: 56
-open-issues: 24
+open-issues: 23
 archived: false
 latest-release:
   tag: v5.1.1
@@ -9,5 +9,5 @@ latest-release:
 latest-tag:
   tag: v5.2.0
   date: '2026-11-26T06:33:08Z'
-checked: '2026-12-05'
+checked: '2026-12-20'
 ci: moodle-plugin-ci

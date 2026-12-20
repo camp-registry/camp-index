@@ -8,4 +8,6 @@ discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
 dependencies:
-  filter_weblab: 2026120302
+  filter_weblab: 2026120710
+summary: preview (from filterweblab), with a console and a Desktop / Tablet / Mobile
+  width switch.

@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A modern Moodle local plugin designed to transform Moodle's default User
+  Tours into sleek, interactive, and fully customizable onboarding experiences.

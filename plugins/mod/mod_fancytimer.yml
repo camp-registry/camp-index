@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle activity for a classroom timer you project. The timer is a sequence
+  of segments, for example three speakers with two minutes each, and an optional rotation
+  break at the end ("Change groups!"). It can stop after one cycle or repeat.

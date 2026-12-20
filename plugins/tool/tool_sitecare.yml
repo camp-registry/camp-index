@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Moodle admin tool that gives teachers and administrators a dashboard to
+  take care of the platform: course storage, backups, archive and confirmation requests,
+  failing tasks, updates, users, other platforms, privacy and data flows, email volume.'

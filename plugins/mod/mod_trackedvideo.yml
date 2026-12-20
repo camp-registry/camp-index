@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle activity that shows an embedded video (the iframe from your video
+  provider) and records each learner's viewing. For YouTube and Vimeo videos it records
+  which parts of the video each learner plays; for other hosts, how long the activity
+  page is open.

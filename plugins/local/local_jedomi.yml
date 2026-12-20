@@ -9,3 +9,7 @@ releases: []
 license: GPL-3.0
 dependencies:
   aiprovider_datacurso: 2026111900
+summary: Jedomi AI Sidebar (localjedomi) adds an AI assistant to Moodle as a side
+  panel available on every page. Administrators, managers, teachers and students ask
+  questions in natural language and Jedomi answers with real data from the site, according
+  to the role and permissions of each user.

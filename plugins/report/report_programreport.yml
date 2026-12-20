@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: The Program Report plugin provides an executive, program-centric matrix view
+  of student performance across academic programs in Moodle.

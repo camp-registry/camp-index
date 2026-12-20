@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Connects a Moodle site to Swayam Plus, the Government of India course marketplace,
+  for course providers who deliver their Swayam Plus courses on their own Moodle LMS.

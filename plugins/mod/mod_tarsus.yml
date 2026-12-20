@@ -9,3 +9,5 @@ releases: []
 license: GPL-3.0
 dependencies:
   local_tarsus: 2026110601
+summary: It explains, practises and answers questions – only from the material of
+  the course.

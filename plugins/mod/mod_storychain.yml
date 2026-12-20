@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle activity for writing stories together, one sentence each, in the
+  style of the "exquisite corpse" game. Each writer sees only the sentence just before
+  theirs. When a story is finished, the teacher reveals it, usually on a projector,
+  and the class reads what it made together.

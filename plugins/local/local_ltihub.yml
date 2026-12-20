@@ -10,3 +10,6 @@ license: GPL-3.0
 dependencies:
   auth_lti: any
   enrol_lti: any
+summary: 'Build 2026113000 · Release 0.5.2 (Alpha) · Moodle 5.2 (Hub) · PHP 8.2–8.4
+  · MariaDB, MySQL, PostgreSQL Maintainer: Moodle in Niedersachsen e. V. · Lizenz:
+  GNU GPL v3 oder später'

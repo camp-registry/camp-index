@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: ExamGuardian is a free, open-source Moodle Quiz access rule plugin (Moodle
+  4.5 LTS – 5.3 LTS) that protects academic integrity transparently and respectfully
+  by automatically detecting potentially dishonest actions during an attempt — without
+  requiring students to install anything on their device.

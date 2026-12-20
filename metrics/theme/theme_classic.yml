@@ -3,4 +3,10 @@ stars: 3
 forks: 5
 open-issues: 5
 archived: false
-checked: '2026-12-04'
+latest-release:
+  tag: v1.4
+  date: '2019-02-25T10:02:22Z'
+latest-tag:
+  tag: v1.4
+  date: '2019-02-25T09:30:59Z'
+checked: '2026-12-20'

@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Give an enrolled user an extra role in a course until a set date and time
+  — e.g. a student acting as a non-editing teacher for a peer-marking week, or a staff
+  member covering a course while a trainer is on leave.

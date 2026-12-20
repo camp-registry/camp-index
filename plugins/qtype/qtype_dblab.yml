@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: Auto-graded SQLite database question type for Moodle with isolated server-side
   PHP verification
 dependencies:
-  filter_dblab: 2026120201
+  filter_dblab: 2026121201

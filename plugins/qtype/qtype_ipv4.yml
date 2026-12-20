@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Новый отдельный элемент курса находится в mod/practicum. Установка и использование:
+  mod/practicum/README.md. Он поддерживает тренировку и контрольную, блоки заданий
+  IPv4 и Linux с ручным вводом.'

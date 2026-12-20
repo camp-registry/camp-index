@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   filter_powerbi: 2026111104
+summary: 'Adds a Power BI report button to the Moodle text editor, so teachers and
+  course designers can place live, interactive Power BI reports in any content: pages,
+  labels, books, course summaries and more.'

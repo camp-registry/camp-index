@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'A fully standalone Moodle theme ($THEME->parents = [] - no dependency on
+  Boost or any other theme) with a custom landing page: hero banner, course grid and
+  footer. Styling is a hand-authored native SCSS design system that compiles to plain
+  CSS.'

@@ -10,3 +10,4 @@ license: GPL-3.0
 dependencies:
   local_nextpool: 2026111591
   local_eledia_lrs: 2026112901
+summary: 'Teil der Nextpool-Suite; Repository-Überblick und Entwicklung: localnextpool.'

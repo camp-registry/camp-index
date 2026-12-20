@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle activity that takes a cmi5 package (zip) from any authoring tool,
+  launches the course for the learner, stores what the course reports in a learning
+  record store (LRS) built into Moodle (no external LRS needed) and shows reports
+  to the teacher.

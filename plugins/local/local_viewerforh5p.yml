@@ -1,5 +1,5 @@
 component: local_viewerforh5p
-source: https://github.com/pfkellogg/moodle-viewer-for-h5p
+source: https://github.com/pfkellogg/moodle-local_viewerforh5p
 maintainers:
 - github: pfkellogg
 tier: 0

@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: FredKI<sup>®</sup> Sync Directory is a Moodle activity that turns a course
+  folder into the live source of a FredKI<sup>®</sup> knowledge base.

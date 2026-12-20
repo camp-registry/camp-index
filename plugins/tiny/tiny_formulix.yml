@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'TinyMCE plugin that adds math formulas, long-hand arithmetic (long division,
+  multiplication with carries, subtraction with borrowing), function graphs and chemistry
+  to Moodle. Built for teachers, schools and educational publishers. Website: https://for-muli-x.com'

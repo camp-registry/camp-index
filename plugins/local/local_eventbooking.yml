@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: תוסף Moodle מקומי (localeventbooking) לניהול אירועים ומפגשים. מנהל המערכת
+  יוצר אירוע עם מועדים, מקומות ומגבלת משתתפים, והמשתמשים נרשמים מתוך חשבון Moodle
+  שלהם.

@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Kanban board activity for Moodle 5.1 to 5.3. Tasks are cards in columns;
+  participants move them with mouse, finger, pen or keyboard. Built by Moodle in Niedersachsen
+  e. V. for schools, and designed to work both inside a course and embedded in other
+  Moodle sites via LTI 1.3.

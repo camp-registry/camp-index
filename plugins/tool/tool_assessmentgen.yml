@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Admin tool for Moodle 4.5 and 5.3 that fills courses with assessment activity
+  for testing dashboards. It adds random assignments, quizzes and peer assessments
+  to courses matched by name, submits on behalf of some students, and marks some of
+  the work as the courses' own teachers.

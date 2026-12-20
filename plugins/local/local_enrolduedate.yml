@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle local plugin that calculates personalised per-student activity dates
+  (open/available, due/close/deadline, and cut-off dates) relative to each student's
+  course enrolment or prerequisite activity progress, rather than fixed course-wide
+  dates.

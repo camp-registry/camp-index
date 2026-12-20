@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: QuickCards is a spaced repetition flashcard plugin for Moodle 4.x and 5.x.
+  It enables learners to create, study, and master key concepts using the SuperMemo
+  SM-2 algorithm directly within Moodle.

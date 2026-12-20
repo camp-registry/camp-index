@@ -9,3 +9,5 @@ releases: []
 license: GPL-3.0
 dependencies:
   theme_boost: any
+summary: Hagroz is a clean, accessible theme for Moodle 5.x, built as a child of Boost
+  by Boson Tech S.A. (Costa Rica).

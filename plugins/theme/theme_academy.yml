@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   theme_boost: 2024100700
+summary: Child theme του Boost (Moodle 4.5) για εκπαιδευτικές πλατφόρμες εθνικών και
+  ευρωπαϊκών έργων. Κάθε έργο ρυθμίζεται από τη Διαχείριση ιστοτόπου → Εμφάνιση →
+  Θέματα → Academy.

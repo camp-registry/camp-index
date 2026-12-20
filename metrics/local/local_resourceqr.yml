@@ -1,6 +1,12 @@
-updated: '2026-11-24T22:44:39Z'
+updated: '2026-12-20T05:12:22Z'
 stars: 1
 forks: 0
-open-issues: 0
+open-issues: 1
 archived: false
-checked: '2026-12-04'
+latest-release:
+  tag: v0.2.4
+  date: '2026-11-24T22:44:39Z'
+latest-tag:
+  tag: v0.2.4
+  date: '2026-11-24T22:37:32Z'
+checked: '2026-12-20'

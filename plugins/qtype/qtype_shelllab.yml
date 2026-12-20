@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: 'ShellLab for Moodle: question type graded from the final state of a Linux
   and Git terminal'
 dependencies:
-  filter_shelllab: 2026120302
+  filter_shelllab: 2026120703

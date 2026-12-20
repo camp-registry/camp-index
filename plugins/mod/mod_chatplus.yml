@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Chat+ is a Moodle activity for live conversations, tutoring hours and group
+  discussions. It combines a responsive chat room with message replies, emojis, optional
+  sound, a collapsible participant panel and searchable history.

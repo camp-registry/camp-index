@@ -10,3 +10,5 @@ license: GPL-3.0
 dependencies:
   theme_boost: 2024100700
   tool_customlang: any
+summary: A modern, clean and accessible theme for Moodle 4.5 LTS to 5.3, ready for
+  Moodle 6.0 (tested every week on its development version), and IOMAD 4.5 to 5.2.

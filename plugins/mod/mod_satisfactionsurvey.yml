@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Na pergunta «Docente da disciplina», um estudante sem grupo vê os docentes
+  sem grupo inscritos e elegíveis na própria disciplina. Se a disciplina não utiliza
+  grupos, ficam disponíveis todos os seus docentes elegíveis. Um só docente é identificado
+  automaticamente; com vários, o estudante escolhe.

@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: 'ShellLab for Moodle: TinyMCE button that inserts Linux and Git terminal
   exercises'
 dependencies:
-  filter_shelllab: 2026120302
+  filter_shelllab: 2026120702

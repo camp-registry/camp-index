@@ -9,3 +9,5 @@ releases: []
 license: GPL-3.0
 dependencies:
   tool_uploaduser: 2024100700
+summary: Imports user CSV files that another system (or a person) drops into the Moodle
+  data directory, using Moodle's own Site administration > Users > Upload users engine.

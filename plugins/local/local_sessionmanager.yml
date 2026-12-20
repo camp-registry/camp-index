@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: localsessionmanager 0.7.3-alpha для испытаний на копии Moodle. Целевые версии
+  Moodle 5.0, 5.1 и 5.2. Интерфейс на русском и английском языках.

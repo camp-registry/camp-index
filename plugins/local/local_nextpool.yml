@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   tool_usertours: any
+summary: 'Katalog für Microlearning-Inhalte in Moodle: Einträge mit Metadaten, Lizenz
+  und Versionen pflegen, in Kurse platzieren und neue Versionen nach einer Update-Regel
+  (automatisch, mit Hinweis, fest) übernehmen.'

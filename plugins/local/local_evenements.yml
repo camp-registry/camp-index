@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Moodle local plugin to run events — open days, graduation ceremonies, career
+  fairs — from online booking to the check-in at the door. Visitors book without a
+  Moodle account and receive named tickets with a QR code by e-mail.

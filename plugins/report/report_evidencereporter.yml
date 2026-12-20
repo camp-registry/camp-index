@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Report Builder data source that lists every piece of competency evidence
+  in Moodle, one row per item, with the learner, competency, course, activity, a link
+  to the evidence, the rating, the assessor, the date and the gradebook feedback.

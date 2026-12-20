@@ -9,3 +9,7 @@ releases: []
 license: GPL-3.0
 dependencies:
   theme_boost: 2025092600
+summary: 'A Boost child theme that applies the Promet Source brand to Moodle: colors,
+  typography and logo, an accessible navigation bar, a course-focused login page and
+  a course landing page style. It changes presentation only. It does not contain courses,
+  users or settings; those live in the Moodle database.'

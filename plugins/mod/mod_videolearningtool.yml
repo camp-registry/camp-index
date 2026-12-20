@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Current release documented by this tree: 1.0.2. Moodle version: 2026121101.
+  Supported target branches: Moodle 5.0–5.3, verified through one shared CI matrix.'

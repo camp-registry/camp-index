@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Voice and keyboard assistance throughout Moodle, with one installable activity
+  plugin.

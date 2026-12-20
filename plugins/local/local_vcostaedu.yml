@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'This local plugin connects Moodle to VCOSTAEDU, a free and open source academic
+  platform that works alongside Moodle. It does two things:'

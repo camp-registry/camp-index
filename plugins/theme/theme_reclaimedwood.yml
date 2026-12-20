@@ -9,3 +9,7 @@ releases: []
 license: GPL-3.0
 dependencies:
   theme_boost: 2026100500
+summary: 'A Boost child theme for Moodle 5.3 that brings back the campy plywood look
+  of the Moodle 1.9 Wood theme: a wood-grain page, panelled blocks, a plank navbar
+  and page header, carved-look headings and the old sliding-door tabs, reusing the
+  original 1.9 images.'

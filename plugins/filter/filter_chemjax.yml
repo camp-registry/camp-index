@@ -20,8 +20,7 @@ releases:
   published: '2026-12-18T14:20:39Z'
   released: '2026-12-18T14:16:03Z'
 license: GPL-3.0
-summary: >-
-  A Moodle 5.x text filter that renders chemistry notation using the \cjx{...}
+summary: A Moodle 5.x text filter that renders chemistry notation using the \cjx{...}
   syntax via isolated MathJax 2.
 security-contact: https://github.com/adamjenkins/moodle-filter_chemjax/security
 labels:

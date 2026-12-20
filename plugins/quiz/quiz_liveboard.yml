@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: A Kahoot-style live scoreboard for Moodle quizzes, as a quiz report subplugin.
+  While students take a quiz, the teacher opens

@@ -9,3 +9,7 @@ releases: []
 license: GPL-3.0
 dependencies:
   mod_spatialforum: 2026111600
+summary: Spatial forum Pro adds participation analytics, a cross-forum moderation
+  overview, and a scheduled weekly summary to the existing Spatial forum activity.
+  It depends on modspatialforum build 2026111600 or newer. Installing or removing
+  Pro does not migrate or alter forum content.

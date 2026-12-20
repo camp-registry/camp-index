@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'localpersonalgoals gives each learner a private space to define study goals
+  and follow their own progress. The plugin is built around self-regulation: progress
+  is always compared with the learner''s own target, never with other learners.'

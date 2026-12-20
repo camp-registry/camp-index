@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Lets people react to individual forum posts with a small, fixed set of emoji
+  — a lightweight alternative to replying.

@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Hence is the trust layer for human capability. This local plugin reads the
+  facts Moodle already holds — submissions, grades, completions, and finished quizzes
+  — and sends new facts to Hence.

@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Moodle-Plugin, das Benutzer anhand ihrer E-Mail-Domain automatisch globalen
+  Gruppen (Cohorts) zuordnet und optional alle anderen Konten sperrt und per E-Mail
+  benachrichtigt.

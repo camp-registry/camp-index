@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Moodle local plugin: web service functions for course and content management
+  (sections, activities, quizzes and questions, course backup/restore), for use by
+  an MCP server. Fills the gap in core web services, which cannot create or edit activities.'

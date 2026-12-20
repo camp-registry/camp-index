@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Moodle-activiteit die audio uit een map in Nextcloud afspeelt als oefenreeks
+  voor het muzieklab. De bestanden blijven in Nextcloud; Moodle bewaart alleen verwijzingen
+  en geeft de audio door.

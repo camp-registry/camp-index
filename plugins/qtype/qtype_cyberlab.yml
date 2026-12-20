@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: 'CyberLab for Moodle: security quiz questions graded on the server (question
   type)'
 dependencies:
-  filter_cyberlab: 2026120303
+  filter_cyberlab: 2026120600

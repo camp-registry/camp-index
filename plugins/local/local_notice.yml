@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Plugin local para Moodle que permite aos administradores publicar notícias
+  em popup exibidas aos usuários logo após o login. Cada notícia é montada num editor
+  completo (texto, imagens, vídeos, links, arquivos) e, quando o usuário a fecha,
+  ela não aparece mais para ele.

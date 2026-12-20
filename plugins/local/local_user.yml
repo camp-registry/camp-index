@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Plugin local de Moodle (Roles WS Plugin (SIU)) desarrollado originalmente
+  para la integración entre SIU-Guaraní y Moodle.

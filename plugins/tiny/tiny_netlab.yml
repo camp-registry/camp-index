@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: TinyMCE visual network topology builder for NetLab in Moodle
 dependencies:
-  filter_netlab: 2026120207
+  filter_netlab: 2026120502

@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   local_video_bridge: 2026102600
+summary: This is the videoprogresssourcekinescope subplugin for localvideobridge,
+  based on the URL recognition approach of yasha4u/moodle-mediakinescope and extended
+  with the official Kinescope IFrame Player API.

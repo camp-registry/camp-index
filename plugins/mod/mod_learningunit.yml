@@ -7,3 +7,7 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Activity module of Moodle in Niedersachsen e. V.: self-contained learning
+  units made of pages and blocks. Teachers build units by hand; optional AI assistance
+  runs through the Moodle AI subsystem (companion plugin aiplacementaiauthoring).
+  The unit works completely without AI.'

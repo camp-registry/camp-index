@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   local_video_bridge: 2026100618
+summary: Video Tracker Ultimate is the evidence-oriented activity in the Video Tracker
+  family. It combines detailed playback analytics from localvideobridge with configurable,
+  deterministic rules and an explainable Engagement Score.

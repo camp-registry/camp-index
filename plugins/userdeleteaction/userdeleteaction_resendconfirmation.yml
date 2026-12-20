@@ -9,3 +9,5 @@ releases: []
 license: GPL-3.0
 dependencies:
   tool_userautodelete: 2026072600
+summary: Action subplugin for tooluserautodelete that resends Moodle's standard account
+  confirmation email to unconfirmed users created through email-based self-registration.

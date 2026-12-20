@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Registration, invoices and certificates of attendance for events, in one
+  plugin. Each event is a Moodle course. Participants register on a central overview
+  page, are enrolled in the course and added to a participant group.

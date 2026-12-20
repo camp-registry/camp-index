@@ -8,4 +8,7 @@ discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
 dependencies:
-  mod_videocheckpoint: 2026102400
+  mod_videocheckpoint: 2026121600
+summary: Video Checkpoint Pro enables teachers to create true/false and multiple-correct
+  checkpoints. Existing checkpoints remain playable after expiry. Video Checkpoint
+  Pro adds instructor reports to the Video Checkpoint activity for Moodle.

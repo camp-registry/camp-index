@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: Plugin local pour Moodle 5.3. Il lève la limite de 100 caractères qui s'applique
+  au nom court des compétences, des référentiels de compétences et des objectifs.

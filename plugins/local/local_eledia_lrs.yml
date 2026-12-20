@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Learning Record Store für Moodle: xAPI-Endpoint, Statement-Speicher, Aggregate,
+  Übersetzung von Moodle-Ereignissen und Startzugänge für den Nextpool-Player. Moodle
+  bleibt System of Record.'

@@ -7,3 +7,5 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: 'Local plugin for Moodle 4.5+ that stores heuristic course quality snapshots
+  based on:'

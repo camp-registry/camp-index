@@ -7,3 +7,6 @@ status: active
 discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
+summary: WatchComplete is a Moodle activity that embeds a YouTube, Vimeo or uploaded/linked
+  MP4 video, tracks the unique content each student has watched, and marks the activity
+  complete when the teacher's threshold is met.

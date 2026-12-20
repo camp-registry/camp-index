@@ -8,4 +8,7 @@ discovered: '2026-12-04'
 releases: []
 license: GPL-3.0
 dependencies:
-  filter_weblab: 2026120301
+  filter_weblab: 2026120706
+summary: A TinyMCE button that inserts a WebLab exercise (HTML, CSS and JavaScript
+  with a live preview) into any Moodle text. The exercise is shown by the WebLab filter
+  (filterweblab), which this plugin requires.

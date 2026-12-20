@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: Auto-graded interactive computer networking quiz question type for Moodle
   (NetLab)
 dependencies:
-  filter_netlab: 2026120207
+  filter_netlab: 2026121314

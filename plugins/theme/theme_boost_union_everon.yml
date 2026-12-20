@@ -9,3 +9,4 @@ releases: []
 license: GPL-3.0
 dependencies:
   theme_boost_union: 2026100501
+summary: Everon is a Boost Union child theme for Everon Learning Solutions.

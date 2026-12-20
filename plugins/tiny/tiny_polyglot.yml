@@ -9,3 +9,6 @@ releases: []
 license: GPL-3.0
 dependencies:
   aiplacement_editor: 2024100700
+summary: Polyglot adds a Translate with AI button to the TinyMCE editor. One click
+  translates your content into several languages at once and writes it as multi-language
+  content, so every learner sees the text in their own language.
