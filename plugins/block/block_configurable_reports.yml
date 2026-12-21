@@ -1,10 +1,10 @@
 component: block_configurable_reports
-source: https://github.com/jleyva/moodle-block_configurablereports
+source: https://github.com/jleyva/moodle-block_configurable_reports
 source-repo-id: 2558927
 maintainers:
 - github: jleyva
 tier: 1
-security-contact: https://github.com/jleyva/moodle-block_configurablereports/issues/new
+security-contact: https://github.com/jleyva/moodle-block_configurable_reports/issues/new
 status: active
 discovered: '2026-07-11'
 releases: []
