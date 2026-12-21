@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Moodle question type to promote and assess spoken communicative competence.
 dependencies:
-  tool_aibridge: 2026111410
+  tool_aibridge: 2026121700

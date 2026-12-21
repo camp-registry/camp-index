@@ -7,3 +7,5 @@ status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
+summary: A pure PHP antivirus plugin for Moodle. It needs no external scanner daemon
+  and no exec(), so it works on shared hosting and Windows servers.

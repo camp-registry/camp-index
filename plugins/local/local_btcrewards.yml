@@ -1,7 +1,7 @@
 component: local_btcrewards
-source: https://github.com/LibreriadeSatoshi/moodle-btcrewards
+source: https://github.com/ismos-xyz/moodle-btcrewards
 maintainers:
-- github: LibreriadeSatoshi
+- github: ismos-xyz
 tier: 0
 status: active
 discovered: '2026-09-04'
