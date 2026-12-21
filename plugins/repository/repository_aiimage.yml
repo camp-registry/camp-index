@@ -1,5 +1,6 @@
 component: repository_aiimage
 source: https://github.com/justinhunt/moodle-repository_aiimage
+source-repo-id: 1101941073
 maintainers:
 - github: justinhunt
 tier: 1

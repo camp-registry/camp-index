@@ -1,5 +1,6 @@
 component: tiny_chemjax
 source: https://github.com/adamjenkins/moodle-tiny_chemjax
+source-repo-id: 1302410097
 maintainers:
 - github: adamjenkins
 tier: 2
@@ -24,9 +25,8 @@ releases:
 license: GPL-3.0
 dependencies:
   filter_chemjax: 2026071600
-summary: >-
-  A TinyMCE editor plugin for Moodle that provides a dialog for inserting
-  ChemJax chemistry notation with live preview support.
+summary: A TinyMCE editor plugin for Moodle that provides a dialog for inserting ChemJax
+  chemistry notation with live preview support.
 security-contact: https://github.com/adamjenkins/moodle-tiny_chemjax/security
 labels:
 - fully-free

@@ -1,5 +1,6 @@
 component: filter_chemjax
 source: https://github.com/adamjenkins/moodle-filter_chemjax
+source-repo-id: 1302409819
 maintainers:
 - github: adamjenkins
 tier: 2
