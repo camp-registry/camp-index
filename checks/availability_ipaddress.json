@@ -1,0 +1,1 @@
+{"checked": "2026-12-21", "checker": 6, "component": "availability_ipaddress", "versions": {"5.3.3": {"commit": "71adac85aab3c4e2e7610f10fddaca3e136f9129", "errors": 0, "facets": {"amd": 4, "code": 6}, "files": 0, "phplint": true, "rules": {}, "tag": "5.3.3", "warnings": 0}}}
