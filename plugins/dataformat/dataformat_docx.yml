@@ -1,8 +1,15 @@
 component: dataformat_docx
 source: https://github.com/devlms/moodle-dataformat_docx
+source-repo-id: 1472014448
+security-contact: https://github.com/devlms/camp-claim/security/advisories/new
 maintainers:
 - github: devlms
-tier: 0
+  name: DevLMS
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: devlms
 status: active
 discovered: '2026-12-04'
 releases: []
