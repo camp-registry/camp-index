@@ -1,5 +1,6 @@
 component: tool_moodiymobile
 source: https://github.com/moodiycloud/moodle-tool_moodiymobile
+source-repo-id: 1216760628
 security-contact: https://github.com/moodiycloud/moodle-tool_moodiymobile/security/advisories/new
 maintainers:
 - github: moodiycloud
