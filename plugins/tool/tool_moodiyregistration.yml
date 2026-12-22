@@ -1,8 +1,12 @@
 component: tool_moodiyregistration
 source: https://github.com/moodiycloud/moodle-tool_moodiyregistration
+security-contact: https://github.com/moodiycloud/moodle-tool_moodiyregistration/security/advisories/new
 maintainers:
 - github: moodiycloud
-tier: 0
+tier: 1
+labels:
+- external-account
+- paid-service
 status: active
 discovered: '2026-07-11'
 releases: []
