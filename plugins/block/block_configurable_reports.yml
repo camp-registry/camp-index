@@ -3,13 +3,24 @@ source: https://github.com/jleyva/moodle-block_configurable_reports
 source-repo-id: 2558927
 maintainers:
 - github: jleyva
-tier: 1
+tier: 2
 security-contact: https://github.com/jleyva/moodle-block_configurable_reports/issues/new
 status: active
 discovered: '2026-07-11'
-releases: []
+releases:
+- version: 5.3.4
+  tag: 5.3.4
+  commit: 460565525126d625f44febc5c94fc5d06ee30beb
+  moodle-version: 2027050406
+  supported-moodle:
+  - '4.0'
+  zip-sha256: 41b1c04cabba302f4f04c2078667d8e967f32f29ebaab31319a024b553f2bcc3
+  listing-sha256: 9446f17f0e64e0914bd59ce9bff3597ff9c74e166f8951db836c72440743d55d
+  published: '2026-12-22T07:29:38Z'
+  released: '2026-12-21T15:52:56Z'
 license: GPL-3.0
-summary: This block is a Moodle custom reports builder. You can create custom reports
+summary: >-
+  This block is a Moodle custom reports builder. You can create custom reports
   without SQL knowledge. It's a tool suitable for admins or teachers.
 labels:
 - fully-free
