@@ -140,8 +140,25 @@ releases:
   listing-sha256: ac0a5e1b217abbb224aa2f8405b34e992313d1282f24447d9bec6fc98712c7aa
   published: '2026-12-18T03:57:21Z'
   released: '2026-12-18T03:52:41Z'
+- version: 1.8.0
+  tag: v1.8.0
+  commit: 522cf4ca9834b5f419a735c61648e714e4714b8c
+  moodle-version: 2026122203
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  dependencies:
+    tool_certificate: 2025031804
+  zip-sha256: 72e5c0f32a7987c12ee1c5f6b3b0b80362ff12ad068608a9b57db47cfc605627
+  listing-sha256: ac0a5e1b217abbb224aa2f8405b34e992313d1282f24447d9bec6fc98712c7aa
+  published: '2026-12-22T14:35:46Z'
+  released: '2026-12-22T14:34:12Z'
 license: GPL-3.0
-summary: 'Moodle certificate element: per-course images from text areas or image custom
-  fields. GPL v3+, beta for Moodle 4.5–5.3.'
+summary: >-
+  Moodle certificate element: per-course images from text areas or image custom
+  fields. GPL v3+, beta for Moodle 4.5–5.3.
 dependencies:
   tool_certificate: 2025031804
