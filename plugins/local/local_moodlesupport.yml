@@ -1,5 +1,5 @@
 component: local_moodlesupport
-source: https://github.com/lmshostingservices/moodle-local_moodlesupport
+source: https://github.com/lmshostingservices/moodle-local_lmslabshelp
 maintainers:
 - github: lmshostingservices
 tier: 0

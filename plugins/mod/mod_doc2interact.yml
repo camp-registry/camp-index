@@ -1,5 +1,5 @@
 component: mod_doc2interact
-source: https://github.com/chirrus/moodle-doc2interact
+source: https://github.com/chirrus/moodle-mod_doc2interact
 maintainers:
 - github: chirrus
 tier: 0

@@ -1,7 +1,7 @@
 component: mod_policyuploader
-source: https://github.com/MichaelPezzetti/moodle-policyuploader
+source: https://github.com/SensCy/moodle-policyuploader
 maintainers:
-- github: MichaelPezzetti
+- github: SensCy
 tier: 0
 status: active
 discovered: '2026-09-04'
