@@ -1,0 +1,30 @@
+id: CAMP-2026-0012
+component: block_search_course_category
+title: Unauthenticated SQL injection, no fixed version, uninstall
+severity: critical
+affected-versions: <=3.7
+revoke: false
+published: '2026-12-22T15:38:08Z'
+timeline:
+  reported: '2026-05-02'
+  disclosed: '2026-05-02'
+description: >
+  All versions up to and including 3.7 (2021062300), the latest, contain
+  an SQL injection in blocks/search_course_category/view.php. The page
+  does not call require_login(), and the search parameter is
+  concatenated into SQL in lib.php without placeholders or escaping. Any
+  visitor, without an account or a session key, can read the whole
+  Moodle database with a single GET request, including password hashes
+  and web service tokens. The forcelogin setting does not prevent this.
+  The issue was reported publicly upstream on 2026-05-02 with a proof of
+  concept and has had no response; the last commit is from 2021-06-23.
+  The plugin is also distributed through the Moodle plugins directory,
+  and this applies to copies installed from there. There is no fixed
+  version. Administrators should uninstall the plugin,
+  or at least block access to /blocks/search_course_category/view.php
+  at the web server, and check access logs for requests to that path.
+  CAMP has published no releases of this plugin, so there is nothing to
+  withdraw from CAMP installation channels.
+credits: TheVellichor (original report), MDLShield (confirmation), Alexander Bias (escalation)
+references:
+- https://github.com/eLearnTK/moodle-block_search_course_category/issues/6
