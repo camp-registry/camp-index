@@ -1,0 +1,10 @@
+component: fileconverter_gotenbergpdf
+source: https://github.com/devlms/moodle-fileconverter_gotenbergpdf
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-22'
+releases: []
+license: GPL-3.0
+summary: Moodle document converter using Gotenberg (self-hosted, Docker)

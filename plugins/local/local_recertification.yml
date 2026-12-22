@@ -1,0 +1,11 @@
+component: local_recertification
+source: https://github.com/devlms/moodle-local_recertification
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-22'
+releases: []
+license: GPL-3.0
+summary: 'Make Moodle course completions expire: reminders, then archive and reset
+  so learners recertify. For annual compliance training.'

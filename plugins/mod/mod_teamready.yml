@@ -1,0 +1,11 @@
+component: mod_teamready
+source: https://github.com/devlms/moodle-mod_teamready
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-22'
+releases: []
+license: GPL-3.0
+summary: 'Team-based learning readiness test for Moodle: individual test, live team
+  scratch card, appeals, two grades'

@@ -87451,6 +87451,11 @@ repos:
     detail: listed as assignsubmission_link
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-auth_passkeys:
+    outcome: written
+    detail: listed as auth_passkeys
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-availability_drip:
     outcome: written
     detail: listed as availability_drip
@@ -87466,11 +87471,21 @@ repos:
     detail: listed as booktool_markdown
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-cachestore_memcachedshared:
+    outcome: written
+    detail: listed as cachestore_memcachedshared
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-calendartype_ethiopian:
     outcome: written
     detail: listed as calendartype_ethiopian
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-communication_mattermost:
+    outcome: written
+    detail: listed as communication_mattermost
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-customfield_url:
     outcome: written
     detail: listed as customfield_url
@@ -87504,6 +87519,11 @@ repos:
     last-checked: '2026-12-04'
     component: fileconverter_gotenberg
     probed: '2026-12-08'
+  devlms/moodle-fileconverter_gotenbergpdf:
+    outcome: written
+    detail: listed as fileconverter_gotenbergpdf
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-filter_localtime:
     outcome: written
     detail: listed as filter_localtime
@@ -87554,6 +87574,11 @@ repos:
     detail: listed as local_integritycase
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-local_recertification:
+    outcome: written
+    detail: listed as local_recertification
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-local_recertify:
     outcome: name-collision
     detail: independent repository declaring local_recertify, held by https://github.com/vds-gmbh/moodle-local_recertify;
@@ -87562,6 +87587,11 @@ repos:
     last-checked: '2026-12-04'
     component: local_recertify
     probed: '2026-12-08'
+  devlms/moodle-local_signedtranscript:
+    outcome: written
+    detail: listed as local_signedtranscript
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-local_transcript:
     outcome: name-collision
     detail: independent repository declaring local_transcript, held by https://github.com/RogueAgent991/moodle-local_transcript;
@@ -87595,11 +87625,26 @@ repos:
     detail: listed as message_webpush
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-mod_teamready:
+    outcome: written
+    detail: listed as mod_teamready
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-paygw_chargily:
     outcome: written
     detail: listed as paygw_chargily
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-paygw_moyasar:
+    outcome: written
+    detail: listed as paygw_moyasar
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
+  devlms/moodle-paygw_mpago:
+    outcome: written
+    detail: listed as paygw_mpago
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-paygw_payhub:
     outcome: written
     detail: listed as paygw_payhub
@@ -87620,6 +87665,11 @@ repos:
     detail: listed as paygw_whop
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-profilefield_intlphone:
+    outcome: written
+    detail: listed as profilefield_intlphone
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-profilefield_phone:
     outcome: name-collision
     detail: independent repository declaring profilefield_phone, held by https://github.com/fmido88/moodle-profilefield_phone;
@@ -87638,6 +87688,11 @@ repos:
     detail: listed as qformat_spreadsheet
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-quiz_questiontime:
+    outcome: written
+    detail: listed as quiz_questiontime
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-quizaccess_dailyattempts:
     outcome: written
     detail: listed as quizaccess_dailyattempts
@@ -87648,6 +87703,16 @@ repos:
     detail: listed as report_deadlines
     first-seen: '2026-12-04'
     last-checked: '2026-12-04'
+  devlms/moodle-report_wikidownload:
+    outcome: written
+    detail: listed as report_wikidownload
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
+  devlms/moodle-report_workshopdownload:
+    outcome: written
+    detail: listed as report_workshopdownload
+    first-seen: '2026-12-22'
+    last-checked: '2026-12-22'
   devlms/moodle-repository_openverse:
     outcome: written
     detail: listed as repository_openverse

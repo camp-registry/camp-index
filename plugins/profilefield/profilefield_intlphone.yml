@@ -1,0 +1,11 @@
+component: profilefield_intlphone
+source: https://github.com/devlms/moodle-profilefield_intlphone
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-22'
+releases: []
+license: GPL-3.0
+summary: 'Moodle profile field: phone numbers typed any way, saved in international
+  format'

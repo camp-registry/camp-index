@@ -1,0 +1,13 @@
+component: report_workshopdownload
+source: https://github.com/devlms/moodle-report_workshopdownload
+maintainers:
+- github: devlms
+tier: 0
+status: active
+discovered: '2026-12-22'
+releases: []
+license: GPL-3.0
+summary: Download every Moodle Workshop submission in one zip, a folder per student
+  (MDL-40879)
+dependencies:
+  mod_workshop: any
