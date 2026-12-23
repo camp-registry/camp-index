@@ -57,6 +57,29 @@ coordinate the embargo, and may publish an advisory — and in severe
 cases revoke affected versions from installation — with or without a
 fix once the embargo expires.
 
+## In a plugin the registry does not list
+
+The registry also publishes advisories for third-party Moodle plugins it
+does not list. The client plugin warns about any installed plugin that
+an advisory names, wherever the site got it.
+
+Report it to the plugin's maintainer or vendor first, privately. Tell
+the registry, using
+[private vulnerability reporting on this repository](../../security/advisories/new),
+when the maintainer has published a fix, does not answer, declines to
+fix, or cannot be found. Include the component, where the plugin is
+distributed, and the versions you tested.
+
+The registry publishes on one of two grounds, and the advisory says
+which: the maintainer or vendor has published the fix or the problem
+themselves, or a member of the security team has confirmed the report in
+the code of a copy fetched from where the plugin is distributed. A
+report alone is not enough. For a plugin whose code the team cannot
+obtain, only the first ground applies.
+
+Such an advisory warns. The registry distributes nothing of the plugin,
+so it has nothing to withdraw from installation.
+
 ## In camp itself
 
 Vulnerabilities in the registry's own infrastructure (this index, the
