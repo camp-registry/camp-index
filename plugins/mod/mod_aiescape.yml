@@ -20,6 +20,10 @@ releases:
   listing-sha256: f2699eb80013bb1be0278024042cceb2af33cdf066967ba5c9cc70aade7659f9
   published: '2026-10-04T13:26:58Z'
   released: '2026-10-04T11:48:13Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.1.6
   tag: v1.1.6
   commit: 871898d216e2bee9d630ac205016d6faa9e4374f
@@ -33,6 +37,10 @@ releases:
   listing-sha256: f2699eb80013bb1be0278024042cceb2af33cdf066967ba5c9cc70aade7659f9
   published: '2026-11-10T15:13:45Z'
   released: '2026-11-10T13:35:20Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Escape room type scenarios where students go up against an AI
 security-contact: https://github.com/adamjenkins/moodle-mod_aiescape/security

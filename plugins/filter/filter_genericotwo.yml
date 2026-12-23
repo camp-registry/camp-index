@@ -23,6 +23,10 @@ releases:
   listing-sha256: 2502adcb1e509de8377cf659d62945b9ff1dbb98ef2c9a3be34269a5a500a390
   published: '2026-10-20T06:42:02Z'
   released: '2026-10-20T06:41:09Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: stable
 - version: 1.0.4
   tag: v1.0.4
   commit: 06198d5bd533cf85644d940d38fd91477603e305
@@ -37,6 +41,10 @@ releases:
   listing-sha256: 2502adcb1e509de8377cf659d62945b9ff1dbb98ef2c9a3be34269a5a500a390
   published: '2026-10-28T05:05:06Z'
   released: '2026-10-27T08:08:10Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.0.5
   tag: v1.0.5
   commit: 33e7ab27859ba763166a54d121c77368738d5152
@@ -51,5 +59,9 @@ releases:
   listing-sha256: 2502adcb1e509de8377cf659d62945b9ff1dbb98ef2c9a3be34269a5a500a390
   published: '2026-11-19T04:19:24Z'
   released: '2026-11-19T04:07:10Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Generico Two

@@ -27,6 +27,10 @@ releases:
   listing-sha256: 41b8c24bbaee0133b4dec6f56e8ac512ce2be4a7a82cd011c3c4801af3857aca
   published: '2026-10-18T14:07:51Z'
   released: '2026-10-18T14:02:36Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.0.51
   tag: v1.0.51
   commit: 50fa365b3406c1f32970ece659c620f10c76c3e5
@@ -43,6 +47,10 @@ releases:
   listing-sha256: 41b8c24bbaee0133b4dec6f56e8ac512ce2be4a7a82cd011c3c4801af3857aca
   published: '2026-10-28T05:06:20Z'
   released: '2026-10-27T08:46:16Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.52
   tag: v1.0.52
   commit: a790ac34261426ad6162ded7839601a4c3675406
@@ -59,6 +67,10 @@ releases:
   listing-sha256: 41b8c24bbaee0133b4dec6f56e8ac512ce2be4a7a82cd011c3c4801af3857aca
   published: '2026-11-11T08:40:21Z'
   released: '2026-11-11T08:30:31Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.53
   tag: v1.0.53
   commit: b09c0fb7f7a6b9555baa1345bc8cd3660959876d
@@ -75,5 +87,9 @@ releases:
   listing-sha256: 41b8c24bbaee0133b4dec6f56e8ac512ce2be4a7a82cd011c3c4801af3857aca
   published: '2026-11-26T07:22:59Z'
   released: '2026-11-26T07:04:09Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: CloudPoodll Moodle assignment

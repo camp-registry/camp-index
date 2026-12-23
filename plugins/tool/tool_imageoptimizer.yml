@@ -20,6 +20,10 @@ releases:
   listing-sha256: 579f1d5099a47ae29341bacefbfb7e24050cdf5e31a4a2d98c8ba43c35de11a2
   published: '2026-10-04T13:42:01Z'
   released: '2026-10-04T11:48:14Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.1.5
   tag: v1.1.5
   commit: bccdb540efc8e13dc369f4e25148d6ae57b12260
@@ -33,6 +37,10 @@ releases:
   listing-sha256: 4da61a64ae4eae36fbb547e1191b8c7c300424959c9406fb74219abe4fdbf43f
   published: '2026-11-10T15:14:22Z'
   released: '2026-11-10T14:04:08Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.0
   tag: v1.2.0
   commit: 36eef87f07f64db423699952c76664fac0dbc440
@@ -46,6 +54,10 @@ releases:
   listing-sha256: 5655969d17269d802c754b93b538d1a69154c2fc8e37c4a7c694c157e8d0bef7
   published: '2026-12-12T06:15:08Z'
   released: '2026-12-12T05:36:27Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.3.0
   tag: v1.3.0
   commit: d854a09d47ad9ec37fb8d701fb1bd5c7b7a96c87
@@ -59,6 +71,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-14T00:36:45Z'
   released: '2026-12-13T23:34:27Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.4.0
   tag: v1.4.0
   commit: 5863a899d54b0c7da8706a05355644fa7feb2a25
@@ -72,6 +88,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-14T17:16:08Z'
   released: '2026-12-14T16:57:38Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.5.0
   tag: v1.5.0
   commit: a231e85ed211133334c79f39145faa0609622420
@@ -85,6 +105,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-15T12:04:38Z'
   released: '2026-12-15T11:45:31Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.6.0
   tag: v1.6.0
   commit: 183c171e47c38d55357329d981eab7f04de555c1
@@ -98,6 +122,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-16T12:55:49Z'
   released: '2026-12-16T12:21:12Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.6.1
   tag: v1.6.1
   commit: 54603334c6b784d8e4627552942b93928d96b8f3
@@ -111,6 +139,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-16T13:30:09Z'
   released: '2026-12-16T13:16:31Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.7.0
   tag: v1.7.0
   commit: 9374fa9374f4199b4cedcccc97ea3a3ecdf98ba6
@@ -124,6 +156,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-17T10:46:37Z'
   released: '2026-12-17T10:32:11Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.8.0
   tag: v1.8.0
   commit: 66a9246ec5c3680cc63b434502aebc86441984f8
@@ -137,6 +173,10 @@ releases:
   listing-sha256: e028686ff4637b6f2779dcad817b67685c976234846519c6b2e674bf4a9b3716
   published: '2026-12-18T13:10:47Z'
   released: '2026-12-18T12:54:12Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: An admin tool plugin for Moodle that automatically resizes and recompresses
 security-contact: https://github.com/adamjenkins/moodle-tool_imageoptimizer/security

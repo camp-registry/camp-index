@@ -20,6 +20,10 @@ releases:
   listing-sha256: ff16fc2fe26db5ef8c03075eff20d934e923864a7c4da28f1410fb3d120d696e
   published: '2026-10-04T13:34:17Z'
   released: '2026-10-04T11:48:14Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Timezone date/time (Tiny editor plugin)
 security-contact: https://github.com/adamjenkins/moodle-tiny_timezone/security

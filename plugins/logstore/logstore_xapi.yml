@@ -114,6 +114,10 @@ releases:
   listing-sha256: 6ddecef844db405140d08f87541cf9796d01409d01f4f2141685e613931ae0bc
   published: '2026-10-24T12:58:06Z'
   released: '2026-10-24T12:55:17Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 5.2.1
   tag: v5.2.1
   commit: d7cebe8f6a132e4aa24162771ffa9ebde6e16e43
@@ -128,6 +132,10 @@ releases:
   listing-sha256: 6ddecef844db405140d08f87541cf9796d01409d01f4f2141685e613931ae0bc
   published: '2026-10-26T15:43:37Z'
   released: '2026-10-26T15:35:38Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 5.3.0
   tag: v5.3.0
   commit: 0f160f86c1bdc4de088d911a62cc6a7cc0077c60
@@ -142,6 +150,10 @@ releases:
   listing-sha256: 6ddecef844db405140d08f87541cf9796d01409d01f4f2141685e613931ae0bc
   published: '2026-10-29T15:29:56Z'
   released: '2026-10-29T15:13:57Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 5.4.0
   tag: v5.4.0
   commit: 0920065627dbe74124731a52d8b532d5f95e2b75
@@ -156,6 +168,10 @@ releases:
   listing-sha256: 6ddecef844db405140d08f87541cf9796d01409d01f4f2141685e613931ae0bc
   published: '2026-10-29T22:59:45Z'
   released: '2026-10-29T22:58:31Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: A Moodle plugin to send xAPI statements to an LRS using events in the Moodle
   logstore.

@@ -29,6 +29,10 @@ releases:
   listing-sha256: 1ded50d65c43b46aac93fced22fef5235e12dfc986f0e92e67c70cb1565aee67
   published: '2026-12-16T09:12:51Z'
   released: '2026-12-16T09:09:56Z'
+  supported-range:
+  - 400
+  - 503
+  maturity: stable
 - version: 5.2.2
   tag: v5.2.2
   commit: 3102e9223d763d44af0446ca79aab6e157d1992d
@@ -48,5 +52,9 @@ releases:
   listing-sha256: 1ded50d65c43b46aac93fced22fef5235e12dfc986f0e92e67c70cb1565aee67
   published: '2026-12-17T23:30:05Z'
   released: '2026-12-17T23:26:22Z'
+  supported-range:
+  - 400
+  - 503
+  maturity: stable
 summary: Make a avatar with your webcam in Moodle
 license: GPL-3.0

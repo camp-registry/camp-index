@@ -20,5 +20,6 @@ releases:
   listing-sha256: e82f6aee1dc69039de2694a931e8050e5f243a7bd082cf319c24087d35024d12
   published: '2026-12-04T09:18:49Z'
   released: '2026-12-04T09:17:59Z'
+  maturity: stable
 license: GPL-3.0
 summary: Adds an "Actions" column to the course Participants report, with

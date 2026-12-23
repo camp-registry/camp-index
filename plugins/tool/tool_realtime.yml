@@ -41,6 +41,10 @@ releases:
   listing-sha256: 850cb37136d7ff156c8184c5a3ad84c970a59701223de9e83e236a99f2bf2c80
   published: '2026-12-11T11:19:04Z'
   released: '2026-12-11T11:06:36Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Add real-time server-to-browser communication to your plugins via WebSockets
   or polling. Send notifications from PHP, receive events in JavaScript, no page reloads

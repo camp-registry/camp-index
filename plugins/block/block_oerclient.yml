@@ -38,6 +38,10 @@ releases:
   listing-sha256: 436ce3722ff51896730fccd23a99febfef7b29c439b72108f6f43b7c4b42b4f3
   published: '2026-10-04T07:39:31Z'
   released: '2026-10-04T05:15:07Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.5
   tag: v1.0.5
   commit: e589476bfdcaabaa841b886039ad99d0d3621c33
@@ -53,6 +57,10 @@ releases:
   listing-sha256: 436ce3722ff51896730fccd23a99febfef7b29c439b72108f6f43b7c4b42b4f3
   published: '2026-10-04T14:02:32Z'
   released: '2026-10-04T11:48:11Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.6
   tag: v1.0.6
   commit: 38f6e01748d7fc6b63325ac9ef367d14444d1265
@@ -68,6 +76,10 @@ releases:
   listing-sha256: 970a454cc1cd808c4dae5c90f48de5a11cb071e90ed89c47e13e8cc0fa54aed5
   published: '2026-10-20T15:08:43Z'
   released: '2026-10-20T14:36:45Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.7
   tag: v1.0.7
   commit: 333c35eb97e9b24d717ce4c89378726df40c4504
@@ -83,6 +95,10 @@ releases:
   listing-sha256: 970a454cc1cd808c4dae5c90f48de5a11cb071e90ed89c47e13e8cc0fa54aed5
   published: '2026-10-29T14:42:57Z'
   released: '2026-10-29T13:46:34Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 security-contact: https://github.com/adamjenkins/moodle-block_oerclient/security
 labels:

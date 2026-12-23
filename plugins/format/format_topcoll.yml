@@ -80,6 +80,10 @@ releases:
   listing-sha256: 42417804b298038daf0e531ea82d4e009453e76ca43df2ee9e79032d2b08c5c0
   published: '2026-10-09T10:50:09Z'
   released: '2026-10-09T10:48:50Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: rc
 - version: 503.0.2
   tag: V503.0.2
   commit: c56787ff615c0ea8bdce7d3e25024a86eb1381f0
@@ -90,6 +94,10 @@ releases:
   listing-sha256: 42417804b298038daf0e531ea82d4e009453e76ca43df2ee9e79032d2b08c5c0
   published: '2026-10-09T17:12:15Z'
   released: '2026-10-09T17:02:41Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: rc
 - version: 502.1.1
   tag: V502.1.1
   commit: a67ab640a7eed3c19a4cf622226738abee035753
@@ -100,6 +108,10 @@ releases:
   listing-sha256: 42417804b298038daf0e531ea82d4e009453e76ca43df2ee9e79032d2b08c5c0
   published: '2026-10-09T17:37:42Z'
   released: '2026-10-09T17:23:13Z'
+  supported-range:
+  - 502
+  - 502
+  maturity: stable
 - version: 501.1.1
   tag: V501.1.1
   commit: 5a48758b5bf8081b619bb0527be73f5f1f84600c
@@ -110,5 +122,9 @@ releases:
   listing-sha256: 42417804b298038daf0e531ea82d4e009453e76ca43df2ee9e79032d2b08c5c0
   published: '2026-10-09T17:49:16Z'
   released: '2026-10-09T17:40:54Z'
+  supported-range:
+  - 501
+  - 501
+  maturity: stable
 summary: Collapsed Topics course format for Moodle.
 license: GPL-3.0

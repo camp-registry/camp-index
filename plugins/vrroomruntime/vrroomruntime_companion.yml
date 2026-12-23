@@ -21,6 +21,10 @@ releases:
   listing-sha256: 4bcef763f428f0a2d5dcd8e2eb4e303636215bfe775404e6d1e9854598cde729
   published: '2026-10-11T07:04:28Z'
   released: '2026-10-11T02:35:52Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.1.2
   tag: v0.1.2
   commit: fb49d636a20873a1027638141cecb0b4e1d5ac3e
@@ -35,6 +39,10 @@ releases:
   listing-sha256: 4bcef763f428f0a2d5dcd8e2eb4e303636215bfe775404e6d1e9854598cde729
   published: '2026-11-15T13:34:30Z'
   released: '2026-11-15T13:28:17Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.0
   tag: v0.2.0
   commit: ba5506565c46165f05797ba20ca28d208474af45
@@ -49,6 +57,10 @@ releases:
   listing-sha256: 4bcef763f428f0a2d5dcd8e2eb4e303636215bfe775404e6d1e9854598cde729
   published: '2026-11-27T06:33:06Z'
   released: '2026-11-27T04:14:26Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.1
   tag: v0.2.1
   commit: eeb32867014616f5dc9ccd7436b0aa0637cf3a2c
@@ -63,6 +75,10 @@ releases:
   listing-sha256: 4bcef763f428f0a2d5dcd8e2eb4e303636215bfe775404e6d1e9854598cde729
   published: '2026-11-29T06:15:16Z'
   released: '2026-11-29T04:27:36Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.2
   tag: v0.2.2
   commit: fb4345fa376278fe5d46324359d59d7af31757fd
@@ -77,6 +93,10 @@ releases:
   listing-sha256: e5053336f61e2bc1a6718b9492e32597458c8badc4b5fcf35c383a95bcf9f162
   published: '2026-12-01T05:51:55Z'
   released: '2026-12-01T03:44:31Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.2.4
   tag: v0.2.4
   commit: 15aa6342921f87ed9f9396bae6122aaf89d1b705
@@ -90,6 +110,10 @@ releases:
   listing-sha256: b85d4f9e46611f6fce8089c2feefb7be4fa2328d1a4e4d71b57d50a74ba1b4f2
   published: '2026-12-11T11:40:45Z'
   released: '2026-12-11T06:52:16Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
 - version: 0.2.5
   tag: v0.2.5
   commit: de94d4ecfa12f00658b5525fdb4e7cfed8c00dc2
@@ -103,6 +127,10 @@ releases:
   listing-sha256: b85d4f9e46611f6fce8089c2feefb7be4fa2328d1a4e4d71b57d50a74ba1b4f2
   published: '2026-12-15T15:13:59Z'
   released: '2026-12-15T14:19:57Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
 license: GPL-3.0
 dependencies:
   mod_vrroom: 2026100800

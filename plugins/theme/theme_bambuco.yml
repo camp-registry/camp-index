@@ -27,6 +27,10 @@ releases:
   listing-sha256: c73c20bcaf2c052bf25321b82fbdc03eee3f924a3a0ca8600fc4e5fdf22dde5f
   published: '2026-11-24T05:07:55Z'
   released: '2026-11-24T05:06:39Z'
+  supported-range:
+  - 500
+  - 501
+  maturity: stable
 license: GPL-3.0
 summary: A Moodle theme
 dependencies:

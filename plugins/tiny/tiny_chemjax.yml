@@ -22,6 +22,10 @@ releases:
   listing-sha256: f77ed936983cf7f5e37dba6ee41bcd95fb85e21b530633da2b04c061bfdcb2f6
   published: '2026-12-18T14:21:31Z'
   released: '2026-12-18T14:16:03Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: beta
 license: GPL-3.0
 dependencies:
   filter_chemjax: 2026071600

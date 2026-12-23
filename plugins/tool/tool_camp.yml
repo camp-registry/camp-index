@@ -25,6 +25,10 @@ releases:
   listing-sha256: 56d72f7439604325f64645d94e6bfebb0e9f103ce9848c6348bc1edfe61d513f
   published: '2026-10-06T22:02:29Z'
   released: '2026-10-06T21:41:57Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: alpha
 license: GPL-3.0
 summary: 'Moodle admin tool: browse and install verified plugins from camp repositories,
   with policy controls and advisory warnings'

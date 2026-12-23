@@ -132,6 +132,10 @@ releases:
   listing-sha256: 15f0770ffdbedfd5954396f74eb3845113ee7646361669db9fc80b3a969c62d8
   published: '2026-10-04T07:55:46Z'
   released: '2026-10-04T05:15:08Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.13
   tag: v1.0.13
   commit: 4656dfd4c069a26c091e6a27f8810cfc0d8d12c1
@@ -145,6 +149,10 @@ releases:
   listing-sha256: 15f0770ffdbedfd5954396f74eb3845113ee7646361669db9fc80b3a969c62d8
   published: '2026-10-04T14:23:22Z'
   released: '2026-10-04T11:48:13Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.1.0
   tag: v1.1.0
   commit: ed0e42b27c3d3cf419e79d6644da5c4c5938b083
@@ -158,6 +166,10 @@ releases:
   listing-sha256: 09f5f76a634e041522a0d2c44c47920f71f2ff659c7c91ea557d53feb5341ccf
   published: '2026-10-19T09:33:26Z'
   released: '2026-10-19T09:04:24Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.0
   tag: v1.2.0
   commit: 67505c6c0a78ed691811ca6e243dbdd9ea3e7ec1
@@ -171,6 +183,10 @@ releases:
   listing-sha256: cae23bcae8f138c5099abe3e4ec754419265ba5432abfade823274b425216902
   published: '2026-10-20T09:27:38Z'
   released: '2026-10-20T09:04:28Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.1
   tag: v1.2.1
   commit: 5daf7065cb7087bfac6c993a745cb955882e1ea8
@@ -184,6 +200,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-10-20T15:12:39Z'
   released: '2026-10-20T14:22:20Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.2
   tag: v1.2.2
   commit: ec58bf404bf9dd1026d83ea2373f442ae0c2e659
@@ -197,6 +217,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-10-23T02:56:57Z'
   released: '2026-10-23T02:48:00Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.3
   tag: v1.2.3
   commit: efc814c9d2f2b01b96a3ff258c06d213a8faaff0
@@ -210,6 +234,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-10-29T14:47:06Z'
   released: '2026-10-29T13:46:34Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.4
   tag: v1.2.4
   commit: 931c8d0c7b1f423fea30803abb2dc935d0831bc3
@@ -223,6 +251,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-11-06T12:11:48Z'
   released: '2026-11-06T11:50:00Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.5
   tag: v1.2.5
   commit: 43be08117ffceb130b42a2e67fb44f45324c9eef
@@ -236,6 +268,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-12-16T13:22:18Z'
   released: '2026-12-16T12:55:22Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.6
   tag: v1.2.6
   commit: 54353465b1dc9eb8b1f71a335617c2e58a4e6801
@@ -249,6 +285,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-12-16T16:22:17Z'
   released: '2026-12-16T16:05:49Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.2.7
   tag: v1.2.7
   commit: 0e99d1a5040bc998a2311f5697b00cfb444efe41
@@ -262,6 +302,10 @@ releases:
   listing-sha256: af7399b1b3681e4b543b73b7e70c8a2821ac2351cf9c379da1664a200ba67d85
   published: '2026-12-18T15:29:18Z'
   released: '2026-12-18T15:13:10Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: An exchange plugin to enable Open Educational Resource sharing
 security-contact: https://github.com/adamjenkins/moodle-local_oerexchange/security

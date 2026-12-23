@@ -21,6 +21,10 @@ releases:
   listing-sha256: a70d4899838438b4649a833d648778cbe07a49442d0a17e35fe92380ec5dedea
   published: '2026-10-04T07:32:27Z'
   released: '2026-10-04T05:15:04Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.4.3
   tag: v0.4.3
   commit: a0582e43aee9403768b469dda327bda9c5d68e4b
@@ -35,6 +39,10 @@ releases:
   listing-sha256: a70d4899838438b4649a833d648778cbe07a49442d0a17e35fe92380ec5dedea
   published: '2026-10-04T14:02:15Z'
   released: '2026-10-04T11:48:13Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.4.4
   tag: v0.4.4
   commit: 1426fc905ccaf72ebe2a6debbbdd2a081ea6f49f
@@ -49,6 +57,10 @@ releases:
   listing-sha256: ab9fa04a7f0ca6468c7386008c24a5c7d48d65c87f83021a86b08fee4539d3b0
   published: '2026-10-23T08:23:08Z'
   released: '2026-10-21T12:49:13Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.4.5
   tag: v0.4.5
   commit: defe5a3c84081d2a9e4128270e8908a5f981c850
@@ -63,6 +75,10 @@ releases:
   listing-sha256: ab9fa04a7f0ca6468c7386008c24a5c7d48d65c87f83021a86b08fee4539d3b0
   published: '2026-11-10T15:13:13Z'
   released: '2026-11-10T13:35:20Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.4.6
   tag: v0.4.6
   commit: 677619eb540c503be6649075ef2b3690f8f222c7
@@ -77,6 +93,10 @@ releases:
   listing-sha256: ab9fa04a7f0ca6468c7386008c24a5c7d48d65c87f83021a86b08fee4539d3b0
   published: '2026-12-05T12:18:56Z'
   released: '2026-12-05T10:32:45Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.4.7
   tag: v0.4.7
   commit: 973e9a51cb84218646613a5060adcb872de4f0e5
@@ -91,6 +111,10 @@ releases:
   listing-sha256: cf0d66f6d6cab48a7705c59abf771763def50c7b6ef59ceaedbd2b5d22d2981b
   published: '2026-12-05T16:20:26Z'
   released: '2026-12-05T15:46:16Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.4.8
   tag: v0.4.8
   commit: 6b34ce73c06806a8443f933e77c2d509fc6023ab
@@ -105,11 +129,14 @@ releases:
   listing-sha256: cf0d66f6d6cab48a7705c59abf771763def50c7b6ef59ceaedbd2b5d22d2981b
   published: '2026-12-16T00:48:47Z'
   released: '2026-12-15T23:59:28Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 license: GPL-3.0
-summary: >-
-  Conference Scheduler — a Moodle activity that turns the accepted submissions
-  from modconfprogram into a drag-and-drop time × room schedule, with
-  autoscheduling and print/export support.
+summary: Conference Scheduler — a Moodle activity that turns the accepted submissions
+  from modconfprogram into a drag-and-drop time × room schedule, with autoscheduling
+  and print/export support.
 security-contact: https://github.com/adamjenkins/moodle-mod_confscheduler/security
 labels:
 - fully-free

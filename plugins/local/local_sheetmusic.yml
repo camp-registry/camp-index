@@ -21,6 +21,10 @@ releases:
   listing-sha256: ff8331fcc6b5fb5f48a7107bb5d2e49b242a08773500e14b58c018f9c138c9ec
   published: '2026-10-04T14:55:38Z'
   released: '2026-10-04T13:38:31Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 - version: 0.3.0
   tag: v0.3.0
   commit: 7f9a172c5f55a3a55443c13dc73bee7d2a544744
@@ -35,6 +39,10 @@ releases:
   listing-sha256: 2bfc57d4d55b404009b6f3320b6089b5a03405704a07b53fe8c3e2cb91294f28
   published: '2026-10-24T04:22:41Z'
   released: '2026-10-24T03:26:52Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 - version: 0.3.1
   tag: v0.3.1
   commit: dc3469b06b33388627795a53d5dd86d3af637f06
@@ -49,6 +57,10 @@ releases:
   listing-sha256: 2bfc57d4d55b404009b6f3320b6089b5a03405704a07b53fe8c3e2cb91294f28
   published: '2026-11-23T04:25:50Z'
   released: '2026-11-23T04:16:43Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 license: GPL-3.0
 summary: 'The shared engine behind the sheetmusic Moodle plugin suite: a document
   model, ABC and'

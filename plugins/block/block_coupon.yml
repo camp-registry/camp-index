@@ -25,5 +25,9 @@ releases:
   listing-sha256: 3c0fbf548939d61fa025e12eaf468235d480ee0674ea6531b5468f2aa3296458
   published: '2026-12-14T12:14:24Z'
   released: '2026-12-14T08:12:06Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Open source Moodle plugin to create access coupons (or vouchers) for users

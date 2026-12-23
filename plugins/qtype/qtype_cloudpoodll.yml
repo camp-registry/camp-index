@@ -27,6 +27,10 @@ releases:
   listing-sha256: 61e106a1413936460c2e40957502f15f89732454d6d2ca9e3f672754a7750349
   published: '2026-10-18T14:18:44Z'
   released: '2026-10-18T14:11:32Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.0.31
   tag: v1.0.31
   commit: b9f68d28987ae84e54e572297348970f41328d71
@@ -43,6 +47,10 @@ releases:
   listing-sha256: 61e106a1413936460c2e40957502f15f89732454d6d2ca9e3f672754a7750349
   published: '2026-10-28T05:06:15Z'
   released: '2026-10-27T08:35:27Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.32
   tag: v1.0.32
   commit: bed2b80ad0fc3d3d076a175da79bfbbac355a9b5
@@ -59,5 +67,9 @@ releases:
   listing-sha256: 61e106a1413936460c2e40957502f15f89732454d6d2ca9e3f672754a7750349
   published: '2026-11-26T07:23:06Z'
   released: '2026-11-26T07:06:36Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Cloud Poodll Recording Question

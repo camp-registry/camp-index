@@ -49,6 +49,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-10-04T14:51:29Z'
   released: '2026-10-04T10:35:57Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.11.01
   tag: v5.0.11.01
   commit: 771da3f001d44c6be2cb6977fac0cb94df3ceafb
@@ -61,6 +64,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-10-04T14:52:37Z'
   released: '2026-10-04T10:53:12Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.16.01
   tag: v4.5.16.01
   commit: 7ed823eab0dec08df5a296c500925bd8b21dab17
@@ -71,6 +77,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-11-12T23:55:31Z'
   released: '2026-11-12T20:44:17Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.01
   tag: v5.0.12.01
   commit: cec07bccc48a6a0ca94469de28485301d27923e4
@@ -83,6 +92,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-11-12T23:57:51Z'
   released: '2026-11-12T20:46:14Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.17.01
   tag: v4.5.17.01
   commit: 5c9f3567527525e6567ce44e463b8c9b44e4877e
@@ -93,6 +105,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-12-06T21:06:16Z'
   released: '2026-12-04T18:12:56Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.02
   tag: v5.0.12.02
   commit: fb63971fdc711b7760ee8e950a922b2754209efe
@@ -105,6 +120,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-12-06T21:07:56Z'
   released: '2026-12-04T18:46:29Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.17.02
   tag: v4.5.17.02
   commit: 43e01ca8ac39777b789e453bc40ef0083bd084c9
@@ -115,6 +133,9 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-12-14T11:16:24Z'
   released: '2026-12-13T22:56:11Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.03
   tag: v5.0.12.03
   commit: 21871ef85f37960e0b3ba2b75cbc52c0d57e1540
@@ -127,5 +148,8 @@ releases:
   listing-sha256: d381859660741d8e947a29880c55e2ab5c915c81a546ef2f179a7391b2db1fb7
   published: '2026-12-14T11:18:06Z'
   released: '2026-12-13T22:57:40Z'
+  supported-range:
+  - 500
+  - 502
 license: GPL-3.0
 summary: MuTMS Compromised password blocking plugin for Moodle™ LMS

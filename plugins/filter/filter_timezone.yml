@@ -20,6 +20,10 @@ releases:
   listing-sha256: 3e7fd94e9f9dea6bcae3c4fcce58f13f4976fb12ff75629fcbed50eb171a1391
   published: '2026-10-04T13:34:01Z'
   released: '2026-10-04T11:48:12Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Timezone filter
 security-contact: https://github.com/adamjenkins/moodle-filter_timezone/security

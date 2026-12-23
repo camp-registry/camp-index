@@ -26,6 +26,10 @@ releases:
   listing-sha256: b041c599b25a2d2922a02b22ef1b339afb22c8690228dd1edd6954140d1badbc
   published: '2026-11-06T23:35:25Z'
   released: '2026-11-06T23:30:00Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.9.0
   tag: v1.9.0
   commit: 184076af11d9e0e27cb1ae6bfcb475385c2bf212
@@ -40,6 +44,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-10T18:08:33Z'
   released: '2026-11-10T17:57:31Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.9.1
   tag: v1.9.1
   commit: 0ff213b7fb016fd2b317b527406b88f37692dc2b
@@ -54,6 +62,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-14T03:25:30Z'
   released: '2026-11-14T03:22:54Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.9.2
   tag: v1.9.2
   commit: dbbb7e4b666bc6977b272d1bdf47352d12ae79bc
@@ -68,6 +80,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-20T19:39:24Z'
   released: '2026-11-20T19:25:10Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.10.0
   tag: v1.10.0
   commit: 63ed497d91b55cbfe41b75fce6ede05857f3b674
@@ -82,6 +98,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-24T17:43:20Z'
   released: '2026-11-24T17:35:06Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.11.0
   tag: v1.11.0
   commit: 4709c08700e9d2843fade7318667af1185412cf5
@@ -96,6 +116,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-26T13:55:35Z'
   released: '2026-11-26T13:48:51Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.12.0
   tag: v1.12.0
   commit: db9366a64622c450a412381dcf6a9f5caf9024c1
@@ -110,6 +134,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-27T19:05:52Z'
   released: '2026-11-27T18:31:11Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.13.0
   tag: v1.13.0
   commit: 8e186ed0228e2a66fece6dcefa3c5b662b28ab67
@@ -124,6 +152,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-27T22:35:58Z'
   released: '2026-11-27T21:28:21Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.14.0
   tag: v1.14.0
   commit: 72e173aca1d0826c6cb93372feff4004c855ce16
@@ -138,6 +170,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-28T22:59:11Z'
   released: '2026-11-28T22:24:40Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.15.0
   tag: v1.15.0
   commit: 64997854b5740f8165fbfee9a1a53497dc94c560
@@ -152,6 +188,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-11-29T16:56:18Z'
   released: '2026-11-29T16:31:01Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.19.0
   tag: v1.19.0
   commit: 768c79e7f2067cf77853b30ebae91c2204fb2df2
@@ -166,6 +206,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-12-02T20:05:05Z'
   released: '2026-12-02T19:57:03Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.19.1
   tag: v1.19.1
   commit: ed27e87422a4ecaa9dee8b80bdddf7698dd94d80
@@ -180,6 +224,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-12-03T20:50:36Z'
   released: '2026-12-03T20:42:15Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.20.0
   tag: v1.20.0
   commit: e3293a56758c902d4354902fa6bbbf5c407aa765
@@ -194,6 +242,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-12-14T15:18:48Z'
   released: '2026-12-14T15:08:27Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.24.0
   tag: v1.24.0
   commit: 6e1feb064cf1ff0f38705f2d3390dea28a906055
@@ -208,6 +260,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-12-16T17:56:44Z'
   released: '2026-12-16T17:46:44Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.25.0
   tag: v1.25.0
   commit: c350dc47080fbf3f5a0dc8a64ed97ce88a6c6ca6
@@ -222,6 +278,10 @@ releases:
   listing-sha256: 4be1cbaef8e864eccde67ab7b6364b2a6d4ac2bfc8f1d998f9d66b4545f76f60
   published: '2026-12-16T19:17:36Z'
   released: '2026-12-16T19:12:15Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Support tickets for Moodle by 108design, with teams, attachments and notifications.
   Optional guest tickets use Cloudflare Turnstile; Magic Link sign-in is optional.

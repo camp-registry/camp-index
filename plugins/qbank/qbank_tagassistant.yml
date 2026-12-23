@@ -77,4 +77,8 @@ releases:
   listing-sha256: 04a5e28bdfe327e9229f09aac3451434d160ea2daf20dab9b2c1f7db8843c6f1
   published: '2026-10-11T07:38:10Z'
   released: '2026-10-11T07:34:09Z'
+  supported-range:
+  - 501
+  - 503
+  maturity: stable
 license: GPL-3.0

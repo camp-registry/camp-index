@@ -4,8 +4,7 @@ maintainers:
 - github: gfariasonline
 - github: thiagoserrao
 tier: 2
-security-contact: >-
-  https://github.com/gfariasonline/moodle-local_sisnotification/security/advisories/new
+security-contact: https://github.com/gfariasonline/moodle-local_sisnotification/security/advisories/new
 labels:
 - fully-free
 status: active
@@ -25,5 +24,9 @@ releases:
   listing-sha256: eecda03e8f4d0ca73d2f43a2445331ab545b03c84287a4d99807c68f925519c5
   published: '2026-12-23T10:41:43Z'
   released: '2026-12-23T10:35:05Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Course reminders for Moodle, developed by Thiago Serrao.

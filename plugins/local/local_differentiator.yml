@@ -80,6 +80,10 @@ releases:
   listing-sha256: 08c9a176b2bb0028f9c9153eb7a2443fa312f02b1dee727b89803bccb1a53f8d
   published: '2026-11-01T16:02:34Z'
   released: '2026-11-01T15:44:35Z'
+  supported-range:
+  - 39
+  - 503
+  maturity: stable
 - version: v5.3-r3
   tag: v5.3-r3
   commit: e0b6d294d0dc122045967a4f72cc10ab43bc065f
@@ -102,6 +106,10 @@ releases:
   listing-sha256: 08c9a176b2bb0028f9c9153eb7a2443fa312f02b1dee727b89803bccb1a53f8d
   published: '2026-12-01T21:26:30Z'
   released: '2026-12-01T21:22:46Z'
+  supported-range:
+  - 39
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Moodle Differentiator
 security-contact: https://github.com/lucaboesch/moodle-local_differentiator/security

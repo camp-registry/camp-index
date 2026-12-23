@@ -20,5 +20,6 @@ releases:
   listing-sha256: fcfaa1f877937db5adb006d811d31e579b186717776ed9d6ecd1741f54282098
   published: '2026-10-12T12:05:43Z'
   released: '2026-10-12T10:55:04Z'
+  maturity: stable
 license: GPL-3.0
 summary: VLibras in Moodle

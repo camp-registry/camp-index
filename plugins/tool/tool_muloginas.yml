@@ -49,6 +49,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-10-04T14:51:25Z'
   released: '2026-10-04T10:35:57Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.11.01
   tag: v5.0.11.01
   commit: d28c886ebb7bc8fdda0c742cc292e77c86e7a5d3
@@ -61,6 +64,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-10-04T14:52:33Z'
   released: '2026-10-04T10:53:12Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.16.01
   tag: v4.5.16.01
   commit: 375f4f8d22750eb16736ee5369fe44672fa1f972
@@ -71,6 +77,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-11-12T23:55:23Z'
   released: '2026-11-12T20:44:17Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.01
   tag: v5.0.12.01
   commit: aa4758919798495f25fd64211a59c2d0f699f4db
@@ -83,6 +92,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-11-12T23:57:48Z'
   released: '2026-11-12T20:46:14Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.17.01
   tag: v4.5.17.01
   commit: de73c33a3539141538e104959635bbeaa2a12fc2
@@ -93,6 +105,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-12-06T21:06:18Z'
   released: '2026-12-04T18:12:56Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.02
   tag: v5.0.12.02
   commit: 69c5da7cdc58c74b7ad3d633bcb3aadeb46af2ba
@@ -105,6 +120,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-12-06T21:07:56Z'
   released: '2026-12-04T18:46:29Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.17.02
   tag: v4.5.17.02
   commit: 4c2dc07b4dbf767f4c7e9faab1c204da99c07921
@@ -115,6 +133,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-12-14T11:16:20Z'
   released: '2026-12-13T22:56:11Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.03
   tag: v5.0.12.03
   commit: 615478bcfb6417b93eaa299f7b74ded567c68f54
@@ -127,6 +148,9 @@ releases:
   listing-sha256: 114826bc912e77d92e8365d03dac5f87a6015abda19847bc60521b0ebebb4e35
   published: '2026-12-14T11:17:59Z'
   released: '2026-12-13T22:57:40Z'
+  supported-range:
+  - 500
+  - 502
 summary: MuTMS Log-in-as via Incognito window plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:

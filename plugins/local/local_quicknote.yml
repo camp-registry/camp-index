@@ -83,6 +83,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-10-03T13:16:28Z'
   released: '2026-10-03T13:09:09Z'
+  supported-range:
+  - 402
+  - 405
+  maturity: stable
 - version: v45-0.13.0
   tag: v45-0.13.0
   commit: 69a67a3f44d34c17ece6fd2ea501bf3c3e74b918
@@ -96,6 +100,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-10-13T15:39:46Z'
   released: '2026-10-13T15:04:22Z'
+  supported-range:
+  - 402
+  - 405
+  maturity: stable
 - version: v0.13.0
   tag: v0.13.0
   commit: 89231b8470b8a66c3cb55c087861102b45bec5d3
@@ -109,6 +117,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-10-13T15:42:16Z'
   released: '2026-10-12T13:09:55Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: v0.14.0
   tag: v0.14.0
   commit: 1df6135f66e0055428e1b9d41abe050ed0e5b4ab
@@ -122,6 +134,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-10-24T00:15:43Z'
   released: '2026-10-23T22:12:58Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: v45-0.14.0
   tag: v45-0.14.0
   commit: 904804b02452a12de36cc7becf990381af8cf91d
@@ -135,6 +151,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-10-24T00:19:18Z'
   released: '2026-10-24T00:12:31Z'
+  supported-range:
+  - 402
+  - 405
+  maturity: stable
 - version: v45-0.14.1
   tag: v45-0.14.1
   commit: 6cde0d383bc9d1bdc294868fe7c0e74f26f4d307
@@ -148,6 +168,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-11-14T02:40:34Z'
   released: '2026-11-14T02:22:55Z'
+  supported-range:
+  - 402
+  - 405
+  maturity: stable
 - version: v0.15.0
   tag: v0.15.0
   commit: abc2bf50a1618750aa418848382d8b8ec7c8f8f1
@@ -161,6 +185,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-11-24T02:25:32Z'
   released: '2026-11-24T02:12:51Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: v45-0.15.0
   tag: v45-0.15.0
   commit: 1f4327d8ac5c754216d2475c1fa6a8bad4b32d07
@@ -171,6 +199,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-11-26T12:41:04Z'
   released: '2026-11-26T12:35:57Z'
+  supported-range:
+  - 405
+  - 405
+  maturity: stable
 - version: v0.15.1
   tag: v0.15.1
   commit: 94ea56f0af29c40309d07a864c2a409d3fabbc8b
@@ -184,6 +216,10 @@ releases:
   listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
   published: '2026-11-26T13:25:57Z'
   released: '2026-11-26T13:12:26Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Help students study better without leaving Moodle. QuickNote lets learners
   capture quotes, write notes in a native sidebar, and jump right back to the original

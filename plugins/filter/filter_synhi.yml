@@ -43,5 +43,9 @@ releases:
   listing-sha256: 14df214a2e12d580068f4f146187a85781e7dbbc26b348288a8b0778665964d3
   published: '2026-10-19T17:21:39Z'
   released: '2026-10-19T17:14:33Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 summary: Syntax highlighter
 license: GPL-3.0

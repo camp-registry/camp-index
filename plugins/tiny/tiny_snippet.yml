@@ -26,5 +26,9 @@ releases:
   listing-sha256: c20f704263c055c4af6546f51a254ddd1442b3f9432ea30bbca9546dc388f8cf
   published: '2026-10-28T05:33:21Z'
   released: '2026-10-28T05:21:10Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Snippets for Moodle Tiny

@@ -20,6 +20,10 @@ releases:
   listing-sha256: c9f3a19c77a72cb41cb09831ff0ee7e4ea41f39db3a2625c30b05aee8be3c3a1
   published: '2026-10-04T13:30:56Z'
   released: '2026-10-04T11:48:14Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Bulk editing and driprelease of Activity Dates
 security-contact: https://github.com/adamjenkins/moodle-tool_activitydates/security

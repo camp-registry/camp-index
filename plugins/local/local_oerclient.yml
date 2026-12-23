@@ -100,6 +100,10 @@ releases:
   listing-sha256: e6a77eb4578bd46d350674d2330b935f1a3a81adc9f29da38c8b78623b26ac99
   published: '2026-10-04T07:51:13Z'
   released: '2026-10-04T05:15:08Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.7
   tag: v1.0.7
   commit: 8dcf962b266a2b1192e6e2b1bb53a8b431a74b4d
@@ -113,6 +117,10 @@ releases:
   listing-sha256: e6a77eb4578bd46d350674d2330b935f1a3a81adc9f29da38c8b78623b26ac99
   published: '2026-10-04T14:20:38Z'
   released: '2026-10-04T11:48:13Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.8
   tag: v1.0.8
   commit: 60a9e644ab8c4714965c326c6465c37017c3b61e
@@ -126,6 +134,10 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-10-20T15:13:06Z'
   released: '2026-10-20T14:22:20Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.9
   tag: v1.0.9
   commit: 1a0b421104570701b95287d7f47855461a0cdc17
@@ -139,6 +151,10 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-10-29T14:45:41Z'
   released: '2026-10-29T13:46:34Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.10
   tag: v1.0.10
   commit: f65ffdd55cd8772e492ea5526138557fd1753381
@@ -152,6 +168,10 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-11-06T12:11:59Z'
   released: '2026-11-06T11:43:24Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.11
   tag: v1.0.11
   commit: 13335a34e1514291154dec84db92915dfb1c7d1b
@@ -165,6 +185,10 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-12-05T06:03:02Z'
   released: '2026-12-05T05:07:08Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.12
   tag: v1.0.12
   commit: 72a5d2ea916054a75a9636216991f3d7183ad4eb
@@ -178,6 +202,10 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-12-09T23:37:17Z'
   released: '2026-12-09T23:20:32Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.13
   tag: v1.0.13
   commit: da37b509645be6ab57d198c1a158f04be7c810a7
@@ -191,6 +219,10 @@ releases:
   listing-sha256: 655ba2611f59d8e7d52de4c6de7e3090cb563e52e2cab53e7c04d0da721bc2b8
   published: '2026-12-16T14:03:15Z'
   released: '2026-12-16T13:42:58Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: A client plugin to enable communication with an OER Exchange site
 security-contact: https://github.com/adamjenkins/moodle-local_oerclient/security

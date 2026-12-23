@@ -21,6 +21,10 @@ releases:
   listing-sha256: b67fc7356e7eb8dfa7fd2f4bbbb0b4e9d83453c757013841a7463e9eab60bac9
   published: '2026-10-04T14:32:25Z'
   released: '2026-10-04T11:48:12Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.0.3
   tag: v1.0.3
   commit: 4895208ccd03abb5f7f5c8dd95f5b2ea5c97afe3
@@ -35,6 +39,10 @@ releases:
   listing-sha256: 27d50f08971c5ef922c62e19dc81a365ae80596daccb5235e0b98b138c43e52a
   published: '2026-10-12T12:24:16Z'
   released: '2026-10-12T10:55:58Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Furigana for Moodle
 security-contact: https://github.com/adamjenkins/moodle-filter_ruby/security

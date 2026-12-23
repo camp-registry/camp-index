@@ -58,6 +58,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-10-04T14:51:13Z'
   released: '2026-10-04T10:35:57Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.11.01
   tag: v5.0.11.01
   commit: e02e104d262eeaccf9008c54b58a2e8ce16e2528
@@ -73,6 +76,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-10-04T14:52:19Z'
   released: '2026-10-04T10:53:12Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.16.01
   tag: v4.5.16.01
   commit: 0148cd4502a1fb9272399e9f58ba9634b05a1a06
@@ -86,6 +92,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-11-12T23:55:13Z'
   released: '2026-11-12T20:44:17Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.01
   tag: v5.0.12.01
   commit: f852a57c56940698f50d5c512eea16ec6f0f4143
@@ -101,6 +110,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-11-12T23:57:36Z'
   released: '2026-11-12T20:46:14Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.17.01
   tag: v4.5.17.01
   commit: 0897a888467adfe8784c8d370358014849ddf565
@@ -114,6 +126,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-12-06T21:05:57Z'
   released: '2026-12-04T18:12:56Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.02
   tag: v5.0.12.02
   commit: 1be1c9e3a9be9f092bad99719fbd2419121b84f6
@@ -129,6 +144,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-12-06T21:07:39Z'
   released: '2026-12-04T18:46:29Z'
+  supported-range:
+  - 500
+  - 502
 - version: v4.5.17.02
   tag: v4.5.17.02
   commit: 4867e8c9dc221d490a577f8c33ac47f0ac73dd70
@@ -142,6 +160,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-12-14T11:16:17Z'
   released: '2026-12-13T22:56:11Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.03
   tag: v5.0.12.03
   commit: 5d1ce238629ceffdd72733188df89c5c5fe314bf
@@ -157,6 +178,9 @@ releases:
   listing-sha256: 764362d95564981d312e31ef800c13a85eeba85c9b830f0f9a3c40333668c66b
   published: '2026-12-14T11:17:37Z'
   released: '2026-12-13T22:57:40Z'
+  supported-range:
+  - 500
+  - 502
 license: GPL-3.0
 summary: MuTMS Certification elements for Certificate plugin for Moodle™ LMS
 dependencies:

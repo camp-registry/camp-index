@@ -26,6 +26,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-06T23:13:35Z'
   released: '2026-11-06T23:12:15Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.14.0
   tag: v1.14.0
   commit: 65dc4517a6fed3959b64d40dee554cf811dffb4c
@@ -40,6 +44,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-10T18:03:47Z'
   released: '2026-11-10T17:57:24Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.14.1
   tag: v1.14.1
   commit: 329ca690dd4521ef2156eac906e1c644edd886a4
@@ -54,6 +62,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-14T03:22:46Z'
   released: '2026-11-14T03:21:39Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.18.1
   tag: v1.18.1
   commit: e54bc1c348cc8fa3bb95acf71e3e24021f0a45e8
@@ -68,6 +80,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-18T17:13:12Z'
   released: '2026-11-18T17:12:27Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.22.2
   tag: v1.22.2
   commit: b4e7006609d3d10ccf2377297dde18c0ae6f8fd7
@@ -82,6 +98,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-19T20:55:19Z'
   released: '2026-11-19T20:53:26Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.22.3
   tag: v1.22.3
   commit: 02c38ffbfa4fa8573438c4fcb4d9b20f013282a2
@@ -96,6 +116,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-20T19:39:45Z'
   released: '2026-11-20T19:26:15Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.22.4
   tag: v1.22.4
   commit: 4deb19576192165984d4ced39308c380656d5b6b
@@ -110,6 +134,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-21T15:33:05Z'
   released: '2026-11-21T15:20:11Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.23.0
   tag: v1.23.0
   commit: 2f32fae5b9d699837743ed3f8cde3a4fdf013532
@@ -124,6 +152,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-24T17:57:01Z'
   released: '2026-11-24T17:49:50Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.24.1
   tag: v1.24.1
   commit: 9890e9908801856eed5b61d84ed06eb9f2e4f715
@@ -138,6 +170,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-25T20:58:04Z'
   released: '2026-11-25T20:56:06Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.25.0
   tag: v1.25.0
   commit: db1cb1d2aa5a8d65c3d50da74be7ca1e46abcdb5
@@ -152,6 +188,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-26T13:55:24Z'
   released: '2026-11-26T13:49:05Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.26.0
   tag: v1.26.0
   commit: 1bc25a5788b790cadbd233d7c0973001ef0cdb03
@@ -166,6 +206,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-27T19:06:18Z'
   released: '2026-11-27T18:32:10Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.27.0
   tag: v1.27.0
   commit: f7bcfc74c89a6647fe18fa201a6ea3cdd7b4b66a
@@ -180,6 +224,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-27T22:36:14Z'
   released: '2026-11-27T21:29:34Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.28.0
   tag: v1.28.0
   commit: 372781e8c413bbd347e270d054cf81cd4e8cf27a
@@ -194,6 +242,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-28T22:59:07Z'
   released: '2026-11-28T22:26:59Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.29.0
   tag: v1.29.0
   commit: 9291878781e984a8f7e987acaa1c2d63a08fca09
@@ -208,6 +260,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-29T16:56:21Z'
   released: '2026-11-29T16:32:36Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.30.0
   tag: v1.30.0
   commit: 14a063c93faec48b8776d49ea194d0331915a037
@@ -222,6 +278,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-11-29T17:26:14Z'
   released: '2026-11-29T17:20:11Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.32.0
   tag: v1.32.0
   commit: d4b2f94a31e24b1765d8c4ac087715358c849b3b
@@ -236,6 +296,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-12-02T20:04:00Z'
   released: '2026-12-02T19:55:20Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.33.1
   tag: v1.33.1
   commit: 8a964323b1ee040d59c4900de7c2fc34e1716d37
@@ -250,6 +314,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-12-03T17:13:42Z'
   released: '2026-12-03T17:08:35Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.33.2
   tag: v1.33.2
   commit: 9bd13a12632b68068d5961b44670f7b4d2ebdece
@@ -264,6 +332,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-12-03T20:39:00Z'
   released: '2026-12-03T20:33:41Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.37.1
   tag: v1.37.1
   commit: 7e3dd08426ce424867c04fa690389ae30e08e5b5
@@ -278,6 +350,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-12-17T21:36:04Z'
   released: '2026-12-17T21:29:26Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.43.0
   tag: v1.43.0
   commit: 10cd27485073a1e2e0303f5909783a8dc63bf1fd
@@ -292,6 +368,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-12-19T17:45:25Z'
   released: '2026-12-19T17:35:38Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.43.1
   tag: v1.43.1
   commit: c4f11e8388784d9f5d7cfdf8b76a9a18f1096b8d
@@ -306,6 +386,10 @@ releases:
   listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
   published: '2026-12-19T18:33:11Z'
   released: '2026-12-19T18:32:49Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Independent GPL PDF Workspace, derived from PDF Annotator; maintained by
   108design.

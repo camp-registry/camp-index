@@ -42,5 +42,9 @@ releases:
   listing-sha256: 3a84376da98b4c292c2a936363715b81d5107971e41b37c96f6f237df253a0ae
   published: '2026-10-29T19:58:29Z'
   released: '2026-10-29T01:18:51Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 summary: Markdown friendly editor for Moodle
 license: GPL-3.0

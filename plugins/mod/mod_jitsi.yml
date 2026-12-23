@@ -54,6 +54,10 @@ releases:
   listing-sha256: 88cc96bb7be5d41839458b37a1b2d5ff0402f8ea7936da824fc00166d8d41ba5
   published: '2026-11-08T09:19:31Z'
   released: '2026-11-08T09:19:10Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 5.5.2
   tag: v5.5.2
   commit: 20b84e50849bf98bd71af05bef1b9625da0ec4cf
@@ -68,5 +72,9 @@ releases:
   listing-sha256: 88cc96bb7be5d41839458b37a1b2d5ff0402f8ea7936da824fc00166d8d41ba5
   published: '2026-11-19T20:11:38Z'
   released: '2026-11-19T20:11:09Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 summary: Jitsi videoconference plugin for Moodle
 license: GPL-3.0

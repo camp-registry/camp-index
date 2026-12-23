@@ -22,6 +22,10 @@ releases:
   listing-sha256: 96264a5f14926fe06bb787814cc82dadc24ccba91cfcb6bbe628602235bc476a
   published: '2026-10-04T12:07:14Z'
   released: '2026-10-04T12:03:13Z'
+  supported-range:
+  - 501
+  - 503
+  maturity: stable
 - version: v5.5.1
   tag: v5.5.1
   commit: 80081656ed2d90d8d9089cd4f92c3225e4b99bba
@@ -33,5 +37,9 @@ releases:
   listing-sha256: 96264a5f14926fe06bb787814cc82dadc24ccba91cfcb6bbe628602235bc476a
   published: '2026-11-08T19:06:14Z'
   released: '2026-11-08T19:05:55Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: stable
 summary: Restrict module and section access based on user language.
 license: GPL-3.0

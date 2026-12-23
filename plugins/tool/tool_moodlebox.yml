@@ -80,5 +80,9 @@ releases:
   listing-sha256: 51624c9ff7dc2ee88575e3c1583a07437a09a89700cad65c6a8e4ac518c85018
   published: '2026-10-17T17:54:05Z'
   released: '2026-10-17T17:43:03Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 summary: A Moodle plugin providing a GUI to the administration of a MoodleBox
 license: GPL-3.0

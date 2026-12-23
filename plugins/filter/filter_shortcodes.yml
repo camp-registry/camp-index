@@ -75,6 +75,10 @@ releases:
   listing-sha256: 53267549d702a249237520433b10a30a37c1ccc8500dad3dce1ce105904d1533
   published: '2026-10-20T11:25:24Z'
   released: '2026-10-20T11:16:25Z'
+  supported-range:
+  - 31
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Enables users to easily inject and modify content using shortcodes provided
   by other Moodle plugins.

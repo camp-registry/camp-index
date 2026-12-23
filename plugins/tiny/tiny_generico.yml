@@ -25,6 +25,10 @@ releases:
   listing-sha256: 62f99c094b6ed6276ed2a2487c38e85153bc354b461a5a4ca40bdb0b42e8241a
   published: '2026-10-20T14:46:06Z'
   released: '2026-10-20T14:45:43Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.0.8
   tag: v1.0.8
   commit: 94b92b5e4c9544cbe9daafd57485897613c33062
@@ -41,5 +45,9 @@ releases:
   listing-sha256: 62f99c094b6ed6276ed2a2487c38e85153bc354b461a5a4ca40bdb0b42e8241a
   published: '2026-10-28T05:05:58Z'
   released: '2026-10-27T08:12:54Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Generico for TinyMCE

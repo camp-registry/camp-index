@@ -20,6 +20,10 @@ releases:
   listing-sha256: c8b8a8c073ea69def2b6bcd7bd87d20dc95e6c79e39203f3aa4c00362d5e27f4
   published: '2026-12-18T14:20:39Z'
   released: '2026-12-18T14:16:03Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: A Moodle 5.x text filter that renders chemistry notation using the \cjx{...}
   syntax via isolated MathJax 2.

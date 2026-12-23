@@ -20,6 +20,10 @@ releases:
   listing-sha256: bc62b02797eec8ea2c8207aa0d9da6be65868f8d67e519b1b27beb8821f50324
   published: '2026-10-11T07:04:19Z'
   released: '2026-10-11T02:35:52Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.1.2
   tag: v0.1.2
   commit: 815f9e4b51c764fc5a28d821d9d01e0098d1f6f8
@@ -33,6 +37,10 @@ releases:
   listing-sha256: bc62b02797eec8ea2c8207aa0d9da6be65868f8d67e519b1b27beb8821f50324
   published: '2026-11-10T15:28:48Z'
   released: '2026-11-10T15:09:34Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.1.3
   tag: v0.1.3
   commit: 802b95748eef8e073170178ae99637f45ab23120
@@ -46,6 +54,10 @@ releases:
   listing-sha256: bc62b02797eec8ea2c8207aa0d9da6be65868f8d67e519b1b27beb8821f50324
   published: '2026-11-15T13:32:15Z'
   released: '2026-11-15T13:28:17Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.0
   tag: v0.2.0
   commit: 593535a8a2fec7f329d3d8ce2bb3e35df4d84165
@@ -59,6 +71,10 @@ releases:
   listing-sha256: bc62b02797eec8ea2c8207aa0d9da6be65868f8d67e519b1b27beb8821f50324
   published: '2026-11-27T06:32:48Z'
   released: '2026-11-27T06:00:47Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.1
   tag: v0.2.1
   commit: bc2d6d5f5aa21e8e41d811c7b6c1ab8cd173b567
@@ -73,6 +89,10 @@ releases:
   listing-sha256: bc62b02797eec8ea2c8207aa0d9da6be65868f8d67e519b1b27beb8821f50324
   published: '2026-11-29T06:14:52Z'
   released: '2026-11-29T05:25:55Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.2
   tag: v0.2.2
   commit: ecfeddbe9ab1656f46f2314e5809d287da82c8ed
@@ -87,6 +107,10 @@ releases:
   listing-sha256: 012c3497bc8db2f8e0359a44a0480bc2251590a89241919e223c9b71f5216c7d
   published: '2026-11-29T17:14:32Z'
   released: '2026-11-29T15:27:42Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.3
   tag: v0.2.3
   commit: d2c98252659a9866ffd782be7c5bd76df3de6418
@@ -101,6 +125,10 @@ releases:
   listing-sha256: a17a50bf46bfe1c15e5d1f3512d3aba0398c067972fd3232750e05cfc52c6491
   published: '2026-12-01T05:51:32Z'
   released: '2026-12-01T03:41:23Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.2.4
   tag: v0.2.4
   commit: 503d3faf9e7e2651564fa40f3e601a82d45b74b9
@@ -115,6 +143,10 @@ releases:
   listing-sha256: a17a50bf46bfe1c15e5d1f3512d3aba0398c067972fd3232750e05cfc52c6491
   published: '2026-12-02T14:05:37Z'
   released: '2026-12-02T02:32:34Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.2.6
   tag: v0.2.6
   commit: 587f412a2ec4d47a8a14052106f0d09040aa3e3d
@@ -128,6 +160,10 @@ releases:
   listing-sha256: 7d04adb929c13e7476494d5beb96f7d19fd7497125e5a62f02b0706278199a31
   published: '2026-12-11T11:40:28Z'
   released: '2026-12-11T06:48:38Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
 - version: 0.2.7
   tag: v0.2.7
   commit: 01f9d7990e2aaa4c2501754e80940fe2d70e8b5f
@@ -141,6 +177,10 @@ releases:
   listing-sha256: 7d04adb929c13e7476494d5beb96f7d19fd7497125e5a62f02b0706278199a31
   published: '2026-12-15T15:13:44Z'
   released: '2026-12-15T14:19:28Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
 license: GPL-3.0
 summary: Make an avatar for VR Rooms
 dependencies:

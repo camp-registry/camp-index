@@ -18,6 +18,10 @@ releases:
   listing-sha256: 96aaf69e618b67e559badf742fe3aca2f72cbbc917fa1358040d4708d446f1d9
   published: '2026-10-04T14:57:45Z'
   released: '2026-10-04T13:38:29Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 license: GPL-3.0
 summary: Stop those "helpful" automatic translating browsers translating your Moodle
   site

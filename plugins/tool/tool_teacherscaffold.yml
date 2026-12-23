@@ -18,6 +18,10 @@ releases:
   listing-sha256: ead4ceb7cf4c4d2f2eb5e24bdf83eaec9a71ce05b70b826671112c3018553a00
   published: '2026-10-04T14:35:07Z'
   released: '2026-10-04T13:38:33Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 license: GPL-3.0
 summary: Setup "beginner" Moodle and ease teachers into using the LMS
 security-contact: https://github.com/adamjenkins/moodle-tool_teacherscaffold/security

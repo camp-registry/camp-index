@@ -179,6 +179,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-10-19T07:36:15Z'
   released: '2026-10-19T07:01:21Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.1.60
   tag: v1.1.60
   commit: 634b14104d165e2d2a20b31627100cffa0159c78
@@ -194,6 +198,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-10-26T04:43:10Z'
   released: '2026-10-26T04:42:35Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.1.61
   tag: v1.1.61
   commit: db7987c758229957bc710f6ca412fc1e0c858661
@@ -210,6 +218,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-10-28T05:06:11Z'
   released: '2026-10-27T12:49:43Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.1.62
   tag: v1.1.62
   commit: f78b844bf47c63807859df8f400b0094e109e0c7
@@ -226,6 +238,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-11-11T08:40:02Z'
   released: '2026-11-11T08:25:25Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.1.63
   tag: v1.1.63
   commit: 5e174e32d5d90c69d9d87b37d421ef2ee64da27e
@@ -242,6 +258,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-11-20T08:20:06Z'
   released: '2026-11-20T08:18:23Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.1.64
   tag: v1.1.64
   commit: 130f00705fbff9de4896bf9835e4d67a39342472
@@ -258,6 +278,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-11-30T06:18:37Z'
   released: '2026-11-30T06:18:14Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.1.65
   tag: v1.1.65
   commit: 409b68138226bf3ac60f6d1fe03c6cfc30d5227a
@@ -274,6 +298,10 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-12-04T08:15:23Z'
   released: '2026-12-04T08:12:06Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.1.66
   tag: v1.1.66
   commit: 85552f02de15b135a0f6930fae99efac72ec974a
@@ -290,5 +318,9 @@ releases:
   listing-sha256: a910f11c0b02bc773bd306578f65ec91a40de836d34eb58fe4e04b738d0e38ba
   published: '2026-12-20T04:10:55Z'
   released: '2026-12-19T13:24:14Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Poodll Mini Lesson

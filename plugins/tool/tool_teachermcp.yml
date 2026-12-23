@@ -26,6 +26,10 @@ releases:
   listing-sha256: 966b5bb631b821f9f59ebbd08f59ed09f24f6e5677a2b4bd064cd7546940d336
   published: '2026-11-25T14:45:04Z'
   released: '2026-11-25T14:13:56Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 - version: v1.0.3.1
   tag: 1.0.3.1
   commit: 8867b8a6254a04a80197b69d5d89f1077269142a
@@ -40,6 +44,10 @@ releases:
   listing-sha256: 966b5bb631b821f9f59ebbd08f59ed09f24f6e5677a2b4bd064cd7546940d336
   published: '2026-11-25T16:30:12Z'
   released: '2026-11-25T15:54:25Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 - version: v1.0.3.2
   tag: 1.0.3.2
   commit: 822bce1a7f53f48ddc983dcf0fbbce6d09bdf079
@@ -54,4 +62,8 @@ releases:
   listing-sha256: 966b5bb631b821f9f59ebbd08f59ed09f24f6e5677a2b4bd064cd7546940d336
   published: '2026-12-02T14:38:47Z'
   released: '2026-12-02T13:55:21Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 license: GPL-3.0

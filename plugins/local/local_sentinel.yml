@@ -42,6 +42,10 @@ releases:
   listing-sha256: deb9f086fc6f87949fbb8a12ecd48c775ee8b0836b1e1285f19307023e841095
   published: '2026-11-06T02:28:22Z'
   released: '2026-11-06T02:27:36Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: stable
 - version: 2.23.2
   tag: v2.23.2
   commit: d2c7487cc8a507f4b71a2fcd36f424677188a2b4
@@ -55,6 +59,10 @@ releases:
   listing-sha256: deb9f086fc6f87949fbb8a12ecd48c775ee8b0836b1e1285f19307023e841095
   published: '2026-11-06T19:04:34Z'
   released: '2026-11-06T19:04:16Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: stable
 - version: 2.23.3
   tag: v2.23.3
   commit: 8c1b440f607e0b1d60867c3638bcda8c224f30dc
@@ -68,6 +76,10 @@ releases:
   listing-sha256: deb9f086fc6f87949fbb8a12ecd48c775ee8b0836b1e1285f19307023e841095
   published: '2026-11-11T15:44:45Z'
   released: '2026-11-11T15:44:26Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: stable
 - version: 2.23.4
   tag: v2.23.4
   commit: ffcce545cdaded3b7fcd0fa647aa416cd36b54e4
@@ -81,6 +93,10 @@ releases:
   listing-sha256: deb9f086fc6f87949fbb8a12ecd48c775ee8b0836b1e1285f19307023e841095
   published: '2026-11-11T21:00:22Z'
   released: '2026-11-11T21:00:04Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: stable
 - version: 2.23.5
   tag: v2.23.5
   commit: 574455c245daa2d3056415f92a7a30db06aa9896
@@ -94,5 +110,9 @@ releases:
   listing-sha256: deb9f086fc6f87949fbb8a12ecd48c775ee8b0836b1e1285f19307023e841095
   published: '2026-11-25T17:39:24Z'
   released: '2026-11-25T17:39:00Z'
+  supported-range:
+  - 405
+  - 502
+  maturity: stable
 license: GPL-3.0
 summary: Per-instance Moodle plugin that exposes operational health, environment details,

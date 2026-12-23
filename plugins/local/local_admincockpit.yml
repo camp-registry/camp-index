@@ -82,6 +82,10 @@ releases:
   listing-sha256: 12c3b7ccc1bd4a7d3119fdab9ace4b093a6999b2e4d231292f93b2626b1589f6
   published: '2026-10-11T07:55:59Z'
   released: '2026-10-11T07:51:33Z'
+  supported-range:
+  - 501
+  - 503
+  maturity: stable
 - version: 2.6.0
   tag: v2.6.0
   commit: 31f7673b8c3ec5bb536606737d0c7a67781397d7
@@ -93,6 +97,10 @@ releases:
   listing-sha256: 12c3b7ccc1bd4a7d3119fdab9ace4b093a6999b2e4d231292f93b2626b1589f6
   published: '2026-10-22T07:43:20Z'
   released: '2026-10-22T06:49:53Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: stable
 - version: 2.7.0
   tag: v2.7.0
   commit: 2442134e3b0e46ebcf04937e191f28cef787e355
@@ -104,6 +112,10 @@ releases:
   listing-sha256: 12c3b7ccc1bd4a7d3119fdab9ace4b093a6999b2e4d231292f93b2626b1589f6
   published: '2026-11-07T23:16:00Z'
   released: '2026-11-07T23:06:12Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: stable
 - version: 2.8.0
   tag: v2.8.0
   commit: 946b4f30f1bb97a0669c0f38ee8dd6e9ef671209
@@ -115,6 +127,10 @@ releases:
   listing-sha256: 12c3b7ccc1bd4a7d3119fdab9ace4b093a6999b2e4d231292f93b2626b1589f6
   published: '2026-12-14T17:05:12Z'
   released: '2026-12-14T16:58:54Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: stable
 summary: 'Admin overview page for Moodle: per-school user/course metrics, health signals
   with click-through actions, and admin shortcuts'
 license: GPL-3.0

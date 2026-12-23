@@ -23,6 +23,10 @@ releases:
   listing-sha256: e7add20840bd8d286c796fa3116619448c8a61d52b42e1d6f47795a2be18fa8b
   published: '2026-10-04T14:55:15Z'
   released: '2026-10-04T13:38:28Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 - version: 0.3.0
   tag: v0.3.0
   commit: a17b504d976077e893c378dbb128985c8ca973df
@@ -39,6 +43,10 @@ releases:
   listing-sha256: 4d78907060a8570f68eb34eef27dc7db69aacee265e61d0da5d8210bb7f1c555
   published: '2026-10-24T04:22:31Z'
   released: '2026-10-24T03:26:52Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
 license: GPL-3.0
 summary: Display sheet music in Moodle
 dependencies:

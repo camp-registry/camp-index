@@ -57,6 +57,10 @@ releases:
   listing-sha256: 2756459400c319bd9257e4774bd709e6bdebda2f9f57406f7b91e5db77888646
   published: '2026-10-11T08:08:26Z'
   released: '2026-10-11T07:58:41Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.2.0
   tag: v1.2.0
   commit: 98bae34c035cd3cf4f63c832950052a4b39939bd
@@ -70,4 +74,8 @@ releases:
   listing-sha256: 2756459400c319bd9257e4774bd709e6bdebda2f9f57406f7b91e5db77888646
   published: '2026-11-07T22:53:56Z'
   released: '2026-11-07T22:45:39Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0

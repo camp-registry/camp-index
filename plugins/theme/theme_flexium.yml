@@ -22,6 +22,10 @@ releases:
   listing-sha256: ad77c4870bade2647c75a6b7029a2b06f94067e1b8e5cfca1a375e3adbd45a4e
   published: '2026-12-03T22:09:38Z'
   released: '2026-12-03T22:09:05Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: stable
 - version: 1.0.4
   tag: v1.0.4
   commit: f276c55a0d3c9149abf7f631bb9fad75ed5f12bc
@@ -34,6 +38,10 @@ releases:
   listing-sha256: ad77c4870bade2647c75a6b7029a2b06f94067e1b8e5cfca1a375e3adbd45a4e
   published: '2026-12-11T11:11:57Z'
   released: '2026-12-11T11:11:21Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: stable
 - version: 1.1.0
   tag: v1.1.0
   commit: e4458a7872bdc2af455a70f58a22635bfc574f0a
@@ -46,6 +54,10 @@ releases:
   listing-sha256: ad77c4870bade2647c75a6b7029a2b06f94067e1b8e5cfca1a375e3adbd45a4e
   published: '2026-12-15T10:28:52Z'
   released: '2026-12-14T10:41:47Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: stable
 - version: 1.1.1
   tag: v1.1.1
   commit: eebb610da7d6c196e33b3e24c0d08af089d2f1d1
@@ -58,6 +70,10 @@ releases:
   listing-sha256: ad77c4870bade2647c75a6b7029a2b06f94067e1b8e5cfca1a375e3adbd45a4e
   published: '2026-12-15T21:16:36Z'
   released: '2026-12-15T21:16:04Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: 'Flexium: a flexible Moodle theme. Design more. Code less. A dynamic, configurable
   Moodle theme that puts you in control.'

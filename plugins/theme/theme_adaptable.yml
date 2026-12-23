@@ -90,6 +90,10 @@ releases:
   listing-sha256: 3fde2dc55fb3c5115c2a8fc1067257987d3ab02a8a6ce0fdacb0400cb164cb1e
   published: '2026-10-06T10:12:41Z'
   released: '2026-10-06T10:08:59Z'
+  supported-range:
+  - 502
+  - 502
+  maturity: stable
 - version: 501.1.4-1
   tag: V501.1.4-1
   commit: 03f60a24b1b5eb7ce966bbb866f4a35007e99056
@@ -102,6 +106,10 @@ releases:
   listing-sha256: 3fde2dc55fb3c5115c2a8fc1067257987d3ab02a8a6ce0fdacb0400cb164cb1e
   published: '2026-10-06T10:12:43Z'
   released: '2026-09-26T10:38:35Z'
+  supported-range:
+  - 501
+  - 501
+  maturity: stable
 summary: Adaptable theme for Moodle
 license: GPL-3.0
 dependencies:

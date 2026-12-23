@@ -27,6 +27,10 @@ releases:
   listing-sha256: 802db32be8a5f69a6b1d0d7be6749fa349fd1fc102860582d78f23c1a48bcae5
   published: '2026-10-18T14:07:52Z'
   released: '2026-10-18T14:02:37Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.0.30
   tag: v1.0.30
   commit: af3742fa959342040a966e6e84dd37da7d8cf507
@@ -43,6 +47,10 @@ releases:
   listing-sha256: 802db32be8a5f69a6b1d0d7be6749fa349fd1fc102860582d78f23c1a48bcae5
   published: '2026-10-28T05:06:21Z'
   released: '2026-10-27T06:40:06Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.31
   tag: v1.0.31
   commit: 3285f528c6d7d6419de71ff72ce572f9c5538cb3
@@ -59,6 +67,10 @@ releases:
   listing-sha256: 802db32be8a5f69a6b1d0d7be6749fa349fd1fc102860582d78f23c1a48bcae5
   published: '2026-11-20T08:39:27Z'
   released: '2026-11-20T08:31:57Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.32
   tag: v1.0.32
   commit: 5efdc6b7f20d5f2af0464d1b7dbd65cfc9170f96
@@ -75,5 +87,9 @@ releases:
   listing-sha256: 802db32be8a5f69a6b1d0d7be6749fa349fd1fc102860582d78f23c1a48bcae5
   published: '2026-11-26T07:23:11Z'
   released: '2026-11-26T07:04:58Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: CloudPoodll Assignment Feedback

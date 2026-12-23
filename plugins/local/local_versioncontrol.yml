@@ -26,6 +26,10 @@ releases:
   listing-sha256: bae49b6136efda6a4652ac09d7968854d5ccdd7f7fa358951ff8ebcd4d7542ad
   published: '2026-12-08T14:11:47Z'
   released: '2026-12-08T13:47:50Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.1.1
   tag: v1.1.1
   commit: ef86a47a63b02cb4566a71b5d99fada3b216440c
@@ -40,6 +44,10 @@ releases:
   listing-sha256: bae49b6136efda6a4652ac09d7968854d5ccdd7f7fa358951ff8ebcd4d7542ad
   published: '2026-12-15T15:20:05Z'
   released: '2026-12-15T15:14:15Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: 'Moodle plugin that keeps a Git-backed history of every course and activity:
   see what changed, who changed it and why, compare versions, and stop editors overwriting

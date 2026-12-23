@@ -28,6 +28,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-06T23:13:23Z'
   released: '2026-11-06T23:06:04Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.4.2
   tag: v1.4.2
   commit: 38828ea13e18da0f33a6fc91e2b3f3aafb1c9ae1
@@ -44,6 +48,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-14T03:36:32Z'
   released: '2026-11-14T03:35:33Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.4.3
   tag: v1.4.3
   commit: 1364b845f4de3cfd3f1c838316396a8367e95fce
@@ -60,6 +68,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-21T15:31:49Z'
   released: '2026-11-21T15:19:48Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.5.0
   tag: v1.5.0
   commit: c4a7b8bf2f01737dc6cde9ca6c1dbda31faa0859
@@ -76,6 +88,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-24T17:55:21Z'
   released: '2026-11-24T17:46:51Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.6.0
   tag: v1.6.0
   commit: 45cedf6c2f9162822589273312c2a57df02fd0c4
@@ -92,6 +108,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-26T13:55:53Z'
   released: '2026-11-26T13:50:39Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.7.0
   tag: v1.7.0
   commit: 9283cd96c89d21b1cf034ab0c41aef471b395f57
@@ -108,6 +128,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-27T22:30:50Z'
   released: '2026-11-27T21:20:35Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.8.0
   tag: v1.8.0
   commit: 218bcc0c9f615d1ff49d7cfd9c42d5159d646d89
@@ -124,6 +148,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-29T00:44:05Z'
   released: '2026-11-29T00:36:53Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.9.0
   tag: v1.9.0
   commit: 59843ce3436c61a8d28eb5b88439834c26cc1ea3
@@ -140,6 +168,10 @@ releases:
   listing-sha256: 274235834fad342414fda76b85b20a60e7a57f901fbe53edbd83f56bd851ed63
   published: '2026-11-29T16:47:46Z'
   released: '2026-11-29T16:34:01Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: GPL-licensed Moodle Certificate manager element for flexible localized date
   formatting.

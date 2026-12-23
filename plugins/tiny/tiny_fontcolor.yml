@@ -22,6 +22,10 @@ releases:
   listing-sha256: eaced79b91d883a4caff4e3885dd34f6ea82a541f00ca810c078e353cc31b942
   published: '2026-10-30T18:05:58Z'
   released: '2026-10-30T09:11:24Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: moodle-tinyfontcolor
 security-contact: https://github.com/bfh/moodle-tiny_fontcolor/security

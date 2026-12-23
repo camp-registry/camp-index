@@ -126,6 +126,10 @@ releases:
   listing-sha256: 38ef05b6d16f1dcc80e9963fab8a4734a24265a67b3b56ca6c6dc7a1f5df3e99
   published: '2026-12-03T08:40:55Z'
   released: '2026-12-03T08:39:34Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: A gamification plugin for Moodle allowing learners to gain experience points
   and level up.

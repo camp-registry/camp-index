@@ -33,6 +33,7 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-11-08T19:38:56Z'
   released: '2026-11-08T19:32:53Z'
+  maturity: alpha
 - version: 1.12.0
   tag: v1.12.0
   commit: 249ef5fcd8a9f14504ff1fb86bc614e4a4384183
@@ -55,6 +56,7 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-11-11T09:51:48Z'
   released: '2026-11-11T09:50:32Z'
+  maturity: alpha
 - version: 1.12.1
   tag: v1.12.1
   commit: cdda82f4fe94c8ea93f43ae123d4f1e69d39606b
@@ -77,6 +79,7 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-12-02T21:51:56Z'
   released: '2026-12-02T21:46:29Z'
+  maturity: stable
 - version: 1.12.2
   tag: v1.12.2
   commit: 04299681c2800ee8e94f86251424ec653299e6ae
@@ -99,6 +102,7 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-12-15T08:09:03Z'
   released: '2026-12-15T08:03:55Z'
+  maturity: stable
 - version: 1.13.1
   tag: v1.13.1
   commit: ab5ca4bc0406dca7fd98e9b1bb8afabeb51cf19c
@@ -121,6 +125,7 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-12-18T13:41:07Z'
   released: '2026-12-18T13:35:21Z'
+  maturity: stable
 - version: 1.13.2
   tag: v1.13.2
   commit: db0b521bcda0a7fb76bbd3852e55c02f9fc5bea0
@@ -143,5 +148,6 @@ releases:
   listing-sha256: 92ca027490e9363ff73e384974862cbe6d6de473103b986a29ec05985eba1a42
   published: '2026-12-18T14:12:20Z'
   released: '2026-12-18T14:06:05Z'
+  maturity: stable
 license: GPL-3.0
 summary: A Moodle local plugin that reports the site to GuardLMS for security monitoring

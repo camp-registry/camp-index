@@ -18,6 +18,10 @@ releases:
   listing-sha256: 5fdd3067a45010eedc7d40fd99fbcfa572b2c1ee61ddd27a3e613332e1ad28dc
   published: '2026-10-17T04:38:25Z'
   released: '2026-10-16T16:43:53Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 license: GPL-3.0
 security-contact: https://github.com/adamjenkins/moodle-tool_bass/security
 labels:

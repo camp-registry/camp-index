@@ -26,6 +26,10 @@ releases:
   listing-sha256: 7a132ed63659e393453827891ad533993552043bf6a44fc56456ad14cb2df70b
   published: '2026-12-15T13:52:35Z'
   released: '2026-12-15T12:56:35Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.1.0
   tag: v1.1.0
   commit: 01c6523a662823eaffc485bd88707d399e053a6c
@@ -40,7 +44,10 @@ releases:
   listing-sha256: 104066dccdb67856644f271b8b113f23597bd99019e6fb29ed3c7efa5224e3ca
   published: '2026-12-15T16:02:56Z'
   released: '2026-12-15T16:00:16Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
-summary: >-
-  Moodle plugin: keep a record of every email Moodle sends, with a report to
-  search and read them
+summary: 'Moodle plugin: keep a record of every email Moodle sends, with a report
+  to search and read them'

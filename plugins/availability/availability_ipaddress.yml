@@ -3,8 +3,7 @@ source: https://github.com/LdesignMedia/moodle-availability_ipaddress
 source-repo-id: 186599424
 maintainers:
 - github: LdesignMedia
-security-contact: >-
-  https://github.com/LdesignMedia/moodle-availability_ipaddress/security/advisories/new
+security-contact: https://github.com/LdesignMedia/moodle-availability_ipaddress/security/advisories/new
 tier: 2
 labels:
 - fully-free
@@ -30,8 +29,11 @@ releases:
   listing-sha256: 7520d11b3e590c10197e0bfec44bf2fa3fcf371e37b8e6bc4b7042f4121d4628
   published: '2026-12-21T09:18:10Z'
   released: '2026-12-21T09:13:41Z'
-summary: >-
-  Enhance activity security by restricting access based on IP address. This
-  plugin allows you to control the availability of any chosen activity, making
-  it accessible only to users from specified IP addresses.
+  supported-range:
+  - 400
+  - 503
+  maturity: stable
+summary: Enhance activity security by restricting access based on IP address. This
+  plugin allows you to control the availability of any chosen activity, making it
+  accessible only to users from specified IP addresses.
 license: GPL-3.0

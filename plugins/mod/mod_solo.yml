@@ -27,6 +27,10 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-10-18T14:07:51Z'
   released: '2026-10-18T14:02:34Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.0.80
   tag: v1.0.80
   commit: ab11f4892737838860a14ba643e7db833ce63f0a
@@ -42,6 +46,10 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-10-25T06:34:46Z'
   released: '2026-10-25T06:03:05Z'
+  supported-range:
+  - 403
+  - 502
+  maturity: stable
 - version: 1.0.81
   tag: v1.0.81
   commit: b529701870473d94c215b1415cacb5d8724ef83f
@@ -58,6 +66,10 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-10-28T05:06:15Z'
   released: '2026-10-27T12:49:10Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.84
   tag: v1.0.84
   commit: 4bbaab58b7d6d4a00b1fa31918734f1b055720b3
@@ -74,6 +86,10 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-11-20T08:01:40Z'
   released: '2026-11-20T08:01:12Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.85
   tag: v1.0.85
   commit: 00e549140ef3bbd5bf8f1e2b4dc81026830e6c0c
@@ -90,6 +106,10 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-12-05T01:15:07Z'
   released: '2026-12-05T01:13:25Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.86
   tag: v1.0.86
   commit: bab2325fca31da648bb36a3660dae4cc75de3208
@@ -106,6 +126,10 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-12-20T04:34:24Z'
   released: '2026-12-20T04:34:02Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 - version: 1.0.87
   tag: v1.0.87
   commit: b0c1f390d2a376cbfb3c34d53eb25efafcbd651f
@@ -122,5 +146,9 @@ releases:
   listing-sha256: ae2c841e492981f2272955a99fc9019644c25eae8a923f58871d3b0eeddd3cdb
   published: '2026-12-22T06:58:22Z'
   released: '2026-12-22T06:29:05Z'
+  supported-range:
+  - 403
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: This repository is a Composer/Packagist mirror of the Moodle plugin

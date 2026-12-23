@@ -83,6 +83,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-10-04T14:51:36Z'
   released: '2026-10-04T10:35:57Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.11.01
   tag: v5.0.11.01
   commit: 12e7c40180cd739e6cbdab6ee5eccec5d5a3f43f
@@ -95,6 +98,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-10-04T14:52:49Z'
   released: '2026-10-04T10:53:12Z'
+  supported-range:
+  - 500
+  - 500
 - version: v5.1.8.01
   tag: v5.1.8.01
   commit: 1678bd56b3f75532fca2c275b1f38167be1c426b
@@ -107,6 +113,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-10-04T14:53:39Z'
   released: '2026-10-04T11:02:35Z'
+  supported-range:
+  - 501
+  - 501
 - version: v5.2.4.01
   tag: v5.2.4.01
   commit: c13f69434a3b135826d1722c6460b75f6e0d10f3
@@ -119,6 +128,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-10-04T14:53:51Z'
   released: '2026-10-04T11:10:14Z'
+  supported-range:
+  - 502
+  - 502
 - version: v4.5.16.01
   tag: v4.5.16.01
   commit: 6e9893a8345c63df2f4cc2df542c443191d6199e
@@ -131,6 +143,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-11-12T23:55:37Z'
   released: '2026-11-12T20:44:17Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.01
   tag: v5.0.12.01
   commit: a59d6e438a176f0f8d9fda0043a46668ebc970ce
@@ -143,6 +158,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-11-12T23:57:59Z'
   released: '2026-11-12T20:46:14Z'
+  supported-range:
+  - 500
+  - 500
 - version: v5.1.9.01
   tag: v5.1.9.01
   commit: b95de82143322e78c56d5d442ede598bb056e1db
@@ -155,6 +173,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-11-12T23:58:59Z'
   released: '2026-11-12T20:47:57Z'
+  supported-range:
+  - 501
+  - 501
 - version: v5.2.5.01
   tag: v5.2.5.01
   commit: 7f60abb0b88531127907438705dcf5e7d25bfcd6
@@ -167,6 +188,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-11-12T23:59:17Z'
   released: '2026-11-12T20:48:29Z'
+  supported-range:
+  - 502
+  - 502
 - version: v4.5.17.01
   tag: v4.5.17.01
   commit: d9a6ce96dcc54395df8123ecfff09204501c6a9c
@@ -179,6 +203,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-06T21:06:24Z'
   released: '2026-12-04T18:12:56Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.02
   tag: v5.0.12.02
   commit: f002458cf6549e756be894cfee62e2965d01e6a5
@@ -191,6 +218,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-06T21:08:09Z'
   released: '2026-12-04T18:46:29Z'
+  supported-range:
+  - 500
+  - 500
 - version: v5.1.10.01
   tag: v5.1.10.01
   commit: 3688416d5206de0935ae9f9bfc781c6a133d6e28
@@ -203,6 +233,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-06T21:09:10Z'
   released: '2026-12-04T19:05:16Z'
+  supported-range:
+  - 501
+  - 501
 - version: v5.2.6.01
   tag: v5.2.6.01
   commit: 89892f46513f01c02a1ee3e9dceb0d57d8587e6b
@@ -215,6 +248,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-06T21:09:47Z'
   released: '2026-12-04T19:10:45Z'
+  supported-range:
+  - 502
+  - 502
 - version: v4.5.17.02
   tag: v4.5.17.02
   commit: 8e155ca5f336c75ea1e16740de9f62f2f8494f54
@@ -227,6 +263,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-09T15:29:25Z'
   released: '2026-12-09T15:05:04Z'
+  supported-range:
+  - 405
+  - 405
 - version: v5.0.12.03
   tag: v5.0.12.03
   commit: e0c4a6854b1231b196ee0d1a944153ad12bfcfae
@@ -239,6 +278,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-09T15:30:45Z'
   released: '2026-12-09T15:05:20Z'
+  supported-range:
+  - 500
+  - 500
 - version: v5.1.10.02
   tag: v5.1.10.02
   commit: 827c250447e16932e97a187f43f95eaa10678477
@@ -251,6 +293,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-09T15:46:04Z'
   released: '2026-12-09T15:05:33Z'
+  supported-range:
+  - 501
+  - 501
 - version: v5.2.6.02
   tag: v5.2.6.02
   commit: 6dc200ba8d4c5ded7a4405b33ac82361e2bee354
@@ -263,6 +308,9 @@ releases:
   listing-sha256: 76581eb5cad2a8c0d064dd9b28592bacaeb4d2becdfd0199b8b1a067216d29ee
   published: '2026-12-09T15:46:38Z'
   released: '2026-12-09T15:05:46Z'
+  supported-range:
+  - 502
+  - 502
 summary: MuTMS  Multi-tenancy plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:

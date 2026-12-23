@@ -18,6 +18,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-10-11T07:04:11Z'
   released: '2026-10-11T02:35:52Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.1.2
   tag: v0.1.2
   commit: cd9013e1542b42bf131b2cabf5c35722a3c6cdef
@@ -29,6 +33,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-11-10T15:14:11Z'
   released: '2026-11-10T14:02:58Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.1.3
   tag: v0.1.3
   commit: da2e374f9caa9e6726041e079317ab9350eeed75
@@ -40,6 +48,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-11-15T13:33:14Z'
   released: '2026-11-15T13:28:17Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.1.4
   tag: v0.1.4
   commit: ae98bdde0596b936dd04ec0e76e10b499a02da96
@@ -51,6 +63,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-11-23T12:47:53Z'
   released: '2026-11-23T10:35:30Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.0
   tag: v0.2.0
   commit: af20af48cf38508cde8ae8444fd0daa70c486704
@@ -62,6 +78,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-11-27T06:32:57Z'
   released: '2026-11-27T05:48:55Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.1
   tag: v0.2.1
   commit: 4dc00d508d7667d02d25846b8cc39de02ab8252e
@@ -73,6 +93,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-11-29T06:15:08Z'
   released: '2026-11-29T05:05:53Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.2
   tag: v0.2.2
   commit: 50a73fd0ff50bf021ece84fb04f3eb46275ff741
@@ -84,6 +108,10 @@ releases:
   listing-sha256: eadf041fb5aa6361c55907f0b659174080507c1cd8c3d61b038b219e51337d94
   published: '2026-11-29T08:15:57Z'
   released: '2026-11-29T07:16:23Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.3
   tag: v0.2.3
   commit: 786b26fea037a96d4b3549d97183fb698be88bfa
@@ -95,6 +123,10 @@ releases:
   listing-sha256: 09755e2fc47c8010c19b7db23ea638e9b0034f445e6e0c62e7683783a5f3095b
   published: '2026-11-29T17:14:43Z'
   released: '2026-11-29T15:40:01Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: alpha
 - version: 0.2.4
   tag: v0.2.4
   commit: 4188db14aadf7047d6ea4fb9b189ba8183d15a5e
@@ -106,6 +138,10 @@ releases:
   listing-sha256: 020465794596ff5f2fbfbc62f1df1d3672c12729b91bb6cdb73f8769556fc30b
   published: '2026-12-01T05:51:44Z'
   released: '2026-12-01T03:42:39Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.2.5
   tag: v0.2.5
   commit: 7e6e363d325a3fcf1bf62bbff39d3d82af3fc512
@@ -117,6 +153,10 @@ releases:
   listing-sha256: 020465794596ff5f2fbfbc62f1df1d3672c12729b91bb6cdb73f8769556fc30b
   published: '2026-12-02T14:05:56Z'
   released: '2026-12-02T12:45:40Z'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
 - version: 0.2.7
   tag: v0.2.7
   commit: 038c4fb7da3efc4cf8df215739cb70361dd6ecef
@@ -127,6 +167,10 @@ releases:
   listing-sha256: 020465794596ff5f2fbfbc62f1df1d3672c12729b91bb6cdb73f8769556fc30b
   published: '2026-12-11T11:40:42Z'
   released: '2026-12-11T10:30:02Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
 - version: 0.2.8
   tag: v0.2.8
   commit: a77ccd3a73b3929e9c26e65e4d9920ae049e11e1
@@ -137,6 +181,10 @@ releases:
   listing-sha256: 020465794596ff5f2fbfbc62f1df1d3672c12729b91bb6cdb73f8769556fc30b
   published: '2026-12-15T15:14:02Z'
   released: '2026-12-15T14:20:04Z'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
 license: GPL-3.0
 summary: VR Rooms for Moodle
 security-contact: https://github.com/adamjenkins/moodle-mod_vrroom/security

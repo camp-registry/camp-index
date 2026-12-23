@@ -21,6 +21,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-10-12T15:08:07Z'
   released: '2026-10-12T14:56:13Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.4
   tag: v3.0.4
   commit: 2d36a7eee5cf32ae8cbc0c81ddaf0fb997ed3d9e
@@ -35,6 +39,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-10-16T12:48:28Z'
   released: '2026-10-16T11:21:22Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.5
   tag: v3.0.5
   commit: ce965e6ace4a89325202e24933736edf4c1f4b82
@@ -49,6 +57,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-10-24T05:37:14Z'
   released: '2026-10-24T04:55:43Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.6
   tag: v3.0.6
   commit: 428c7670bbda6750eda89c238f028bff53b4d5d4
@@ -63,6 +75,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-10-28T10:36:15Z'
   released: '2026-10-28T10:25:56Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.7
   tag: v3.0.7
   commit: 13b2e35d62feb4f0f89c13641ef063b9169e1987
@@ -77,6 +93,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-10-29T13:59:12Z'
   released: '2026-10-29T13:27:01Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.8
   tag: v3.0.8
   commit: 01ac8fed70ba940406e853a47a5376f6374ccb6e
@@ -91,6 +111,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-11-03T15:26:09Z'
   released: '2026-11-03T15:13:41Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.9
   tag: v3.0.9
   commit: 96905d9183ca6d32e670893bd5b4794224740fcd
@@ -105,6 +129,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-11-10T15:13:03Z'
   released: '2026-11-10T13:35:19Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.10
   tag: v3.0.10
   commit: 6acd80a3d8f2395ff8f8bfe2dae827392644612f
@@ -119,6 +147,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-12-07T08:05:08Z'
   released: '2026-12-07T07:52:51Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 3.0.11
   tag: v3.0.11
   commit: c81c43e45a2f0df2fa7646e5850810b6c392602d
@@ -133,6 +165,10 @@ releases:
   listing-sha256: 07120d638e401e116e6a7e054498fc583c10d0ba8daada35a66a80226cfbd37f
   published: '2026-12-13T12:15:28Z'
   released: '2026-12-13T05:54:31Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: An accessibility plugin that allows users to customize the visual appearance
   of a Moodle to suit individual preferences.

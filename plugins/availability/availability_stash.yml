@@ -34,6 +34,10 @@ releases:
   listing-sha256: 64182bc71e1975e4fbdb546aba09391b9d6a8a9e170111af7a07d40fe309996a
   published: '2026-10-21T04:00:36Z'
   released: '2026-10-21T03:34:37Z'
+  supported-range:
+  - 37
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: Moodle plugin to limit the access to a course module according to the content
   of a student's stash

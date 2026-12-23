@@ -43,5 +43,9 @@ releases:
   listing-sha256: 3c30625c9a59fabc5ab2dc19d1bed574f9317b36708813187a13e4fe26c7c854
   published: '2026-10-19T17:34:25Z'
   released: '2026-10-19T17:33:22Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: A block to quickly change themes. Great for theme developers!

@@ -38,6 +38,10 @@ releases:
   listing-sha256: 6150bb8b3259ac474a77e59e4cfb334bd4b0f1d44c79dbb252878936ccef4260
   published: '2026-10-04T07:44:40Z'
   released: '2026-10-04T05:15:07Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.7
   tag: v1.0.7
   commit: 16ede6cf782a95b2b1240cecea0ffe0f61b1e44f
@@ -53,6 +57,10 @@ releases:
   listing-sha256: 6150bb8b3259ac474a77e59e4cfb334bd4b0f1d44c79dbb252878936ccef4260
   published: '2026-10-04T14:35:29Z'
   released: '2026-10-04T11:48:12Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.8
   tag: v1.0.8
   commit: 5ecda465d51af36b39060cb3433e0efe6d706edc
@@ -68,6 +76,10 @@ releases:
   listing-sha256: 4159e1dacef06c2eedbeb14b06022c14a666a64a3cdc0f7a19ac80d7fc1e39c2
   published: '2026-10-19T09:29:26Z'
   released: '2026-10-19T08:19:06Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.9
   tag: v1.0.9
   commit: 3d76f929d6bc8fccf6bfa08be25a7c020eb34032
@@ -83,6 +95,10 @@ releases:
   listing-sha256: 0c18a82230eb935ed1b78947f9e8a78e16dfe2c5fa9847c8c244fb45782173a7
   published: '2026-10-20T15:09:15Z'
   released: '2026-10-20T14:22:20Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 - version: 1.0.10
   tag: v1.0.10
   commit: 48bdd2388caa47e62d6b0b210721f19eff4550df
@@ -98,6 +114,10 @@ releases:
   listing-sha256: 0c18a82230eb935ed1b78947f9e8a78e16dfe2c5fa9847c8c244fb45782173a7
   published: '2026-10-29T14:46:58Z'
   released: '2026-10-29T13:46:34Z'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
 license: GPL-3.0
 security-contact: https://github.com/adamjenkins/moodle-block_oerexchangemodqueue/security
 labels:

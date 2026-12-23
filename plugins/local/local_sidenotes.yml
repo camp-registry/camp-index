@@ -26,6 +26,7 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-06T23:13:36Z'
   released: '2026-11-06T23:12:24Z'
+  maturity: stable
 - version: 1.29.0
   tag: v1.29.0
   commit: 1582aa9c998eafe90f29152169fdf4fb3e980b77
@@ -40,6 +41,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-07T00:57:55Z'
   released: '2026-11-07T00:42:31Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.30.0
   tag: v1.30.0
   commit: ccf32eb5bb11e320a8c69ef01f9d57a07169547b
@@ -54,6 +59,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-07T01:50:45Z'
   released: '2026-11-07T01:48:08Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.30.1
   tag: v1.30.1
   commit: d964811c0ccf688b37c1f0cd0d05795a294ad47e
@@ -68,6 +77,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-14T03:22:43Z'
   released: '2026-11-14T03:21:24Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.30.2
   tag: v1.30.2
   commit: 5186a1c3dd3a47360da46007d51f9fe176af81f6
@@ -82,6 +95,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-20T19:39:13Z'
   released: '2026-11-20T19:24:00Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.30.3
   tag: v1.30.3
   commit: 5e0251129362691c8c834613659bbf91fdd221d7
@@ -96,6 +113,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-21T15:33:27Z'
   released: '2026-11-21T15:20:16Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.31.0
   tag: v1.31.0
   commit: eb717049b97849160a5357b590306951d5b1cc06
@@ -110,6 +131,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-24T17:42:30Z'
   released: '2026-11-24T17:33:34Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.32.0
   tag: v1.32.0
   commit: e0dbe8dcef3cb0e31e5829ae7825b3f25bb9d37d
@@ -124,6 +149,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-26T13:55:22Z'
   released: '2026-11-26T13:48:47Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.37.0
   tag: v1.37.0
   commit: 324973d7aef55e32d80d9de75d39b5555a011727
@@ -138,6 +167,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-27T19:05:37Z'
   released: '2026-11-27T18:33:27Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.38.0
   tag: v1.38.0
   commit: ca716c7281865c191a34ca2d0435b2efe9fcd011
@@ -152,6 +185,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-27T22:35:42Z'
   released: '2026-11-27T21:27:41Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.39.0
   tag: v1.39.0
   commit: 92c99726cc9a470eb6acd28c59870a449993e21f
@@ -166,6 +203,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-28T22:59:01Z'
   released: '2026-11-28T22:22:21Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.40.0
   tag: v1.40.0
   commit: b7ab10fe6b4ea1a6349e750cce18fb2637c0bb5a
@@ -180,6 +221,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-11-29T16:56:04Z'
   released: '2026-11-29T16:30:10Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 - version: 1.41.0
   tag: v1.41.0
   commit: 68f8b9d0dbc32e4581158499673e1ca88659898c
@@ -194,6 +239,10 @@ releases:
   listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
   published: '2026-12-14T16:09:50Z'
   released: '2026-12-14T16:03:54Z'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
 license: GPL-3.0
 summary: 'SideNotes: private Moodle notes, student mode, optional administrator mode
   and QuickNote migration.'
