@@ -1,5 +1,6 @@
 component: local_sisnotification
 source: https://github.com/gfariasonline/moodle-local_sisnotification
+source-repo-id: 1422480866
 maintainers:
 - github: gfariasonline
 - github: thiagoserrao
