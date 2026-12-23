@@ -10,4 +10,4 @@ license: GPL-3.0
 summary: Self-registration auth plugin for moodle with email confirmation and/or minimum
   balance confirmation.
 dependencies:
-  enrol_wallet: 2026040400
+  enrol_wallet: 2026122302

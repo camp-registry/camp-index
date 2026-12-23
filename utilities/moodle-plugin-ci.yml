@@ -17,7 +17,7 @@ metrics:
   updated: '2026-12-17T22:56:56Z'
   stars: 68
   forks: 63
-  open-issues: 75
+  open-issues: 76
   archived: false
   latest-release:
     tag: 4.5.13
@@ -25,4 +25,4 @@ metrics:
   latest-tag:
     tag: 4.5.13
     date: '2026-11-23T13:24:05Z'
-  checked: '2026-12-22'
+  checked: '2026-12-23'

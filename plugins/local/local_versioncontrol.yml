@@ -41,7 +41,6 @@ releases:
   published: '2026-12-15T15:20:05Z'
   released: '2026-12-15T15:14:15Z'
 license: GPL-3.0
-summary: >-
-  Moodle plugin that keeps a Git-backed history of every course and activity:
-  see what changed, who changed it and why, compare versions, and stop editors
-  overwriting each other's work.
+summary: 'Moodle plugin that keeps a Git-backed history of every course and activity:
+  see what changed, who changed it and why, compare versions, and stop editors overwriting
+  each other''s work.'

@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Moon is a simple theme for the Moon Framework, designed for Moodle LMS.
 dependencies:
-  local_moon: 2026081800
+  local_moon: 2026121801
