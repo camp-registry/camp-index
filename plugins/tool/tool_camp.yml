@@ -29,6 +29,25 @@ releases:
   - 405
   - 502
   maturity: alpha
+- version: 0.5.2
+  tag: v0.5.2
+  commit: 56f8de6671e9e27e52112616c80b14fbd67b0652
+  moodle-version: 2026122300
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: alpha
+  zip-sha256: e06b6ca0ae82a060945eedc7f06ea5d09f055f3b9699341547bea3f5fb9d9076
+  listing-sha256: 56d72f7439604325f64645d94e6bfebb0e9f103ce9848c6348bc1edfe61d513f
+  published: '2026-12-23T23:41:40Z'
+  released: '2026-12-23T23:37:26Z'
 license: GPL-3.0
-summary: 'Moodle admin tool: browse and install verified plugins from camp repositories,
-  with policy controls and advisory warnings'
+summary: >-
+  Moodle admin tool: browse and install verified plugins from camp repositories,
+  with policy controls and advisory warnings
