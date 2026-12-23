@@ -28,5 +28,21 @@ releases:
   listing-sha256: d04087130eb3771829662aebd9acbf299af5c0f6134ea212d2a5e37805bca034
   published: '2026-10-28T05:05:58Z'
   released: '2026-10-27T08:47:18Z'
+- version: 3.1.96
+  tag: v3.1.96
+  commit: d098c87183729865897b7b7caf77d0f8ae7b047c
+  moodle-version: 2026122300
+  supported-moodle:
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  zip-sha256: 38ee1035c9ecc02343a25f171d214029fd5528dfe327f760e7fb18cef5315013
+  listing-sha256: d04087130eb3771829662aebd9acbf299af5c0f6134ea212d2a5e37805bca034
+  published: '2026-12-23T02:29:56Z'
+  released: '2026-12-23T02:22:24Z'
 license: GPL-3.0
 summary: This repository is a Composer/Packagist mirror of the Moodle plugin
