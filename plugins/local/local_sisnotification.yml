@@ -2,7 +2,11 @@ component: local_sisnotification
 source: https://github.com/gfariasonline/moodle-local_sisnotification
 maintainers:
 - github: gfariasonline
-tier: 0
+- github: thiagoserrao
+tier: 1
+security-contact: https://github.com/gfariasonline/moodle-local_sisnotification/security/advisories/new
+labels:
+- fully-free
 status: active
 discovered: '2026-12-04'
 releases: []
