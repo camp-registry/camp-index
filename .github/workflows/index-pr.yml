@@ -3,8 +3,8 @@
 # Two layers:
 #   1. registry checks (Python / camp tools): schema validation, append-only
 #      ledger enforcement, and source verification — clone the declared repo,
-#      confirm the tag still points at the recorded commit, rebuild the
-#      canonical ZIP deterministically, and compare hashes.
+#      confirm each tag still points at the recorded commit, then rebuild
+#      the canonical ZIP of each new release and compare hashes.
 #   2. plugin checks (moodlehq/moodle-plugin-ci, unchanged from the standard
 #      community workflow): the static subset the RFC names as the trust
 #      floor — phplint, code checker, validate, savepoints. Full PHPUnit and
@@ -260,7 +260,10 @@ jobs:
       - name: Verify releases against source
         run: |
           set -o pipefail
-          if camp verify "$ENTRY" | tee /tmp/verify.out; then
+          # Releases already on the base branch are in the archive: their tag
+          # is checked, their ZIP is not rebuilt. /tmp/base-entry.yml comes
+          # from the ledger step and is absent for a new entry.
+          if camp verify "$ENTRY" --base /tmp/base-entry.yml | tee /tmp/verify.out; then
             exit 0
           fi
           # Which failing versions are already on the base branch? Those
