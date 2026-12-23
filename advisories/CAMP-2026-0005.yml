@@ -1,5 +1,6 @@
 id: CAMP-2026-0005
 component: report_benchmark
+kind: withdrawal
 title: Defective publication record, withdrawn (not a security issue)
 severity: low
 affected-versions: =v1.5.4

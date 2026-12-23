@@ -1,5 +1,6 @@
 id: CAMP-2026-0004
 component: quizaccess_campla
+kind: withdrawal
 title: Defective publication record, withdrawn (not a security issue)
 severity: low
 affected-versions: =v5.2-r1

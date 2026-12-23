@@ -1,5 +1,6 @@
 id: CAMP-2026-0007
 component: format_grid
+kind: withdrawal
 title: Defective release, withdrawn (not a security issue)
 severity: low
 affected-versions: =500.1.1
