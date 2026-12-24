@@ -37,6 +37,21 @@ releases:
   - 502
   - 503
   maturity: beta
+- version: 0.3.5
+  tag: v0.3.5
+  commit: 3fb0d3f59ca1ce55f5c05b5ad6edbffa3677c520
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
+  zip-sha256: 64892814e4e3fe5e0f84d7138312642c6659059e356f37097d932fa2c049d052
+  listing-sha256: d91b6c2078642e908e28389f523d2634975e1e53fed752f960848d2645e4522c
+  published: '2026-12-24T12:54:27Z'
+  released: '2026-12-24T10:05:09Z'
 license: GPL-3.0
 summary: A Moodle activity module that schedules spaced repetition of question bank
 security-contact: https://github.com/adamjenkins/moodle-mod_rememberme/security
