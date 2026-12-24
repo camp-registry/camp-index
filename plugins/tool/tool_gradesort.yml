@@ -41,6 +41,23 @@ releases:
   - 500
   - 503
   maturity: stable
+- version: 1.0.3
+  tag: v1.0.3
+  commit: d43d169c8e2d7a07b02ed3970c81504ffef71690
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
+  zip-sha256: 13879f82a41420ccec2c25c5c5863f827599a84e246c83fd968bd5aea37b1a6f
+  listing-sha256: bcfdaedcb6f3ced42099ba1b12a4eb527bc69a30c32d44853a116010279c4fd0
+  published: '2026-12-24T13:05:33Z'
+  released: '2026-12-24T10:05:21Z'
 license: GPL-3.0
 summary: A tool to sort gradebook items in a category
 security-contact: https://github.com/adamjenkins/moodle-tool_gradesort/security
