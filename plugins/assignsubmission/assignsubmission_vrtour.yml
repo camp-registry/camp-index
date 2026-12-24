@@ -111,6 +111,20 @@ releases:
   - 503
   - 503
   maturity: beta
+- version: 0.2.4
+  tag: v0.2.4
+  commit: 1f9fdabdd93ed67003e25c60403873982f396e49
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
+  zip-sha256: 9cf2962cfd811a23c2ad313f189a93df58d4a7d0ec695668c300e28507052a77
+  listing-sha256: 21cf1bae38b8d67f34889d96958ffff5520063cbbd6f81c3a6e573e2e7c9e88e
+  published: '2026-12-24T11:10:31Z'
+  released: '2026-12-24T01:56:25Z'
 license: GPL-3.0
 security-contact: https://github.com/adamjenkins/moodle-assignsubmission_vrtour/security
 labels:
