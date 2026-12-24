@@ -126,6 +126,23 @@ releases:
   - 500
   - 503
   maturity: beta
+- version: 1.3.1
+  tag: v1.3.1
+  commit: a19e92b5e4ea3c1aa5015a82edfdecbb81e3ad6f
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 500
+  - 503
+  maturity: beta
+  zip-sha256: a5762551fdcf0796519f69cfe67bbb1fc12af7632c703ffbd55ff0097725f7d4
+  listing-sha256: e86b190ef53be2d0e43b467f48bf442851859e2f6bcba4cdf9744265f0f5bff3
+  published: '2026-12-24T12:38:06Z'
+  released: '2026-12-24T10:05:12Z'
 license: GPL-3.0
 summary: User reporting and forum post moderation tool
 security-contact: https://github.com/adamjenkins/moodle-local_forumcare/security
