@@ -24,6 +24,23 @@ releases:
   - 500
   - 503
   maturity: stable
+- version: 2.2.3
+  tag: v2.2.3
+  commit: 484c7ebf909f58fe80170eab1ff6c6aee2895206
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
+  zip-sha256: 9d03dbfa877e14f89b12272e1e6cc584724f925c5241a6323ef80c03b877eb84
+  listing-sha256: 332d2170cda5f9d381f6524f4ce86932d6c5152b65106dd716ada966070fbf61
+  published: '2026-12-24T12:42:53Z'
+  released: '2026-12-24T10:05:23Z'
 license: GPL-3.0
 summary: Bulk editing and driprelease of Activity Dates
 security-contact: https://github.com/adamjenkins/moodle-tool_activitydates/security
