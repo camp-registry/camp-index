@@ -82,6 +82,21 @@ releases:
   - 502
   - 503
   maturity: beta
+- version: 0.1.7
+  tag: v0.1.7
+  commit: 30cf4e6c087db3b126b180f4ea6f6692547c1556
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
+  zip-sha256: 968bf9b677915aa47c0167a4c80288e4114d25336662fcf16605fda17fa886a5
+  listing-sha256: b201ec164a970b4d3554118d25bfea1016845b39bf1dc24025845b90cc5589b8
+  published: '2026-12-24T12:37:44Z'
+  released: '2026-12-24T10:19:34Z'
 license: GPL-3.0
 security-contact: https://github.com/adamjenkins/moodle-mod_moodlereader/security
 labels:
