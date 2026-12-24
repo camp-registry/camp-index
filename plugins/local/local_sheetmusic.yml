@@ -61,9 +61,28 @@ releases:
   - 405
   - 503
   maturity: beta
+- version: 0.3.2
+  tag: v0.3.2
+  commit: 69cf4864cf425cbebcf061a969bc09778b650825
+  moodle-version: 2026122400
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
+  zip-sha256: e466adcdac627a5ab0d3511c64314c56eb9d02bc25628fdba04b8077a839f57a
+  listing-sha256: 2bfc57d4d55b404009b6f3320b6089b5a03405704a07b53fe8c3e2cb91294f28
+  published: '2026-12-24T12:44:29Z'
+  released: '2026-12-24T03:45:13Z'
 license: GPL-3.0
-summary: 'The shared engine behind the sheetmusic Moodle plugin suite: a document
-  model, ABC and'
+summary: >-
+  The shared engine behind the sheetmusic Moodle plugin suite: a document model,
+  ABC and
 security-contact: https://github.com/adamjenkins/moodle-local_sheetmusic/security
 labels:
 - fully-free
