@@ -12,4 +12,4 @@ summary: A companion block for the Course Control Hub (localcoursectrl) Moodle p
   lets editing teachers open the Course Control Hub shift workflow without leaving
   the course.
 dependencies:
-  local_coursectrl: 2026051100
+  local_coursectrl: 2026102100

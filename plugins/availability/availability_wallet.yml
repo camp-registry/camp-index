@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Restriction access for course module by payment with wallet balance.
 dependencies:
-  enrol_wallet: 2026040400
+  enrol_wallet: 2026122302

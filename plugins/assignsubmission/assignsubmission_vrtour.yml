@@ -112,9 +112,6 @@ releases:
   - 503
   maturity: beta
 license: GPL-3.0
-dependencies:
-  mod_vrroom: 2026101100
-  vrroomruntime_builtin: 2026101100
 security-contact: https://github.com/adamjenkins/moodle-assignsubmission_vrtour/security
 labels:
 - fully-free
