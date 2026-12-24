@@ -1,0 +1,1 @@
+{"checked": "2026-12-23", "checker": 6, "component": "local_attendance", "versions": {"5.3-r2": {"commit": "3f9085e05db902354859628b310d92f41702b69d", "errors": 0, "facets": {"amd": 4, "code": 6}, "files": 0, "phplint": true, "rules": {}, "tag": "5.3-r2", "warnings": 0}}}
