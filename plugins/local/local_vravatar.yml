@@ -181,6 +181,23 @@ releases:
   - 503
   - 503
   maturity: beta
+- version: 0.2.8
+  tag: v0.2.8
+  commit: cbfc56decb6a128d62b2fff763b631cace5a64cd
+  moodle-version: 2026122400
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
+  dependencies:
+    mod_vrroom: 2026122402
+    vrroomruntime_builtin: 2026122402
+  zip-sha256: 611b34e024020768dbd645eb3bc086a34e60faece705a6a7c76b93d292ca70f2
+  listing-sha256: adabfb0e029d692cab917b1cf8977a2d52d0ff6c410e77c9f3c25194521acce9
+  published: '2026-12-24T11:20:35Z'
+  released: '2026-12-24T01:42:50Z'
 license: GPL-3.0
 summary: Make an avatar for VR Rooms
 dependencies:
