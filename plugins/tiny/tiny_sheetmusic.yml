@@ -47,6 +47,26 @@ releases:
   - 405
   - 503
   maturity: beta
+- version: 0.2.1
+  tag: v0.2.1
+  commit: 0ddb14bd336f280646e1bf1a0702b2923252b08e
+  moodle-version: 2026122400
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: beta
+  dependencies:
+    local_sheetmusic: 2026102400
+  zip-sha256: f432e1a482aa2eef92e2b4ab8a1345dc0e357fb60dedace8d08d27ef7a3c9bac
+  listing-sha256: a7400b9ba97625b2c861fec8d52d9db807f0609198b2968380727c10e6cab3fe
+  published: '2026-12-24T12:43:28Z'
+  released: '2026-12-24T03:45:13Z'
 license: GPL-3.0
 summary: Write music scores in Moodle's TinyMCE editor
 dependencies:
