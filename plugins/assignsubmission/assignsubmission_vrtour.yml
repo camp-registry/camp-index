@@ -125,6 +125,23 @@ releases:
   listing-sha256: 21cf1bae38b8d67f34889d96958ffff5520063cbbd6f81c3a6e573e2e7c9e88e
   published: '2026-12-24T11:10:31Z'
   released: '2026-12-24T01:56:25Z'
+- version: 0.2.5
+  tag: v0.2.5
+  commit: 76f38e6f1bef3df884c8ffa2f3c10b402e302abb
+  moodle-version: 2026122600
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  maturity: beta
+  dependencies:
+    mod_vrroom: 2026120500
+    vrroomruntime_builtin: 2026101100
+  zip-sha256: 4e8ed67f4f761885fb7fe995a039f2fbd51ff3d5dc3712075b12e80ddc8b9d77
+  listing-sha256: 21cf1bae38b8d67f34889d96958ffff5520063cbbd6f81c3a6e573e2e7c9e88e
+  published: '2026-12-25T23:37:16Z'
+  released: '2026-12-25T16:06:52Z'
 license: GPL-3.0
 security-contact: https://github.com/adamjenkins/moodle-assignsubmission_vrtour/security
 labels:
