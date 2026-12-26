@@ -194,6 +194,23 @@ releases:
   listing-sha256: 29d638829200a324b0c938565b7868399b96cd06b8779ff49f7f72eb401934b0
   published: '2026-12-26T11:13:06Z'
   released: '2026-12-26T10:56:50Z'
+- version: 0.4.1
+  tag: v0.4.1
+  commit: 0c0c333e7981e8ee41cece71e46249be4b1d5bcf
+  moodle-version: 2026122701
+  supported-moodle:
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 502
+  - 503
+  maturity: beta
+  dependencies:
+    mod_confprogram: any
+  zip-sha256: dbfaae634282ce2b8b1974bd3851bd0b710296edb8a272f97a39243376421910
+  listing-sha256: 3981c0f67fa9c4ea70781b4178657cc4dff781947a907e029e0ca9e1afae8b68
+  published: '2026-12-26T16:15:11Z'
+  released: '2026-12-26T15:46:58Z'
 license: GPL-3.0
 summary: >-
   Conference Check-in — a Moodle activity for issuing and selling conference
