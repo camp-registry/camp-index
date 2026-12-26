@@ -178,10 +178,8 @@ releases:
   published: '2026-12-26T09:21:25Z'
   released: '2026-12-26T08:50:44Z'
 license: GPL-3.0
-summary: >-
-  Conference Check-in — a Moodle activity for issuing and selling conference
-  tickets, printing QR-coded badges, recording attendance, and issuing
-  certificates.
+summary: Conference Check-in — a Moodle activity for issuing and selling conference
+  tickets, printing QR-coded badges, recording attendance, and issuing certificates.
 security-contact: https://github.com/adamjenkins/moodle-mod_confcheckin/security
 labels:
 - fully-free

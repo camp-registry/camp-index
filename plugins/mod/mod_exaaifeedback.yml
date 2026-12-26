@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 dependencies:
   block_exaaichat: 2026092900
-  local_table_sql: 2026011200
+  local_table_sql: 2026121400
