@@ -171,6 +171,22 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 3a37d22037e6ee6da1fa67b86113da06e99e9a9e
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    tool_muprog: 2026122753
+  zip-sha256: 8278d4100a9994d4dd204c811e98d1a4232e056fe827de206d92436d6a69ec29
+  listing-sha256: e284a187f5c98a40ecb19916875a7a493c522e9c9282d36461947dbdcf066966
+  published: '2026-12-27T18:34:27Z'
+  released: '2026-12-27T10:21:55Z'
 summary: MuTMS My programs block for Moodle™ LMS
 license: GPL-3.0
 dependencies:
