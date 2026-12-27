@@ -5,12 +5,28 @@ security-contact: https://github.com/mutms/moodle-tool_mucatalog/security
 maintainers:
 - github: mutms
 - github: skodak
-tier: 1
+tier: 2
 labels:
 - fully-free
 status: active
 discovered: '2026-07-11'
-releases: []
+releases:
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 2b415a66e7b0cc31fd0a72fb21ddcaefb9671b29
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    tool_mureport: 2026122753
+  zip-sha256: f9c51a2973b83b141689e7d353bcc9788f2bd6c6209a007dd9dfe4c479e2b2c3
+  listing-sha256: 72e71dd1f358df43c6785f9f6361223c835b7198cf899bf8be33f9b7e7b05633
+  published: '2026-12-27T18:33:57Z'
+  released: '2026-12-27T10:21:54Z'
 license: GPL-3.0
 summary: Universal catalogue - PREVIEW
 dependencies:
