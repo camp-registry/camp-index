@@ -4,12 +4,28 @@ security-contact: https://github.com/mutms/moodle-tool_mucohort/security
 maintainers:
 - github: mutms
 - github: skodak
-tier: 1
+tier: 2
 labels:
 - fully-free
 status: active
 discovered: '2026-11-03'
-releases: []
+releases:
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: a0ae109b85c96e89f5f3553b0bb4f07578a3d497
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    tool_mureport: 2026122753
+  zip-sha256: a9f394c179fb53cc1a147a5dd7a3df939b0fa5734623af45c68cec9b733973fb
+  listing-sha256: 2b79838a78dc6dad25c5977423214bc3e3990157a7c123f22b4dc415ff73860f
+  published: '2026-12-27T18:51:02Z'
+  released: '2026-12-27T10:21:54Z'
 license: GPL-3.0
 summary: Cohort management plugin for Moodle™ LMS
 dependencies:
