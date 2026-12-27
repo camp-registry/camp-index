@@ -2,7 +2,10 @@ component: block_quickcards
 source: https://github.com/Matheu46/moodle-block_quickcards
 maintainers:
 - github: Matheu46
-tier: 0
+security-contact: https://github.com/Matheu46/moodle-block_quickcards/security/advisories/new
+labels:
+  - fully-free
+tier: 1
 status: active
 discovered: '2026-12-04'
 releases: []
