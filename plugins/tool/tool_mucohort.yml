@@ -1,8 +1,12 @@
 component: tool_mucohort
 source: https://github.com/mutms/moodle-tool_mucohort
+security-contact: https://github.com/mutms/moodle-tool_mucohort/security
 maintainers:
 - github: mutms
-tier: 0
+- github: skodak
+tier: 1
+labels:
+- fully-free
 status: active
 discovered: '2026-11-03'
 releases: []
