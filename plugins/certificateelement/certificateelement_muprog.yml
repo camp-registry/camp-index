@@ -181,6 +181,22 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 61889ef2ae7d2643aad8c4a01256c41b7a0399aa
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_muprog: 2026122753
+    tool_certificate: 2026120800
+  zip-sha256: 8c2bb48b6285b6677949773dc87d4a64f1a88ca60477d77c796c342d299fa9b7
+  listing-sha256: fff5cac5d8efa0355f6cf129723c18f105a6c34921b5b198b09bf9844b73d06c
+  published: '2026-12-27T18:34:08Z'
+  released: '2026-12-27T10:21:54Z'
 license: GPL-3.0
 summary: MuTMS Program elements for Certificate plugin
 dependencies:
