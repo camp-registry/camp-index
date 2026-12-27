@@ -5,12 +5,27 @@ security-contact: https://github.com/mutms/moodle-mod_mudeck/security
 maintainers:
 - github: mutms
 - github: skodak
-tier: 1
+tier: 2
 labels:
 - fully-free
 status: active
 discovered: '2026-09-18'
-releases: []
+releases:
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 0c1c8171da8925dd8c33a7cc0c5e4f4b9875b654
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+  zip-sha256: 151a1361a35e758e91561c8ce08a10574c0c90ce4d66cc7352f1a4adbe83797a
+  listing-sha256: 668771790b1711c973dec4710347127dc6c717df2477c1e016a24e1c0f7083f4
+  published: '2026-12-27T18:35:18Z'
+  released: '2026-12-27T10:21:55Z'
 license: GPL-3.0
 summary: Markdown slide deck activity module for Moodle LMS
 dependencies:
