@@ -5,12 +5,27 @@ security-contact: https://github.com/mutms/moodle-tool_mureport/security
 maintainers:
 - github: mutms
 - github: skodak
-tier: 1
+tier: 2
 labels:
 - fully-free
 status: active
 discovered: '2026-11-26'
-releases: []
+releases:
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 9679ee0f91ccd8ba06a9249b58bc271ca0162e8f
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+  zip-sha256: 6b825689677fb952ec703c1f70db634b2a0d7e69cf3f87a9dd56fc6a4970a1b9
+  listing-sha256: e670cd305165497502ce31a5fe36881a759a73999eced7f4b896db6430b5d83b
+  published: '2026-12-27T18:33:48Z'
+  released: '2026-12-27T13:04:36Z'
 license: GPL-3.0
 summary: Advanced report builder plugin for Moodle™ LMS
 dependencies:
