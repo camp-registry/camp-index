@@ -221,6 +221,25 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: b5a441fb8755c99fbeb059207c48c435d60646cf
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    enrol_muprog: 2026122753
+    tool_muprog: 2026122753
+    tool_mucatalog: 2026122753
+    tool_mureport: 2026122753
+  zip-sha256: 555873d05c376803c0dac3b2ebfa5a252be07e7ba8c8333819dd150730653e47
+  listing-sha256: eb95c6c14bcd759c2c267a829fd78994366dff2327797fddf79e1c1e954dc4cd
+  published: '2026-12-27T18:34:07Z'
+  released: '2026-12-27T10:21:54Z'
 license: GPL-3.0
 summary: MuTMS  Certifications plugin for Moodle™ LMS
 dependencies:
