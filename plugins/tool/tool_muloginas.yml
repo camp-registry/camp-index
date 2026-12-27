@@ -151,6 +151,21 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: ece7910c16086504dddc84461c6bd40f5c535d61
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+  zip-sha256: d65ced46c0e7f1639a05bec74358b22b49c38c32077f2b9c6f349da53753da97
+  listing-sha256: 291f3c1ca5b1ab71b04779fcc38315b8ba6ac4dd8259c37cd7d9a7b19d15f481
+  published: '2026-12-27T18:35:02Z'
+  released: '2026-12-27T10:21:54Z'
 summary: MuTMS Log-in-as via Incognito window plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:
