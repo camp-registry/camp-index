@@ -181,6 +181,23 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 36a61c23604b378f7dd590d04e96b77c64b80007
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    customfield_mutrain: 2026122753
+    tool_mureport: 2026122753
+  zip-sha256: 9caa348f19418ca23f881b8ceac3b21a44655860a338b14bde1aa5f346862064
+  listing-sha256: 3825f6590e833f9a92a7955c7a1d1509925c6405c8c4ef06603b13799118edb3
+  published: '2026-12-27T18:34:19Z'
+  released: '2026-12-27T10:21:55Z'
 license: GPL-3.0
 summary: MuTMS Training credits plugin for Moodle™ LMS
 dependencies:
