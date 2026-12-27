@@ -5,12 +5,27 @@ security-contact: https://github.com/mutms/moodle-auth_musaml/security
 maintainers:
 - github: mutms
 - github: skodak
-tier: 1
+tier: 2
 labels:
 - fully-free
 status: active
 discovered: '2026-09-29'
-releases: []
+releases:
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 6b5dc34a66908fd5f15c8bf5b2cb7bb4a7df3c43
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+  zip-sha256: 317b86eb42f8f2318825f772b6001db49c8d9ee8ffca73a731215c727c091733
+  listing-sha256: 2cf88750d4afecbeb5bc31f2fa78d42c579a726915028db1934013c7a1b66bad
+  published: '2026-12-27T18:35:01Z'
+  released: '2026-12-27T10:21:55Z'
 license: GPL-3.0
 summary: MuTMS SAML authentication for Moodle LMS
 dependencies:
