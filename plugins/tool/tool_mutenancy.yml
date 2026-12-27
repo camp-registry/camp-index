@@ -311,6 +311,23 @@ releases:
   supported-range:
   - 502
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 23bda437b864e465850552fe30e44d371eee4489
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    tool_mucohort: 2026122753
+    tool_mureport: 2026122753
+  zip-sha256: cadf4db45e7247eb74e6f606f6732a1db58916e954c8a41bc6cb66c9bacb84f1
+  listing-sha256: 5a0e69da1e2ef1ee1ebffa674e7dfc03b8cb1023841ce764ae1f270a78c5b7a7
+  published: '2026-12-27T18:34:46Z'
+  released: '2026-12-27T10:21:55Z'
 summary: MuTMS  Multi-tenancy plugin for Moodle™ LMS
 license: GPL-3.0
 dependencies:
