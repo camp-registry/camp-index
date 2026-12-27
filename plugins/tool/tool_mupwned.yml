@@ -151,5 +151,18 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 9a3083e08e144d225ae2ca2cd8fab8d3458592ed
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  zip-sha256: 9913b3aac764a3567cf5117d521170187dcb64078e93ebcd709136e2612226bb
+  listing-sha256: 9354468180e1eb33a067a2d6d2ce3b83ed1b373bf50b19d25286d9fec31d7d8a
+  published: '2026-12-27T18:35:25Z'
+  released: '2026-12-27T10:21:54Z'
 license: GPL-3.0
 summary: MuTMS Compromised password blocking plugin for Moodle™ LMS
