@@ -151,5 +151,18 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 96b2cab398ec4070996437ccb2194fcef552bad6
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  zip-sha256: 72e558aac2b4905f2c38f08af44e998e76c13071de90f77dbdf3b50ed462537b
+  listing-sha256: 43bf1a67eafa5711aa4d76e9cd233931a4fe0b3f0f93aedec8a390679873a807
+  published: '2026-12-27T18:33:42Z'
+  released: '2026-12-27T10:21:54Z'
 license: GPL-3.0
 summary: Additional MuTMS tools library plugin for Moodle™ LMS
