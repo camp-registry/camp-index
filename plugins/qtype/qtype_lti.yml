@@ -7,3 +7,6 @@ status: active
 discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
+summary: qtypelti is a Moodle question type that brings questions and tasks from external
+  tools into a Moodle quiz. It connects to the tool through the LTI (Learning Tools
+  Interoperability) standard.

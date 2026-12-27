@@ -9,5 +9,5 @@ latest-release:
 latest-tag:
   tag: v2.33
   date: '2026-11-17T22:40:28Z'
-checked: '2026-12-12'
+checked: '2026-12-27'
 ci: moodle-plugin-ci

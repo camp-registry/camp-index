@@ -14,3 +14,5 @@ discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: Moodle question type select image
+dependencies:
+  local_imageeditor: 2026121400

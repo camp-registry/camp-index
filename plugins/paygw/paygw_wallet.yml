@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: TO-DO Describe the plugin shortly here.
 dependencies:
-  enrol_wallet: 2025091000
+  enrol_wallet: 2026122302
