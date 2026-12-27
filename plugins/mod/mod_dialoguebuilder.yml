@@ -2,7 +2,10 @@ component: mod_dialoguebuilder
 source: https://github.com/Matheu46/moodle-mod_dialoguebuilder
 maintainers:
 - github: Matheu46
-tier: 0
+security-contact: https://github.com/Matheu46/moodle-mod_dialoguebuilder/security/advisories/new
+labels:
+  - fully-free
+tier: 1
 status: active
 discovered: '2026-09-04'
 releases: []
