@@ -171,6 +171,22 @@ releases:
   supported-range:
   - 500
   - 502
+- version: v5.3.2.01
+  tag: v5.3.2.01
+  commit: 8b61f7ca5d9dd18814d2047fe8e9af3c5861a0f3
+  moodle-version: 2026122753
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+    tool_mucertify: 2026122753
+  zip-sha256: 0015098bf63df90e10e86d73f66d95c6a1bcabd910faec2b0442f64c4fc8013a
+  listing-sha256: d9b52a5e2ab3c913de40e7f414a487e3acbf395a5095cd2cdcbf8e4bee232517
+  published: '2026-12-27T18:34:30Z'
+  released: '2026-12-27T10:21:55Z'
 summary: MuTMS  My certifications block for Moodle™ LMS
 license: GPL-3.0
 dependencies:
