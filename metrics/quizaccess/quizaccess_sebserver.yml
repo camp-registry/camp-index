@@ -1,12 +1,12 @@
-updated: '2026-11-09T07:31:37Z'
+updated: '2026-12-23T11:29:23Z'
 stars: 4
-forks: 7
-open-issues: 6
+forks: 8
+open-issues: 7
 archived: false
 latest-release:
-  tag: MOODLE_405_2025011000
-  date: '2025-01-29T09:11:50Z'
+  tag: v2.2.1
+  date: '2026-12-23T11:29:24Z'
 latest-tag:
-  tag: Moodle_502_2026070600
-  date: '2026-07-08T08:18:02Z'
-checked: '2026-12-13'
+  tag: v2.2.1
+  date: '2026-12-23T11:29:06Z'
+checked: '2026-12-28'
