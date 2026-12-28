@@ -220,7 +220,25 @@ releases:
   - 500
   - 503
   maturity: stable
+- version: v0.15.2
+  tag: v0.15.2
+  commit: c395a1e6aac53f2bfcd5d6be867e2a15a886bf39
+  moodle-version: 2026122800
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
+  zip-sha256: 32ba0e442bb56f5a61f4afd28773e213561021d9276720705e92fcffa5a8256d
+  listing-sha256: ef4afe2877ebe320ee607f3b6ebc2b2ed9426c9f273a43cec6e6b6016561b412
+  published: '2026-12-28T23:10:18Z'
+  released: '2026-12-28T23:02:54Z'
 license: GPL-3.0
-summary: Help students study better without leaving Moodle. QuickNote lets learners
-  capture quotes, write notes in a native sidebar, and jump right back to the original
-  text.
+summary: >-
+  Help students study better without leaving Moodle. QuickNote lets learners
+  capture quotes, write notes in a native sidebar, and jump right back to the
+  original text.
