@@ -1,0 +1,1 @@
+{"checked": "2026-12-27", "checker": 6, "component": "tool_mureport", "versions": {"5.3.2.01": {"commit": "9679ee0f91ccd8ba06a9249b58bc271ca0162e8f", "errors": 0, "facets": {"amd": 4, "code": 6}, "files": 0, "phplint": true, "rules": {}, "tag": "v5.3.2.01", "warnings": 0}}}

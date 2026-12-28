@@ -1,0 +1,1 @@
+{"checked": "2026-12-27", "checker": 6, "component": "tool_mucatalog", "versions": {"5.3.2.01": {"commit": "2b415a66e7b0cc31fd0a72fb21ddcaefb9671b29", "errors": 0, "facets": {"amd": 4, "code": 6}, "files": 0, "phplint": true, "rules": {}, "tag": "v5.3.2.01", "warnings": 0}}}

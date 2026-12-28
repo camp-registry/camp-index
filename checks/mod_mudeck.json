@@ -1,0 +1,1 @@
+{"checked": "2026-12-27", "checker": 6, "component": "mod_mudeck", "versions": {"5.3.2.01": {"commit": "0c1c8171da8925dd8c33a7cc0c5e4f4b9875b654", "errors": 0, "facets": {"amd": 4, "code": 6}, "files": 0, "phplint": true, "rules": {}, "tag": "v5.3.2.01", "warnings": 0}}}

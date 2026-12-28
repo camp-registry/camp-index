@@ -1,0 +1,1 @@
+{"checked": "2026-12-27", "checker": 6, "component": "auth_musaml", "versions": {"5.3.2.01": {"commit": "6b5dc34a66908fd5f15c8bf5b2cb7bb4a7df3c43", "errors": 0, "facets": {"amd": 4, "code": 6}, "files": 0, "phplint": true, "rules": {}, "tag": "v5.3.2.01", "warnings": 0}}}
