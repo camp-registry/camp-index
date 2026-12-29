@@ -1,0 +1,29 @@
+id: CAMP-2026-0016
+component: mod_vrmakerspace
+kind: security
+title: Altered saved versions could overload a viewer's browser, fixed in 0.2.5, upgrade from versions before 0.2.5
+severity: low
+affected-versions: <0.2.5
+fixed-in: 0.2.5
+revoke: false
+published: '2026-12-29T15:33:37Z'
+timeline:
+  fix-released: '2026-12-26'
+description: >
+  The maintainer has released 0.2.5 with two security fixes found in
+  their own audit. A student who may save a piece could store a version
+  altered by hand that overloads the browser of the teacher or partner
+  who opens it, and a partner in group work could keep the others'
+  studio busy with messages the studio does not make itself. Only people
+  who open that piece were affected; no data could be reached and the
+  site was not slowed. Separately, when a person's data was deleted, the
+  versions they had saved of a group's piece kept their user id on the
+  stored file. No page shows it; it was visible only to somebody who
+  reads the site's database. In 0.2.5 saved versions are checked more
+  strictly when saved and opened, the studio ignores group messages that
+  make no sense, and the user id is no longer stored on saved version
+  files; the upgrade removes it from existing files. Administrators
+  should upgrade to 0.2.5 or later. Affected versions are not withdrawn
+  from installation channels.
+references:
+- https://github.com/adamjenkins/moodle-mod_vrmakerspace/compare/v0.2.4...v0.2.5

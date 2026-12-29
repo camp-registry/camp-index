@@ -1,0 +1,24 @@
+id: CAMP-2026-0014
+component: mod_vrroom
+kind: security
+title: Question feedback picture readable too early fixed in 0.2.10, upgrade from versions before 0.2.10
+severity: low
+affected-versions: <0.2.10
+fixed-in: 0.2.10
+revoke: false
+published: '2026-12-29T15:33:37Z'
+timeline:
+  fix-released: '2026-12-25'
+description: >
+  The maintainer has released 0.2.10 with a security fix found in their
+  own audit. In a VR room whose questions can be tried again, a student
+  could fetch a picture from a question's general feedback for an
+  earlier try while the question was still open to them. This needed
+  the student's own login and the picture's file name, which the room
+  does not show at that point. No other person's data could be reached.
+  In 0.2.10 an earlier try of a question keeps its general feedback and
+  right answer files closed, as the question panel already did.
+  Administrators should upgrade to 0.2.10 or later. Affected versions
+  are not withdrawn from installation channels.
+references:
+- https://github.com/adamjenkins/moodle-mod_vrroom/compare/v0.2.9...v0.2.10

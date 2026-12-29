@@ -1,0 +1,32 @@
+id: CAMP-2026-0017
+component: vrroomruntime_companion
+kind: security
+title: False live room warnings fixed in 0.2.7; update the vrroom-companion stack to 0.2.5 as well
+severity: low
+affected-versions: '>=0.2.0,<0.2.7'
+fixed-in: 0.2.7
+revoke: false
+published: '2026-12-29T15:33:37Z'
+timeline:
+  fix-released: '2026-12-26'
+description: >
+  The maintainer has released 0.2.7 with a security fix found in their
+  own audit. The live room check on a VR room's page and settings form
+  counted connections that outsiders made to the companion service, so
+  anybody could make it show teachers a warning or a failure unrelated
+  to the site's set-up. Live rooms kept working and no data could be
+  reached. In 0.2.7 refused connections are shown to administrators only
+  and no longer cause a warning. This plugin needs the vrroom-companion
+  stack, which administrators install themselves and which CAMP does
+  not list. Stack version 0.2.5 is a security update of medium severity:
+  the voice channel of a live room was not limited to the people in the
+  room, and a teacher's mute could take effect late. Only somebody
+  allowed to join that room could make use of it. Administrators should
+  upgrade this plugin to 0.2.7 or later and the stack to 0.2.5 or later,
+  following "What to do on a running installation" in the stack's
+  CHANGES.md. With Docker Compose, LIVEKIT_TAG=v1.14.1 must be set in
+  the stack's .env by hand, or the old voice server keeps running.
+  Affected versions are not withdrawn from installation channels.
+references:
+- https://github.com/adamjenkins/moodle-vrroomruntime_companion/compare/v0.2.6...v0.2.7
+- https://github.com/adamjenkins/vrroom-companion

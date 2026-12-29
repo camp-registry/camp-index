@@ -1,0 +1,24 @@
+id: CAMP-2026-0015
+component: mod_vrmakerspace
+kind: security
+title: Saved piece could exhaust server memory when read back, fixed in 0.2.4, upgrade from versions before 0.2.4
+severity: medium
+affected-versions: <0.2.4
+fixed-in: 0.2.4
+revoke: false
+published: '2026-12-29T15:33:37Z'
+timeline:
+  fix-released: '2026-12-24'
+description: >
+  The maintainer has released 0.2.4 with a security fix found in their
+  own audit. A saved piece could use too much server memory when it was
+  read back, which could stop the export or deletion of personal data
+  and a course restore. Exploiting this requires a logged-in user who
+  may make pieces, which includes students by default. The impact is on
+  availability only. In 0.2.4 saved pieces are read by one reader in
+  small parts, within the studio's own limits, and a version that cannot
+  be read is refused when it is saved. Administrators should upgrade to
+  0.2.4 or later. Affected versions are not withdrawn from installation
+  channels.
+references:
+- https://github.com/adamjenkins/moodle-mod_vrmakerspace/compare/v0.2.3...v0.2.4

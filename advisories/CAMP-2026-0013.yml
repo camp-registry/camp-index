@@ -1,0 +1,33 @@
+id: CAMP-2026-0013
+component: mod_vrroom
+kind: security
+title: Unescaped model text, missing file limits and group checks fixed in 0.2.9, upgrade from versions before 0.2.9
+severity: high
+affected-versions: <0.2.9
+fixed-in: 0.2.9
+revoke: false
+published: '2026-12-29T15:33:37Z'
+timeline:
+  fix-released: '2026-12-24'
+description: >
+  The maintainer has released 0.2.9 with five security fixes found in
+  their own audit. 1 (high, 0.2.1 to 0.2.8): when an uploaded 3D model
+  or room package was refused, text from the file, such as names inside
+  the model, was shown unescaped on the page of the teacher who uploaded
+  it, so a file made by somebody else could run a script in that
+  teacher's session. 2 (medium, 0.2.1 to 0.2.8): room packages, models
+  and slides were read without limits on memory or time. 3 (medium,
+  0.1.0 to 0.2.8): attempts left open for a long time could use too much
+  server memory or time when timers and meters were worked out. 4 (low
+  to medium, 0.2.6 to 0.2.8): reports about people were sent to staff
+  outside the person's group in activities using separate groups. 5
+  (low to medium, 0.1.0 to 0.2.8): rooms from imported files could make
+  browsers load files from other sites. In 0.2.9 refusal text is escaped
+  where it is shown, packages, models, slides and saved rooms have size
+  and resource limits, timers are worked out in a bounded number of
+  steps, reports go only to people who may see both the reporter and the
+  person reported, and rooms from imported files no longer make browsers
+  load files from other sites. Administrators should upgrade to 0.2.9 or later. Affected
+  versions are not withdrawn from installation channels.
+references:
+- https://github.com/adamjenkins/moodle-mod_vrroom/compare/v0.2.8...v0.2.9
