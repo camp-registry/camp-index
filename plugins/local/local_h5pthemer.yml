@@ -84,6 +84,24 @@ releases:
   listing-sha256: c79c4ed5fccdd226950bbc241c425e51c0fbf292f070932e7516b10055ac0c85
   published: '2026-12-27T19:31:22Z'
   released: '2026-12-27T19:29:01Z'
+- version: v0.7.1
+  tag: v0.7.1
+  commit: fc8a948290e9398ec4510c6d90f2ae0386d3a30e
+  moodle-version: 2026122900
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
+  zip-sha256: 850307f541c25ba0466c942660cf218895e81e79241d19f44bbdb4d6115af765
+  listing-sha256: c79c4ed5fccdd226950bbc241c425e51c0fbf292f070932e7516b10055ac0c85
+  published: '2026-12-29T18:23:21Z'
+  released: '2026-12-29T18:15:16Z'
 license: GPL-3.0
 summary: >-
   H5P Themer is a Moodle local plugin that allows administrators to centrally
