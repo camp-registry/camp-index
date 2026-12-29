@@ -1,5 +1,6 @@
 component: tool_mucohort
 source: https://github.com/mutms/moodle-tool_mucohort
+source-repo-id: 1441684373
 security-contact: https://github.com/mutms/moodle-tool_mucohort/security
 maintainers:
 - github: mutms

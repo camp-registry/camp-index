@@ -1,10 +1,11 @@
 component: theme_union_govbr
 source: https://github.com/Matheu46/moodle-theme_union_govbr
+source-repo-id: 1363425267
 maintainers:
 - github: Matheu46
 security-contact: https://github.com/Matheu46/moodle-theme_union_govbr/security/advisories/new
 labels:
-  - fully-free
+- fully-free
 tier: 1
 status: active
 discovered: '2026-10-03'

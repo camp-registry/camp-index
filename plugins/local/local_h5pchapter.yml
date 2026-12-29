@@ -1,10 +1,11 @@
 component: local_h5pchapter
 source: https://github.com/Matheu46/moodle-local_h5pchapter
+source-repo-id: 1260884039
 maintainers:
 - github: Matheu46
 security-contact: https://github.com/Matheu46/moodle-local_h5pchapter/security/advisories/new
 labels:
-  - fully-free
+- fully-free
 tier: 1
 status: active
 discovered: '2026-09-04'
