@@ -22127,6 +22127,10 @@ repos:
     last-checked: '2026-12-04'
     component: mod_customcert
     probed: '2026-12-26'
+    resolution:
+      verdict: copy-of-listed
+      ref: https://github.com/camp-registry/camp-index/pull/1160
+      decided: '2026-12-29'
   ISKME/oercommons-moodle:
     outcome: exists
     detail: component repository_oercommons already registered (first-come, RFC §8)
