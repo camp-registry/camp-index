@@ -2,7 +2,10 @@ component: mod_customcert
 source: https://github.com/mdjnelson/moodle-mod_customcert
 maintainers:
 - github: mdjnelson
-tier: 0
+security-contact: https://github.com/mdjnelson/moodle-mod_customcert/security/advisories/new
+labels:
+  - fully-free
+tier: 1
 status: active
 discovered: '2026-07-10'
 releases: []
