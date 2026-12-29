@@ -101444,6 +101444,11 @@ repos:
     first-seen: '2026-07-11'
     last-checked: '2026-11-03'
     probed: '2026-12-22'
+  gfariasonline/moodle-mod_sisplay:
+    outcome: written
+    detail: listed as mod_sisplay
+    first-seen: '2026-12-29'
+    last-checked: '2026-12-29'
   gfariasonline/moodle-profilefield_brcpf:
     outcome: exists
     detail: component profilefield_brcpf already registered (first-come, RFC §8)

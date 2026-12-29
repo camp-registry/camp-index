@@ -1,0 +1,11 @@
+component: mod_sisplay
+source: https://github.com/gfariasonline/moodle-mod_sisplay
+maintainers:
+- github: gfariasonline
+tier: 0
+status: active
+discovered: '2026-12-29'
+releases: []
+license: GPL-3.0
+summary: 'SIS Play: Moodle video activity that tracks how much each learner watched,
+  with completion and grade by watched percentage, reports and Moodle App support.'
