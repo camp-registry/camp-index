@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Moodle plugin for inserting Nudgis content into HTML text areas
 dependencies:
-  mod_ubicast: 2025112000
+  mod_ubicast: 2026122300

@@ -10,5 +10,5 @@ license: GPL-3.0
 summary: An updated version of the legacy TinyMCE plugin for eStream by Uniguest for
   Moodle versions 4.5 and above.
 dependencies:
-  assignsubmission_estream: any
+  assignsubmission_estream: 2026120900
   filter_planetestream: 2015072300
