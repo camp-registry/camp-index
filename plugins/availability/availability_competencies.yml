@@ -1,10 +1,11 @@
 component: availability_competencies
-source: https://github.com/RUB-bschkuhl/moodle-availability_competencies
+source: https://github.com/ssystems-de/moodle-availability_competencies
 maintainers:
-- github: RUB-bschkuhl
+- github: ssystems-de
 tier: 0
 status: active
 discovered: '2026-09-04'
 releases: []
 license: GPL-3.0
-summary: moodle-availabilitycompetencies
+summary: Moodle availability condition that restricts access to activities and course
+  sections until a learner has achieved global proficiency in a selected course competency.
