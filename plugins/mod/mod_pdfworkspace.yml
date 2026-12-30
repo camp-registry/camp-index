@@ -390,6 +390,25 @@ releases:
   - 405
   - 503
   maturity: stable
+- version: 1.49.2
+  tag: v1.49.2
+  commit: f7078d023f088550ef02a4429ed2a97190aacf66
+  moodle-version: 2026123008
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
+  zip-sha256: aed1a2cdbbc921af1f75232a911e1bfb3b58fde453c0b478e631994d301a4547
+  listing-sha256: 05e93dc7412ff811fd1e6ffc9904666476b774cff7662cb39b5637dcdc107449
+  published: '2026-12-30T15:32:47Z'
+  released: '2026-12-30T15:30:41Z'
 license: GPL-3.0
-summary: Independent GPL PDF Workspace, derived from PDF Annotator; maintained by
+summary: >-
+  Independent GPL PDF Workspace, derived from PDF Annotator; maintained by
   108design.
