@@ -243,6 +243,25 @@ releases:
   - 405
   - 503
   maturity: stable
+- version: 1.41.1
+  tag: v1.41.1
+  commit: 0b114572b90c5dc4274e899ce9da69f34832a934
+  moodle-version: 2026123000
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
+  zip-sha256: 30b2ea1e48dc4c954983b8475c9ae2243e4cd0270e7c275897707564ae4dec40
+  listing-sha256: 711de0a2b7129d7ab814bc30780247da6a0bad0ad1edcd4bba7d55cb89be0069
+  published: '2026-12-30T02:09:54Z'
+  released: '2026-12-30T02:03:32Z'
 license: GPL-3.0
-summary: 'SideNotes: private Moodle notes, student mode, optional administrator mode
-  and QuickNote migration.'
+summary: >-
+  SideNotes: private Moodle notes, student mode, optional administrator mode and
+  QuickNote migration.
