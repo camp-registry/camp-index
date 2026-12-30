@@ -1,8 +1,17 @@
 component: tool_updatecheck
 source: https://github.com/ssystems-de/moodle-tool_updatecheck
+source-repo-id: 1382940408
+security-contact: security@ssystems.de
 maintainers:
 - github: ssystems-de
-tier: 0
+  name: ssystems GmbH
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: ssystems-de
 status: active
 discovered: '2026-10-03'
 releases: []

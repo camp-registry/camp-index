@@ -1,8 +1,17 @@
 component: availability_oncemet
 source: https://github.com/ssystems-de/moodle-availability_oncemet
+source-repo-id: 1329804539
+security-contact: security@ssystems.de
 maintainers:
 - github: ssystems-de
-tier: 0
+  name: ssystems GmbH
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: ssystems-de
 status: active
 discovered: '2026-09-04'
 releases: []

@@ -1,8 +1,17 @@
 component: quiz_livequizmonitor
 source: https://github.com/ssystems-de/moodle-quiz_livequizmonitor
+source-repo-id: 1284877933
+security-contact: security@ssystems.de
 maintainers:
 - github: ssystems-de
-tier: 0
+  name: ssystems GmbH
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: ssystems-de
 status: active
 discovered: '2026-07-11'
 releases: []

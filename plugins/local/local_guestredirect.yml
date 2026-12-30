@@ -1,8 +1,17 @@
 component: local_guestredirect
 source: https://github.com/ssystems-de/moodle-local_guestredirect
+source-repo-id: 1076094002
+security-contact: security@ssystems.de
 maintainers:
 - github: ssystems-de
-tier: 0
+  name: ssystems GmbH
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: ssystems-de
 status: active
 discovered: '2026-07-10'
 releases: []

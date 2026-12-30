@@ -1,8 +1,17 @@
 component: availability_competencies
 source: https://github.com/ssystems-de/moodle-availability_competencies
+source-repo-id: 1326404945
+security-contact: security@ssystems.de
 maintainers:
 - github: ssystems-de
-tier: 0
+  name: ssystems GmbH
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- commercial-support-available
+org-claim: ssystems-de
 status: active
 discovered: '2026-09-04'
 releases: []
