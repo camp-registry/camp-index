@@ -1,5 +1,5 @@
 component: block_exalib
-source: https://github.com/gtn/exalib
+source: https://github.com/gtn/moodle-block_exalib
 maintainers:
 - github: gtn
 tier: 0

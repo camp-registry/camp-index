@@ -1,5 +1,5 @@
 component: local_question_filters
-source: https://github.com/gtn/local_question_filters
+source: https://github.com/gtn/moodle-local_question_filters
 maintainers:
 - github: gtn
 tier: 0

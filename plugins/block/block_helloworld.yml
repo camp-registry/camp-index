@@ -1,7 +1,7 @@
 component: block_helloworld
-source: https://github.com/Bhanuka94/moodle-block-helloworld
+source: https://github.com/bhanukaweerasekara/moodle-block-helloworld
 maintainers:
-- github: Bhanuka94
+- github: bhanukaweerasekara
 tier: 0
 status: active
 discovered: '2026-07-11'

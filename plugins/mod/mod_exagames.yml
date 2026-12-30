@@ -1,5 +1,5 @@
 component: mod_exagames
-source: https://github.com/gtn/exagames
+source: https://github.com/gtn/moodle-mod_exagames
 maintainers:
 - github: gtn
 tier: 0

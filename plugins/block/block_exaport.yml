@@ -1,5 +1,5 @@
 component: block_exaport
-source: https://github.com/gtn/exaport
+source: https://github.com/gtn/moodle-block_exaport
 maintainers:
 - github: gtn
 tier: 0

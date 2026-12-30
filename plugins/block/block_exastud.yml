@@ -1,5 +1,5 @@
 component: block_exastud
-source: https://github.com/gtn/exastud
+source: https://github.com/gtn/moodle-block_exastud
 maintainers:
 - github: gtn
 tier: 0
