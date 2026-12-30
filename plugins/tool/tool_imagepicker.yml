@@ -1,8 +1,17 @@
 component: tool_imagepicker
 source: https://github.com/moodle-an-hochschulen/moodle-tool_imagepicker
+source-repo-id: 1364186565
+security-contact: security@moodle-an-hochschulen.de
 maintainers:
 - github: moodle-an-hochschulen
-tier: 0
+  name: Moodle an Hochschulen e.V.
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- donation-supported
+org-claim: moodle-an-hochschulen
 status: active
 discovered: '2026-10-03'
 releases: []

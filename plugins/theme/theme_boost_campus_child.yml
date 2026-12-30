@@ -1,8 +1,17 @@
 component: theme_boost_campus_child
 source: https://github.com/moodle-an-hochschulen/moodle-theme_boost_campus_child
+source-repo-id: 110826214
+security-contact: security@moodle-an-hochschulen.de
 maintainers:
 - github: moodle-an-hochschulen
-tier: 0
+  name: Moodle an Hochschulen e.V.
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- donation-supported
+org-claim: moodle-an-hochschulen
 status: active
 discovered: '2026-07-11'
 releases: []

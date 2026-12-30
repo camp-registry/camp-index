@@ -1,8 +1,17 @@
 component: auth_ldap_syncplus
 source: https://github.com/moodle-an-hochschulen/moodle-auth_ldap_syncplus
+source-repo-id: 17668022
+security-contact: security@moodle-an-hochschulen.de
 maintainers:
 - github: moodle-an-hochschulen
-tier: 0
+  name: Moodle an Hochschulen e.V.
+- github: abias
+  name: Alexander Bias
+tier: 1
+labels:
+- fully-free
+- donation-supported
+org-claim: moodle-an-hochschulen
 status: active
 discovered: '2026-07-10'
 releases: []
