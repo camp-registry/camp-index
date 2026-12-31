@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: A block plugin for Moodle to embed MediaServer channels in courses.
 dependencies:
-  mod_ubicast: 2026071703
+  mod_ubicast: 2026122300

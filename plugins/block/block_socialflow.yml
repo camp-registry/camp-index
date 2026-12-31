@@ -9,4 +9,4 @@ releases: []
 license: GPL-3.0
 summary: Moodle Social Flow block
 dependencies:
-  logstore_socialflow: 2022081800
+  logstore_socialflow: 2026122900

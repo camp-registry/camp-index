@@ -3,4 +3,5 @@ stars: 2
 forks: 3
 open-issues: 14
 archived: false
-checked: '2026-12-16'
+checked: '2026-12-31'
+ci: moodle-plugin-ci
