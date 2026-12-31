@@ -25,6 +25,23 @@ releases:
   listing-sha256: 6d7c93cdfa99aa1c606b8e118e3da99f3c0eabf00476fc507ee21a3d6092a59f
   published: '2026-12-23T22:20:37Z'
   released: '2026-12-23T22:10:16Z'
+- version: v5.3-r3
+  tag: 5.3-r3
+  commit: 2c371923a2f28a0ea194bc3aec06a5ed1f67b86a
+  moodle-version: 2026123100
+  supported-moodle:
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 500
+  - 503
+  maturity: stable
+  zip-sha256: fc641bb36de3c46d073e88f5be52fae08d46061fc67084a7b53ab5044b49e710
+  listing-sha256: 6d7c93cdfa99aa1c606b8e118e3da99f3c0eabf00476fc507ee21a3d6092a59f
+  published: '2026-12-31T11:49:25Z'
+  released: '2026-12-31T11:45:14Z'
 license: GPL-3.0
 summary: Track attendance of students in Moodle by having them to enter a quiz.
 security-contact: https://github.com/srobotta/moodle-local_attendance/security/advisories/new
