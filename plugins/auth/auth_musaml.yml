@@ -26,6 +26,21 @@ releases:
   listing-sha256: 2cf88750d4afecbeb5bc31f2fa78d42c579a726915028db1934013c7a1b66bad
   published: '2026-12-27T18:35:01Z'
   released: '2026-12-27T10:21:55Z'
+- version: v5.3.2.02
+  tag: v5.3.2.02
+  commit: d5dd6d6eec5e1013d51f2ad4898276bd3a424eda
+  moodle-version: 2027010153
+  supported-moodle:
+  - '5.3'
+  supported-range:
+  - 503
+  - 503
+  dependencies:
+    tool_mulib: 2026122753
+  zip-sha256: a90a6c2e0bdadb1b4076420001417e00065a8060c32b9b0228abb254051c83c0
+  listing-sha256: 76d152c0243c67f08bc9a60e72e3a2c0dc481b33aa04409a0219704789a3e6bc
+  published: '2027-01-01T21:29:03Z'
+  released: '2027-01-01T21:19:11Z'
 license: GPL-3.0
 summary: MuTMS SAML authentication for Moodle LMS
 dependencies:
