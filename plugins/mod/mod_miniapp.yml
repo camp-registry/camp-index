@@ -47,4 +47,22 @@ releases:
   - 405
   - 503
   maturity: stable
+- version: 4.5.2
+  tag: v4.5.2
+  commit: 3889dc4134343e539b35ae1ff2e5f3c1bb835ffd
+  moodle-version: 2027010100
+  supported-moodle:
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  - '5.2'
+  - '5.3'
+  supported-range:
+  - 405
+  - 503
+  maturity: stable
+  zip-sha256: 6af24de0c4674cb12854a0e3d440aa16392f6557fb3f88a513f5bbc8ccaec540
+  listing-sha256: d1443e1c2e16f6991e4e1ec636a0f375e1d21c4eebf960ba45d4600fe65da4a0
+  published: '2027-01-01T13:43:58Z'
+  released: '2027-01-01T13:34:19Z'
 license: GPL-3.0
