@@ -67,10 +67,35 @@ releases:
   - 405
   - 503
   maturity: stable
+- version: 3.9.20
+  tag: v3.9.20
+  commit: b1795a424680a98f58cdbdeff00c034b5dbdb5c0
+  moodle-version: 2026030204
+  supported-moodle:
+  - '3.9'
+  - '3.10'
+  - '3.11'
+  - '4.0'
+  - '4.1'
+  - '4.2'
+  - '4.3'
+  - '4.4'
+  - '4.5'
+  - '5.0'
+  - '5.1'
+  supported-range:
+  - 39
+  - 501
+  maturity: stable
+  zip-sha256: 8d3eb3e9c47777610e48218ab98597a703fd550d685f9d15627441075b2afeef
+  listing-sha256: f2a85e3ff1743dc92d56c69b9c519f95a8bac27d9575e813c987c882abdf1fcc
+  published: '2027-01-01T18:02:16Z'
+  released: '2027-01-01T18:01:52Z'
 license: GPL-3.0
 labels:
 - freemium
 - external-account
 - commercial-support-available
-summary: Vault allows you to make a full backup of the site, push it to the cloud
-  and then restore on any Moodle site.
+summary: >-
+  Vault allows you to make a full backup of the site, push it to the cloud and
+  then restore on any Moodle site.
