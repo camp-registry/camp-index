@@ -15,4 +15,4 @@ license: GPL-3.0
 summary: 'Moodle user profile field type: single-line text with the input mask and
   validation of customfield_pattern (CPF, CNPJ, CEP, phone, custom masks, regex)'
 dependencies:
-  customfield_pattern: 2026100500
+  customfield_pattern: 2026100501

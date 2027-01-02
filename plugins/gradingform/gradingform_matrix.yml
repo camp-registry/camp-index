@@ -14,3 +14,5 @@ discovered: '2026-07-11'
 releases: []
 license: GPL-3.0
 summary: An advanced grading method for Moodle, forked from core Rubric
+dependencies:
+  local_gradinglib: 2027010103

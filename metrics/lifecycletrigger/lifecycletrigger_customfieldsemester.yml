@@ -6,4 +6,5 @@ archived: true
 latest-tag:
   tag: v5.1-r1
   date: '2025-11-01T20:24:07Z'
-checked: '2026-12-18'
+checked: '2027-01-02'
+ci: moodle-plugin-ci
